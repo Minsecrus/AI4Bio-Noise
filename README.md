@@ -38,6 +38,7 @@ AI4Bio-Noise/
 │   ├── common.py                     # DOI 标准化、受控词表加载、CSV/HTTP 工具
 │   ├── fetch_candidates.py           # 固定检索（OpenAlex / Europe PMC / arXiv）、同题+DOI双层去重与 ASReview 导出
 │   ├── verify_status.py              # Crossref CSV + OpenAlex 批量确定性撤稿/更正/版本核验
+│   ├── screen_candidates.py          # 可审计规则初筛与 PRISMA 排除日志生成，产出 Tier 2 宽覆盖表
 │   ├── download_oa_pdfs.py           # 候选池 OA PDF 与 PMC OAI-PMH v1 全文断点续传拉取
 │   ├── fetch_elsevier_fulltext.py    # 官方 ScienceDirect TDM API 全文拉取（严格校验 <body> 节点，读 .env）
 │   ├── fetch_springer_nature.py      # 官方 Springer Nature OA/Meta API 全文与元数据拉取（读 .env）

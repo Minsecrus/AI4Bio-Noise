@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-23T12:54:10.086567+00:00",
+  "generated_at_utc": "2026-12-23T13:08:19.819704+00:00",
   "prisma_funnel": {
-    "raw_records_retrieved": 464,
-    "dropped_missing_identifier": 12,
-    "duplicates_merged": 14,
-    "unique_candidates": 438,
-    "tier2_broad_coverage": 0,
+    "raw_records_retrieved": 697,
+    "dropped_missing_identifier": 9,
+    "duplicates_merged": 23,
+    "unique_candidates": 665,
+    "tier2_broad_coverage": 175,
     "tier1_human_anchored": 1
   },
   "tier1": {
@@ -77,13 +77,44 @@
     "paywall_abstract_only_rate": 0.0
   },
   "tier2": {
-    "total_rows": 0,
-    "valid_doi_rows": 0,
-    "promoted_to_tier1": 0,
-    "year_counts": {},
-    "source_type_counts": {},
-    "verification_status_counts": {},
-    "q1_layer_counts": {},
+    "total_rows": 175,
+    "valid_doi_rows": 135,
+    "promoted_to_tier1": 42,
+    "year_counts": {
+      "1977": 1,
+      "2002": 1,
+      "2009": 1,
+      "2012": 1,
+      "2016": 1,
+      "2017": 1,
+      "2020": 1,
+      "2021": 9,
+      "2022": 7,
+      "2023": 11,
+      "2024": 16,
+      "2025": 35,
+      "2026": 88,
+      "2027": 2
+    },
+    "source_type_counts": {
+      "peer_reviewed": 123,
+      "preprint": 44,
+      "industry_benchmark": 1,
+      "policy_document": 4,
+      "independent_audit": 3
+    },
+    "verification_status_counts": {
+      "active": 134,
+      "url_manual_check": 40,
+      "retracted": 1
+    },
+    "q1_layer_counts": {
+      "L3_incentive_pollution": 66,
+      "mixed": 12,
+      "NA": 75,
+      "L2_observation_proxy": 6,
+      "L1_natural_complexity": 16
+    },
     "api_unmatched_rate": 0.0
   },
   "dual_extraction_audit": {

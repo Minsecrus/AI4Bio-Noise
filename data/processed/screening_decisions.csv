@@ -1,0 +1,666 @@
+﻿candidate_id,decision,score,module_tags,q1_layer,reason,year,doi,title
+C0001,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,,"Artificial Intelligence in Computational Drug Discovery: Reproducibility, Validation, and Decision Stability"
+C0002,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2024,10.1038/s41592-023-02144-y,scPerturb: harmonized single-cell perturbation data
+C0003,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2021,10.1016/j.xpro.2021.100644,Co-immunoprecipitation and semi-quantitative immunoblotting for the analysis of protein-protein interactions
+C0004,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2021,10.1038/s41592-021-01202-7,Towards reproducibility in large-scale analysis of protein–protein interactions
+C0005,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.5281/zenodo.25390756,BoundCell: guaranteed proportions of responding cells and donor requirements for paired single-cell perturbation studies
+C0006,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2024,10.1093/bib/bbae076,Cracking the black box of deep sequence-based protein–protein interaction prediction
+C0007,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2025,10.1016/j.csbj.2025.11.037,Challenges in predicting protein-protein interactions of understudied viruses: Arenavirus-human interactions
+C0008,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2024,10.1021/acs.jproteome.4c00308,Optimized Automated Workflow for BioID Improves Reproducibility and Identification of Protein–Protein Interactions
+C0009,include,15.0,Q1-SingleCell,NA,included_score=15.0,2026,10.5281/zenodo.24412044,Executable evaluation-unit audit for uncertainty claims in single-cell perturbation benchmarks - release set R21.1
+C0010,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2022,10.3389/fmicb.2022.872306,Structure and Protein-Protein Interactions of Ice Nucleation Proteins Drive Their Activity
+C0011,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2024,10.34133/hds.0113,Toward Unified AI Drug Discovery with Multimodal Knowledge
+C0012,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.48623/aperta.286927,Protein-protein interaction dataset for Saccharomyces cerevisiae (DIP v20160731)
+C0013,exclude,6.0,Q1-Protein,L3_incentive_pollution,excluded_tier2_cap_rank,2025,10.1093/bioinformatics/btaf228,CATH-ddG: towards robust mutation effect prediction on protein–protein interactions out of CATH homologous superfamily
+C0014,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2025,10.1016/j.mocell.2025.100301,Methods for detecting protein-protein interactions
+C0015,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.5281/zenodo.23770894,AI-DRIVEN DRUG DISCOVERY: A MACHINE LEARNING FRAMEWORK FOR ACCELERATING DRUG DEVELOPMENT AND PREDICTING DRUG EFFICACY
+C0016,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2022,10.1038/s41467-022-28865-w,Improved prediction of protein-protein interactions using AlphaFold2
+C0017,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2023,10.3389/fmolb.2023.1230922,Engagement of intrinsic disordered proteins in protein–protein interaction
+C0018,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2021,10.5281/zenodo.5595036,Towards a reproducible interactome: semantic-based detection of redundancies to unify protein-protein interaction databases
+C0019,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2022,10.3390/membranes12090844,Applications of Molecular Dynamics Simulation in Protein Study
+C0020,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2024,10.1093/nar/gkae858,PerturBase: a comprehensive database for single-cell perturbation data analysis and visualization
+C0021,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2021,10.3390/life11030225,"Recent Progress Using De Novo Design to Study Protein Structure, Design and Binding Interactions"
+C0022,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2025,10.1126/science.adt1630,Predicting protein-protein interactions in the human proteome
+C0023,exclude,4.75,Q1-SingleCell;Q2-Quantification,NA,excluded_below_relevance_threshold,2026,10.17632/cvmzv4bntz,SGM scBoundary Supplementary Software for Frozen Selective-Prediction Evaluation
+C0024,exclude,6.5,Q1-Protein,L3_incentive_pollution,excluded_tier2_cap_rank,2021,,Is there data leakage in protein-protein interaction prediction using knowledge graphs?
+C0025,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.1002/jemt.70147,Automated FRET Analysis for Enhanced Characterization of Protein–Protein Interactions
+C0026,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.64898/2026.02.12.705613,Genome-wide single-cell perturbation screens with VIPerturb-seq
+C0027,exclude,2.5,Q1-Protein,NA,excluded_below_relevance_threshold,2024,10.1038/s41467-024-49780-2,Stability Oracle: a structure-based graph-transformer framework for identifying stabilizing mutations
+C0028,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2025,10.1093/nar/gkaf361,PLIP 2025: introducing protein–protein interactions to the protein–ligand interaction profiler
+C0029,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.1007/978-3-032-10634-6_6,Simplifying Bioinformatics Analyses with docknrun
+C0030,include,11.5,Q1-ClinicalDrug;Q3-RawDatabases,L3_incentive_pollution,included_score=11.5,2026,10.58532/nbennur3333c8,DATA FOUNDATIONS FOR AI DRUG DISCOVERY
+C0031,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.5281/zenodo.22874758,EGFR-AI Drug Discovery Computational Workflow
+C0032,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2021,10.1093/bioinformatics/btab849,InDeep: 3D fully convolutional neural networks to assist in silico drug design on protein–protein interactions
+C0033,exclude,4.0,Q1-Protein,NA,excluded_below_relevance_threshold,2024,10.1101/2024.07.17.603980,PINDER: The protein interaction dataset and evaluation resource
+C0034,exclude,1.75,Q1-CancerPreclinical,NA,excluded_below_relevance_threshold,2026,10.5281/zenodo.23434554,Detection without prediction: an empirical capability boundary for covariance-driven single-perturbation models
+C0035,include,10.75,Q1-SingleCell,NA,included_score=10.8,2026,10.5281/zenodo.24768951,MetalWaltz/cellular-perturbation-benchmark: Norman K562 Reproducibility Package v1.0.1
+C0036,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.1016/b978-0-443-49253-2.00006-4,Challenges in docking accuracy and reproducibility
+C0037,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2024,10.48550/arxiv.2404.10457,Revealing data leakage in protein interaction benchmarks
+C0038,exclude,3.75,Q1-Protein,NA,excluded_below_relevance_threshold,2021,10.1007/s00249-021-01532-6,Reproducibility and accuracy of microscale thermophoresis in the NanoTemper Monolith: a multi laboratory benchmark study
+C0039,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.1038/s42256-025-01176-7,A flaw in using pretrained protein language models in protein–protein interaction inference models
+C0040,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2025,10.1093/bib/bbaf277,Fusion of spatiotemporal and network models to prioritize multiscale effects in single-cell perturbations
+C0041,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2022,10.1038/s41598-022-12201-9,Prediction of protein–protein interaction using graph neural networks
+C0042,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.64898/2026.02.23.707496,FLIP2: Expanding Protein Fitness Landscape Benchmarks for Real-World Machine Learning Applications
+C0043,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2025,10.1016/j.cels.2025.101245,Explainable modeling of single-cell perturbation data using attention and sparse dictionary learning
+C0044,exclude,6.25,Q1-Protein,NA,excluded_tier2_cap_rank,2021,10.1073/pnas.2014866118,Protein structure–based gene expression signatures
+C0045,include,10.0,Q1-SingleCell,NA,included_score=10.0,2026,10.64898/2026.11.03.763980,RAPTORGraph: graph-based pathway modeling for causal discovery in single-cell perturbations
+C0046,include,8.5,Q1-Protein,L1_natural_complexity,included_score=8.5,2023,10.1016/j.csbj.2023.05.009,Topological data analysis of protein structure and inter/intra-molecular interaction changes attributable to amino acid mutations
+C0047,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2025,,Exploring Residue Complementarity in Protein-Protein Interactions through Multimodal Representation Learning
+C0048,include,11.25,Q1-SingleCell,NA,included_score=11.2,2026,10.64898/2026.11.02.763678,Spectral Adaptive Repositioning for Flow-Based Single-Cell Perturbation Modeling
+C0049,exclude,5.5,Q1-SingleCell,NA,excluded_tier2_cap_rank,2026,10.5281/zenodo.23047943,A virtual screen that could not have succeeded: scoring metrics that rank by effect size and report it as efficacy
+C0050,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.5281/zenodo.21543558,Preprocessed Norman (2019) Perturb-seq dataset for scDisentangle
+C0051,exclude,2.5,Q1-Protein,NA,excluded_below_relevance_threshold,2025,10.1093/bioinformatics/btaf192,Deep learning models for unbiased sequence-based PPI prediction plateau at an accuracy of 0.65
+C0052,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.1007/s40828-026-00233-x,The new alchemists: AI-driven discovery of functional molecules and catalytic materials
+C0053,exclude,6.0,Q1-Protein,L3_incentive_pollution,excluded_tier2_cap_rank,2023,10.14293/gof.23.40,Cracking the black box of deep sequence-based protein-protein interaction prediction
+C0054,exclude,2.5,Q1-Protein,NA,excluded_below_relevance_threshold,2026,10.1093/bioinformatics/btag150,Enhancing mutation impact prediction in protein-protein interactions through interpretable graph-based multi-level feature interactions
+C0055,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2021,10.3762/bjoc.17.28,19F NMR as a tool in chemical biology
+C0056,include,8.25,Q1-ClinicalDrug;Q2-Quantification;Q1-Protein,mixed,included_score=8.2,2026,10.2147/dddt.s655569,Artificial Intelligence in Drug Discovery and Virtual Screening: A Critical Review of the Evolution from Classical Computer-Aided Drug Design to Deep Learning
+C0057,exclude,6.5,Q1-ClinicalDrug,L3_incentive_pollution,excluded_tier2_cap_rank,2026,10.51847/ipqz02gzus,"Benchmarking AI for Natural Product Drug Discovery: Data Integrity, Model Robustness, Mechanistic Validity, and Translational Utility"
+C0058,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2025,10.1093/bib/bbaf685,Component puzzle protein–protein interaction prediction
+C0059,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.5281/zenodo.19116059,MyoF Structure Analysis
+C0060,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2023,10.24963/ijcai.2023/554,SemiGNN-PPI: Self-Ensembling Multi-Graph Neural Network for Efficient and Generalizable Protein–Protein Interaction Prediction
+C0061,include,12.25,Q1-SingleCell,NA,included_score=12.2,2026,10.64898/2026.10.30.763081,Single-cell perturbation prediction near experimental reproducibility with GENESIS
+C0062,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.1111/nph.71772,Computational biology for plant immunity: from structure prediction and protein-protein interactions to bioengineered disease resistance
+C0063,exclude,6.0,Q1-Protein,L3_incentive_pollution,excluded_tier2_cap_rank,2026,10.64898/2026.12.18.775253,Data Leakage and Evaluation Bias in Protein Function Prediction with Protein Language Models
+C0064,exclude,2.75,Q1-Protein,NA,excluded_below_relevance_threshold,2026,10.64898/2026.12.06.771465,Proteome-Scale Protein Interaction Prediction by Vector Retrieval and Confounder-Aware Evaluation
+C0065,include,11.75,Q1-SingleCell,NA,included_score=11.8,2026,10.64898/2026.10.05.756906,A split-control criterion for few-shot adaptation in single-cell perturbation prediction
+C0066,include,16.5,Q1-SingleCell,L1_natural_complexity,included_score=16.5,2026,10.1093/bioinformatics/btag747,Dynamic graph prior-guided latent adaptation for generalizable single-cell perturbation response prediction
+C0067,include,9.25,Q1-SingleCell,NA,included_score=9.2,2026,10.64898/2026.11.12.766125,Graph-guided flow matching enables biologically informed prediction at single-cell resolution
+C0068,include,10.5,Q1-ClinicalDrug,NA,included_score=10.5,2026,10.3390/ph19060916,"AI in Drug Discovery: Clinical Failures, Regulatory Reality, and the Validation Crisis Behind the Hype"
+C0069,exclude,6.25,Q1-ClinicalDrug;Q3-ClosedLoop,NA,excluded_tier2_cap_rank,2026,10.2174/0115734099491620260915174557,Revolution of Computer-assisted Drug Design: The Transformative Role of Artificial Intelligence
+C0070,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.3390/biology15141137,"Artificial Intelligence Research for Complex Biological Systems: Integrating Data, Models, and Biological Knowledge"
+C0071,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.3389/fbinf.2026.2001675,SelCysML: a hybrid ML-BLAST pipeline for the automated identification and functional annotation of bacterial selenoproteins
+C0072,exclude,1.75,Q1-Protein,NA,excluded_below_relevance_threshold,2026,10.1038/s41467-026-73885-5,Improving protein and protein interactions using pseudo-dimers derived from monomeric proteins
+C0073,include,8.0,Q1-Protein,L1_natural_complexity,included_score=8.0,2026,10.1007/s12539-026-00842-7,A Bimodal Graph Neural Network with Transfer Learning and Contrastive Learning for Protein-Protein Interaction Site Prediction
+C0074,include,10.75,Q1-SingleCell,L3_incentive_pollution,included_score=10.8,2026,10.3390/genes17070816,A Neural-Network-Free Calibration Matches or Beats Deep Single-Cell Perturbation Response Models Across Four Datasets
+C0075,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.1016/j.cbpa.2026.102703,Prediction of protein-protein interactions and co-complex models with deep learning
+C0076,include,7.75,Q1-ClinicalDrug,NA,included_score=7.8,2026,10.3390/cimb48050532,"AI and Machine Learning for Proteomics-Driven Drug Discovery: Methods, Tools, and Best Practices"
+C0077,include,11.5,Q1-SingleCell,L2_observation_proxy,included_score=11.5,2026,10.1093/bib/bbag482,scDRP: disentangled representation learning for predicting single-cell responses to perturbations and estimating individual treatment effects
+C0078,exclude,4.0,Q1-Protein,NA,excluded_below_relevance_threshold,2026,10.1093/nar/gkag1183,HIPPIE 3.0: expanding experimental evidence for mining and predicting protein interaction networks
+C0079,exclude,2.75,Q1-SingleCell,NA,excluded_below_relevance_threshold,2026,10.1371/journal.pone.0359583,Disease-first public-data integration with local virtual knockout prioritizes shared proteins linking osteoarthritis and osteoporosis
+C0080,include,9.0,Q1-ClinicalDrug;Q1-CancerPreclinical,NA,included_score=9.0,2027,10.1016/j.compbiolchem.2026.109444,"AI-driven drug repurposing: Methods, platforms, and translational applications"
+C0081,include,12.5,Q3-ClosedLoop;Q1-CancerPreclinical;Q1-ClinicalDrug,L1_natural_complexity,included_score=12.5,2026,10.1002/cam4.72193,Closing the Translational Gap: Closed-Loop AI Discovery Frameworks for Experimental Validation and Clinical Implementation in Cancer Therapeutics
+C0082,exclude,5.25,Q1-ClinicalDrug,L1_natural_complexity,excluded_below_min_score,2026,10.1016/j.jhep.2026.07.029,Reproducibility of biomarkers in MASLD: A benchmark for clinically meaningful change in serially measured non-invasive tests
+C0083,exclude,6.0,Q1-Protein,L3_incentive_pollution,excluded_tier2_cap_rank,2026,10.1093/abt/tbag053,PPBind-3D/1D: protein-protein binding affinity prediction for structural and sequence data
+C0084,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.1371/journal.pone.0363655,"Network toxicology and molecular docking identify candidate molecular links between bis (1,3-dichloro-2-propyl) phosphate and esophageal squamous cell carcinoma"
+C0085,exclude,6.25,Q1-Protein,NA,excluded_tier2_cap_rank,2026,10.34133/csbj.0200,Dual Cross-Attention Network for Hierarchical Feature Fusion in Protein-Protein Interaction Prediction
+C0086,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.1002/cns.71279,Acute-Phase Serum Proteomic Profiling Identifies a Six-Protein Signature for Predicting Post-Stroke Cognitive Impairment: A Prospective Cohort Study
+C0087,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.3390/ijms27083412,Ion-Channel-Mediated Drug Repurposing Opportunities Validated by Single-Cell Perturbation in Colorectal Cancer
+C0088,include,12.25,Q1-SingleCell,L2_observation_proxy,included_score=12.2,2026,10.1093/bioinformatics/btag727,scLDM: a conditional diffusion framework for single-cell perturbation prediction
+C0089,exclude,6.5,Q1-CancerPreclinical;Q1-ClinicalDrug,NA,excluded_tier2_cap_rank,2026,10.1016/j.drudis.2025.104567,In silico Drug Discovery: Bridging the Gaps in Preclinical Translation
+C0090,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.1002/cmdc.70564,From Generative Molecular Design to Agentic Artificial Intelligence in Drug Discovery
+C0091,exclude,2.5,Q1-SingleCell,NA,excluded_below_relevance_threshold,2026,10.3389/fgene.2026.1875740,Molecular characterization and pathogenicity stratification of &lt;i&gt;YWHAG&lt;/i&gt; missense variants in developmental and epileptic encephalopathy
+C0092,exclude,1.75,Q1-Protein,NA,excluded_below_relevance_threshold,2026,10.1049/syb2.70066,Exploring the Power of Machine Learning in Analysing Protein-Protein Sequences
+C0093,exclude,3.75,Q1-SingleCell,NA,excluded_below_relevance_threshold,2026,10.1002/fsn3.72503,Computational Prediction of the Therapeutic Mechanisms From the Turmeric-Pueraria-Coix Seed Botanical Formula in Rheumatoid Arthritis
+C0094,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.1007/s12035-026-06169-0,NeuroBase: A Web-Based Transcriptomic Resource and R Package for Cross-Disorder Analysis of Neurodegenerative and Neuropsychiatric Diseases
+C0095,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.1016/j.jcmg.2026.08.005,&lt;sup&gt;124&lt;/sup&gt;Iodine Evuzamitide Positron Emission Tomography in Patients With Established or Suspected Cardiac Amyloidosis
+C0096,exclude,7.0,Q1-Protein,L3_incentive_pollution,excluded_tier2_cap_rank,2026,10.1371/journal.pcbi.1014963,TopoPPI: A geometry-aware platform for visualization and low-distortion mapping of protein-protein interaction interfaces
+C0097,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.1093/bioadv/vbag348,SynthProteomics: a probabilistic fuzzy rule-based framework for synthetic clinical and proteomics data simulation in endometrial cancer research
+C0098,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.1186/s13321-026-01251-0,Smiles-based bioactivity prediction through molecular encoder selection and data augmentation
+C0099,exclude,6.0,Q1-Protein,NA,excluded_tier2_cap_rank,2026,10.3390/ijms27136034,"Machine Learning and Deep Learning Frameworks for Human-Virus Protein-Protein Interaction Prediction: Emerging Architectures, Methods, Benchmarks, and Challenges"
+C0100,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.1093/bioinformatics/btag733,Information leakage in enzyme-substrate prediction
+C0101,exclude,2.75,Q1-CancerPreclinical;Q1-SingleCell,NA,excluded_below_relevance_threshold,2026,10.3389/fonc.2026.2026689,Next-generation proteomic platforms for hepatocellular carcinoma: bridging technology and clinical application
+C0102,exclude,6.25,Q1-CancerPreclinical,NA,excluded_tier2_cap_rank,2026,10.1038/s41698-026-01705-6,Decoding small cell lung cancer vulnerabilities: the AI pathway to next-gen therapeutics
+C0103,include,9.25,Q1-CancerPreclinical,NA,included_score=9.2,2026,10.12659/msm.953607,Molecular Determinants of Treatment Resistance in Cervical Cancer: A Systematic Review and Integrative Bioinformatic Analysis of Publicly Available Datasets
+C0104,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.1371/journal.pcbi.1014965,Biophysically grounded deep learning improves protein-protein ΔΔG prediction
+C0105,include,14.5,Q1-SingleCell,NA,included_score=14.5,2026,10.1126/sciadv.aed3414,A systematic comparison of single-cell perturbation response prediction models
+C0106,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.21542/gcsp.2026.14,An &lt;i&gt;in silico&lt;/i&gt; bioinformatics framework for prioritizing candidate genes in the coronary no-reflow phenomenon
+C0107,exclude,1.75,Q1-Protein,NA,excluded_below_relevance_threshold,2026,10.1002/advs.202521310,Rapid Proteome-Wide Discovery of Protein-Protein Interactions With ppIRIS
+C0108,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.1371/journal.pcbi.1014698,PCIPG: A comprehensive framework for protein complex identification based on a probabilistic graphical model
+C0109,exclude,1.75,Q1-Protein,NA,excluded_below_relevance_threshold,2026,10.1021/acsinfecdis.6c00521,Artificial Intelligence-Integrated Proteome-Wide Target Prioritization for Drug Discovery against Multidrug-Resistant Neisseria gonorrhoeae
+C0110,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.1093/bib/bbag363,Accurate prediction of asparagine deamidation in biologics using advanced machine learning models
+C0111,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.1186/s12859-026-06491-3,Protein language models are accidental taxonomists
+C0112,include,12.25,Q1-CancerPreclinical,L1_natural_complexity,included_score=12.2,2026,10.1371/journal.pone.0358440,Computational screening of oncogenic genetic variations in tumor suppressor proteins driving gastric cancer pathogenesis
+C0113,include,11.5,Q1-CancerPreclinical;Q1-ClinicalDrug,L1_natural_complexity,included_score=11.5,2026,10.3389/fonc.2026.2034853,From cancer complexity to therapeutic precision: harnessing AI for next-generation anticancer therapeutics
+C0114,exclude,2.5,Q1-SingleCell,NA,excluded_below_relevance_threshold,2026,10.3389/fcimb.2026.1928207,SLC17A9 as a shared inflammation-associated candidate gene in periodontitis and Alzheimer's disease: bioinformatics analysis and experimental validation
+C0115,include,9.25,Q1-CancerPreclinical,L3_incentive_pollution,included_score=9.2,2026,10.3390/ijms27125629,Comparative Analysis of Serum and Tissue miRNA Expression Profiles and Regulatory Pathways in Early-Stage Ovarian Cancer Using Public Databases
+C0116,include,10.0,Q1-SingleCell;Q1-CancerPreclinical,NA,included_score=10.0,2026,10.3389/fgene.2026.1982712,"AI and computational methods for reconstructing cell-state-specific gene regulatory networks from single-cell transcriptome and chromatin accessibility data in cancer: methods, applications, and perspectives"
+C0117,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.1007/s12035-026-06258-0,Integrative Transcriptomic and Interactome Analyses Prioritize Candidate Genes for Alzheimer's Disease
+C0118,exclude,7.25,Q1-Protein,NA,excluded_tier2_cap_rank,2026,10.1371/journal.pone.0354805,Virtual screening of Kocuria oceani AT-1 metabolites as potential maize growth regulators under drought conditions using molecular docking and dynamics simulation
+C0119,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2024,10.1186/s13321-025-01108-y,How Evaluation Choices Distort the Outcome of Generative Drug Discovery
+C0120,include,9.0,Q1-ClinicalDrug,NA,included_score=9.0,2024,,Data-centric challenges with the application and adoption of artificial intelligence for drug discovery
+C0121,include,8.5,Q1-Protein;Q3-Matrix,L1_natural_complexity,included_score=8.5,2025,,Non-Canonical Crosslinks Confound Evolutionary Protein Structure Models
+C0122,include,12.0,Q1-SingleCell,NA,included_score=12.0,2026,,Causal Path Analysis from Perturbational and Population-Scale Single-Cell Data with Multiscale Confounding and Measurement Error
+C0123,include,12.25,Q1-SingleCell,mixed,included_score=12.2,2026,,DRIFT: Disentangled Responsive-Invariant Flow Transport for Single-Cell Perturbation Prediction
+C0124,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,,"A Triple-Modal Contrastive Learning Framework with Sequence, Graph, and 3D Features for Drug-Target Interaction Prediction"
+C0125,exclude,1.75,Q1-Protein,NA,excluded_below_relevance_threshold,2026,,Context-aware Graph Causality Inference for Few-Shot Molecular Property Prediction
+C0126,exclude,4.75,Q1-Protein,NA,excluded_below_relevance_threshold,2025,,Beyond Simple Concatenation: Fairly Assessing PLM Architectures for Multi-Chain Protein-Protein Interactions Prediction
+C0127,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2024,,An Improved Metric and Benchmark for Assessing the Performance of Virtual Screening Models
+C0128,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,,MSAlign: Aligning Molecule and Mass Spectra Representations for Metabolite Identification
+C0129,exclude,2.75,Q3-RawDatabases,NA,excluded_below_relevance_threshold,2026,,Can phenotypic activity be predicted without experimental readouts?
+C0130,include,9.0,Q1-Protein,L3_incentive_pollution,included_score=9.0,2023,,Leak Proof PDBBind: A Reorganized Dataset of Protein-Ligand Complexes for More Generalizable Binding Affinity Prediction
+C0131,exclude,7.0,Q1-SingleCell,NA,excluded_tier2_cap_rank,2025,,Interpretable Clustering with Adaptive Heterogeneous Causal Structure Learning in Mixed Observational Data
+C0132,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2025,,MuCoS: Efficient Drug Target Discovery via Multi Context Aware Sampling in Knowledge Graphs
+C0133,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,,Feature Space Selection and Heterogeneous Effect Estimation for Blood-Brain Barrier Permeability: A Random Forest to the Generalized Random Forest Pipeline
+C0134,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2025,,Multi-omic Causal Discovery using Genotypes and Gene Expression
+C0135,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,,Answer Probing-Guided Search for Diverse Solution Exploration of LLMs
+C0136,include,12.5,Q1-SingleCell,L1_natural_complexity,included_score=12.5,2026,,VCBench: Benchmarking virtual cell models for in-the-wild perturbation response
+C0137,exclude,2.75,Q3-RawDatabases,NA,excluded_below_relevance_threshold,2025,10.1109/kst67832.2026.11431952,Diagnosing Heteroskedasticity and Resolving Multicollinearity Paradoxes in Physicochemical Property Prediction
+C0138,exclude,2.5,Q1-Protein;Q1-ClinicalDrug,NA,excluded_below_relevance_threshold,2026,,CrossLLM-Mamba: Multimodal State Space Fusion of LLMs for RNA Interaction Prediction
+C0139,exclude,1.75,Q1-ClinicalDrug,NA,excluded_below_relevance_threshold,2026,,Effective Biological Representation Learning by Masking Gene Expression
+C0140,exclude,4.75,Q1-ClinicalDrug,NA,excluded_below_relevance_threshold,2024,,GATher: Graph Attention Based Predictions of Gene-Disease Links
+C0141,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2025,,SOC-DGL: Social Interaction Behavior Inspired Dual Graph Learning Framework for Drug-Target Interaction Identification
+C0142,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,,Re-analysis of the Human Transcription Factor Atlas Recovers TF-Specific Signatures from Pooled Single-Cell Screens with Missing Controls
+C0143,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2025,10.1016/s0140-6736(25)01528-4,The Lancet–World Conferences on Research Integrity Foundation Commission on Research Integrity
+C0144,exclude,3.5,Q2-Quantification,NA,excluded_below_relevance_threshold,2021,10.1007/s11192-021-03907-0,A multi-perspective analysis of retractions in life sciences
+C0145,exclude,7.25,Q2-Quantification,L3_incentive_pollution,excluded_tier2_cap_rank,2025,10.1177/25152459251348431,Bestiary of Questionable Research Practices in Psychology
+C0146,include,12.0,Q2-Quantification,L3_incentive_pollution,included_score=12.0,2025,10.1080/21655979.2025.2542668,Tackling paper mills requires us to prevent future contamination and clean up the past – the case of the journal Bioengineered
+C0147,include,8.0,Q2-Quantification,L3_incentive_pollution,included_score=8.0,2025,10.1007/s00210-025-04275-9,Fake publications in biomedical science: red-flagging method indicates mass production
+C0148,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2022,10.1098/rsos.220946,Replication concerns in sports and exercise science: a narrative review of selected methodological issues in the field
+C0149,include,8.0,Q2-Quantification,NA,included_score=8.0,2023,10.1002/bimj.202200091,Pitfalls and potentials in simulation studies: Questionable research practices in comparative simulation studies allow for spurious claims of superiority of any method
+C0150,exclude,3.25,Q2-Quantification,NA,excluded_below_relevance_threshold,2024,10.1002/1873-3468.15018,Five problems plaguing publishing in the life sciences—and one common cause
+C0151,exclude,5.25,Q2-Quantification,NA,excluded_below_min_score,2023,10.1186/s12916-023-03048-6,Evidence of questionable research practices in clinical prediction models
+C0152,include,10.0,Q2-Quantification,NA,included_score=10.0,2023,10.36850/jrn.2023.e44,"Quantifying, and correcting for, the impact of questionable research practices on false discovery rates in psychological science"
+C0153,include,11.5,Q2-Quantification;Q1-CancerPreclinical;Meta-ReviewBench,L3_incentive_pollution,included_score=11.5,2025,10.1001/jamanetworkopen.2025.15160,Citation Contamination by Paper Mill Articles in Systematic Reviews of the Life Sciences
+C0154,exclude,3.5,Q2-Quantification,NA,excluded_below_relevance_threshold,2021,10.3346/jkms.2021.36.e165,"Retractions, Fake Peer Reviews, and Paper Mills"
+C0155,include,11.5,Q2-Quantification,L3_incentive_pollution,included_score=11.5,2025,10.48448/syfg-5841,Characterizing Problematic Images in Retracted Scientific Articles
+C0156,exclude,6.25,Q2-Quantification;Q1-ClinicalDrug,L3_incentive_pollution,excluded_tier2_cap_rank,2026,10.48550/arxiv.2606.04220,Dead Science Walking: Publication Bias and the AI Scientist Pipeline
+C0157,include,15.5,Q2-Quantification,L3_incentive_pollution,included_score=15.5,2026,10.31222/osf.io/sz2ju_v1,Scientific Misconduct in the 21st Century: A Systematic Review of Retractions in Biomedical Journals
+C0158,exclude,6.75,Q2-Quantification,L3_incentive_pollution,excluded_tier2_cap_rank,2025,10.1080/08989621.2025.2472016,Self-plagiarism: A retrospective study of its prevalence and patterns across scientific disciplines
+C0159,include,10.75,Q2-Quantification;Q4-Policy,L3_incentive_pollution,included_score=10.8,2026,10.21203/rs.3.rs-8579411/v1,Analysis of the retraction papers in microRNA field from Chinese scholars between 2009 to 2022
+C0160,include,14.5,Q2-Quantification,L3_incentive_pollution,included_score=14.5,2022,10.1136/bmj-2022-071517,Retracted papers originating from paper mills: cross sectional study
+C0161,include,9.75,Q2-Quantification,L3_incentive_pollution,included_score=9.8,2023,10.1016/j.rmal.2023.100064,"On the frequency, prevalence, and perceived severity of questionable research practices"
+C0162,include,100.0,Q2-Quantification,L3_incentive_pollution,flagship_seed_anchor,2022,10.1371/journal.pone.0263023,"Prevalence of questionable research practices, research misconduct and their potential explanatory factors: A survey among academic researchers in The Netherlands"
+C0163,include,10.75,Q2-Quantification;Q4-Policy,L3_incentive_pollution,included_score=10.8,2026,10.5281/zenodo.20077898,"The Commercialization of Authorship: A Critical Analysis of Paper Mills, Sold Authorship, and the Erosion of Research Integrity"
+C0164,exclude,7.0,Q2-Quantification,L3_incentive_pollution,excluded_tier2_cap_rank,2026,10.62940/als.v13i0.4256,Correction: Understanding the Role of Genetics in Tumour and Cancer Biology
+C0165,include,8.5,Q2-Quantification,L3_incentive_pollution,included_score=8.5,2021,10.1007/s11948-021-00351-4,Questionable Research Practices and Misconduct Among Norwegian Researchers
+C0166,exclude,5.0,Q2-Quantification,L3_incentive_pollution,excluded_below_min_score,2022,10.1093/oso/9780190938550.003.0006,Strengths and Weaknesses of Meta-Analyses
+C0167,exclude,6.5,Q2-Quantification,NA,excluded_tier2_cap_rank,2025,10.1016/s2213-2600(25)00117-1,The rising threat of predatory journals and paper mills in respiratory medicine and research
+C0168,include,11.5,Q2-Quantification,L3_incentive_pollution,included_score=11.5,2026,10.1007/s11192-026-05549-6,The retraction problem in collaborations with Saudi Arabia: evidence from 2014–2023
+C0169,exclude,5.5,Q2-Quantification,L3_incentive_pollution,excluded_tier2_cap_rank,2021,10.12688/f1000research.51746.4,Stage 2 Registered Report: Anomalous perception in a Ganzfeld condition - A meta-analysis of more than 40 years investigation
+C0170,exclude,3.5,Q2-Quantification,NA,excluded_below_relevance_threshold,2022,10.1177/01410768221075881,Citation bias: questionable research practice or scientific misconduct?
+C0171,include,10.0,Q4-Policy;Q2-Quantification,L3_incentive_pollution,included_score=10.0,2022,10.21203/rs.3.rs-2210688/v1,A step forward in introducing registered reports to the vision science community
+C0172,exclude,2.5,Q4-Policy,NA,excluded_below_relevance_threshold,2021,10.5334/hpb.30,"Leonardo da Vinci, preregistration and the Architecture of Science: Towards a More Open and Transparent Research Culture"
+C0173,include,10.75,Q4-Policy,NA,included_score=10.8,2021,10.1177/0741932521996459,Registered Reports in Special Education: Introduction to the Special Series
+C0174,exclude,5.5,Q2-Quantification,L3_incentive_pollution,excluded_tier2_cap_rank,2022,10.31235/osf.io/rkyf7,Revisiting the replication crisis without false positives
+C0175,exclude,-10.0,,NA,excluded_offtopic_title_domain,2026,10.3390/publications14040086,Analysis of Retractions in Construction and BIM Research: Two Patterns of Retraction
+C0176,exclude,3.5,Q2-Quantification,NA,excluded_below_relevance_threshold,2022,10.1007/s10067-022-06198-9,Threats to scholarly research integrity arising from paper mills: a rapid scoping review
+C0177,include,11.5,Q2-Quantification,L3_incentive_pollution,included_score=11.5,2026,10.17059/ekon.reg.2026-4-1,"Changing Journal Policy in Response to the Growing Flow of Manuscripts: AI, Paper Mills, and the “Publish or Perish” Strategy"
+C0178,include,9.25,Q2-Quantification,L3_incentive_pollution,included_score=9.2,2023,10.1007/s00210-023-02850-6,Metadata analysis of retracted fake papers in Naunyn-Schmiedeberg’s Archives of Pharmacology
+C0179,include,10.0,Q2-Quantification,L3_incentive_pollution,included_score=10.0,2021,10.1002/1873-3468.14143,The raw truth about paper mills
+C0180,include,11.0,Q4-Policy,NA,included_score=11.0,2026,10.1080/0142159x.2026.2740160,"Promoting transparency, reproducibility, and rigor: Medical teacher launches registered reports"
+C0181,exclude,3.5,Q2-Quantification,NA,excluded_below_relevance_threshold,2021,10.12688/f1000research.73893.2,Grant writing and grant peer review as questionable research practices
+C0182,include,11.5,Q2-Quantification,L3_incentive_pollution,included_score=11.5,2025,10.48448/2ejh-e127,Scale and Resilience in Organizations Enabling Systematic Scientific Fraud
+C0183,include,9.25,Q2-Quantification,L3_incentive_pollution,included_score=9.2,2024,10.1016/j.heliyon.2024.e38620,Retracted articles in scientific literature: A bibliometric analysis from 2003 to 2022 using the Web of Science
+C0184,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.1016/j.bjane.2026.844843,Integrity and trust in anesthesiology research: recognizing and combating scientific misconduct
+C0185,exclude,6.25,Q2-Quantification,NA,excluded_tier2_cap_rank,2022,10.53350/pjmhs22169415,Questionable Research Practices Among Dentists
+C0186,include,10.0,Q2-Quantification,L3_incentive_pollution,included_score=10.0,2026,10.1177/01655515261512321,"Fake peer review in the global research system: Trends, characteristics, and retraction dynamics"
+C0187,exclude,6.25,Q2-Quantification,L3_incentive_pollution,excluded_tier2_cap_rank,2024,10.1186/s41073-024-00151-x,"Investigating the links between questionable research practices, scientific norms and organisational culture"
+C0188,include,15.5,Q2-Quantification,L3_incentive_pollution,included_score=15.5,2026,10.21203/rs.3.rs-10726784/v1,Context-aware AI-assisted screening for image duplication in biomedical publications
+C0189,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.5281/zenodo.19487281,THE REPLICATION CRISIS IN MARKETING: A FIELD-SPECIFIC DIAGNOSIS AND PRESCRIPTIONS FOR IMPROVING METHODOLOGICAL RIGOR
+C0190,exclude,4.5,Q2-Quantification,NA,excluded_below_relevance_threshold,2021,10.1007/s11948-021-00310-z,Exploring the Gray Area: Similarities and Differences in Questionable Research Practices (QRPs) Across Main Areas of Research
+C0191,include,10.75,Q2-Quantification,L3_incentive_pollution,included_score=10.8,2024,10.1016/j.jclinepi.2024.111549,"Paper mill challenges: past, present, and future"
+C0192,exclude,7.0,Q2-Quantification,NA,excluded_tier2_cap_rank,2023,10.1214/23-sts904,Replication Success Under Questionable Research Practices—a Simulation Study
+C0193,exclude,1.75,Q2-Quantification,NA,excluded_below_relevance_threshold,2024,10.5555/uezpymtutd,Image integrity: Help us figure out the scale of the problem
+C0194,exclude,5.5,Q2-Quantification,L3_incentive_pollution,excluded_tier2_cap_rank,2026,10.31234/myspr,Stage 2 Registered Report: Anomalous perception in a Ganzfeld condition - A meta-analysis of more than 40 years investigation – A correction
+C0195,exclude,3.5,Q2-Quantification,NA,excluded_below_relevance_threshold,2026,10.1007/978-981-92-6913-6_19,A Multi-dimensional Analysis of Paper Mill Related Retractions in the Medical Field
+C0196,exclude,1.75,Q2-Quantification,NA,excluded_below_relevance_threshold,2023,10.5555/3pt7fbpboy,Image integrity: Help us figure out the scale of the problem
+C0197,include,12.75,Q2-Quantification;Q4-Policy,mixed,included_score=12.8,2025,,"Perception and experiences of questionable research practices in biomedical research of researchers, institutional leaders, and journal editor"
+C0198,exclude,5.0,Q2-Quantification,L3_incentive_pollution,excluded_below_min_score,2026,10.14201/orl.35338,Más allá de las normas: decisiones responsables en el proceso editorial biomédico
+C0199,include,9.25,Q2-Quantification,L3_incentive_pollution,included_score=9.2,2022,10.2478/fco-2022-0001,Tumor Biology's struggle to survive: A tough lesson for cancer and oncology research journals
+C0200,include,8.5,Q4-Policy;Q2-Quantification,L3_incentive_pollution,included_score=8.5,2025,,Encouraging Registered Reports: Metascience and tool development
+C0201,exclude,7.0,Q4-Policy;Q2-Quantification,L3_incentive_pollution,excluded_tier2_cap_rank,2024,10.1093/eurpub/ckae144.676,10.Q. Scientific session: Evolving landscape of scientific publishing practices: implications for public health
+C0202,include,10.5,Q2-Quantification,NA,included_score=10.5,2023,10.1371/journal.pone.0293310,Questionable research practices in competitive grant funding: A survey
+C0203,include,14.5,Q2-Quantification;Q4-Policy;Q1-CancerPreclinical,L3_incentive_pollution,included_score=14.5,2026,10.1093/bjd/ljag381,Paper mills in dermatology: a cross-sectional study of retracted publications
+C0204,exclude,6.0,Q4-Policy;Q2-Quantification;Meta-ReviewBench,L3_incentive_pollution,excluded_tier2_cap_rank,2026,10.3389/frma.2026.1833223,Artificial intelligence to enhance research integrity in evidence-based medicine: toward scalable trustworthiness assessment
+C0205,include,11.0,Q2-Quantification,L3_incentive_pollution,included_score=11.0,2026,10.1371/journal.pone.0356036,Gene symbol illusions in bioinformatics: An audit across 7.1 million PubMed Central papers
+C0206,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.3346/jkms.2026.41.e350,"Why Generative Artificial Intelligence Makes Biomedical Expertise More, Not Less, Important"
+C0207,exclude,6.25,Q2-Quantification,L3_incentive_pollution,excluded_tier2_cap_rank,2026,10.3390/pharmaceutics18121630,"RETRACTED: Ud-Din et al. Pre-Emptive Priming of Human Skin Improves Cutaneous Scarring and Is Superior to Immediate and Delayed Topical Anti-Scarring Treatment Post-Wounding: A Double-Blind Randomised Placebo-Controlled Clinical Trial. &lt;i&gt;Pharmaceutics&lt;/i&gt; 2021, &lt;i&gt;13&lt;/i&gt;, 510"
+C0208,exclude,6.25,Q2-Quantification,L3_incentive_pollution,excluded_tier2_cap_rank,2026,10.3390/pharmaceutics18121632,"RETRACTED: Yanes-Díaz et al. Antitumor Activity of Nanoparticles Loaded with PHT-427, a Novel AKT/PDK1 Inhibitor, for the Treatment of Head and Neck Squamous Cell Carcinoma. &lt;i&gt;Pharmaceutics&lt;/i&gt; 2021, &lt;i&gt;13&lt;/i&gt;, 1242"
+C0209,include,11.5,Q2-Quantification,L3_incentive_pollution,included_score=11.5,2026,10.1073/pnas.2623869123,"Evaluation of possibly fabricated references in 500,000 science, engineering, and computing papers"
+C0210,exclude,6.25,Q2-Quantification,mixed,excluded_tier2_cap_rank,2026,10.3390/biomedicines14112641,"RETRACTED: Ramírez-Coronel et al. Designing Effective Multi-Target Drugs and Identifying Biomarkers in Recurrent Pregnancy Loss (RPL) Using In Vivo, In Vitro, and In Silico Approaches. &lt;i&gt;Biomedicines&lt;/i&gt; 2023, &lt;i&gt;11&lt;/i&gt;, 879"
+C0211,exclude,7.75,Q2-Quantification,L3_incentive_pollution,excluded_tier2_cap_rank,2026,10.1186/s41073-026-00214-1,"Scientific misconduct, questionable research practices, and research climate: empirical approaches to integrity problems"
+C0212,exclude,4.0,Q2-Quantification,NA,excluded_below_relevance_threshold,2026,10.64898/2026.11.30.770142,Teaching reproducibility: a UK-wide comparison of undergraduate teaching in quantitative study design and analysis across four life science disciplines
+C0213,exclude,6.25,Q2-Quantification,L3_incentive_pollution,excluded_tier2_cap_rank,2026,10.3390/polym18141684,"RETRACTED: Sathish et al. Influence of Compression Molding Process Parameters in Mechanical and Tribological Behavior of Hybrid Polymer Matrix Composites. &lt;i&gt;Polymers&lt;/i&gt; 2021, &lt;i&gt;13&lt;/i&gt;, 4195"
+C0214,exclude,5.0,Q2-Quantification,L3_incentive_pollution,excluded_below_min_score,2026,10.1111/dewb.70011,What Retractions Tell Us About Research Integrity in Mexican Academia
+C0215,include,11.5,Q2-Quantification,L3_incentive_pollution,included_score=11.5,2026,10.47176/mjiri.40.20,Analysis of Retracted Publications in the Diabetes Literature
+C0216,include,100.0,Q1-CancerPreclinical;Q2-Quantification;Q3-Matrix,L3_incentive_pollution,flagship_seed_anchor,2026,10.1136/bmj-2025-087581,Machine learning based screening of potential paper mill publications in cancer research: methodological and cross sectional study
+C0217,exclude,6.25,Q2-Quantification,L3_incentive_pollution,excluded_tier2_cap_rank,2026,10.3390/ijms27135852,"RETRACTED: Kim et al. The Angiogenesis Inhibitor ALS-L1023 from Lemon-Balm Leaves Attenuates High-Fat Diet-Induced Nonalcoholic Fatty Liver Disease Through Regulating the Visceral Adipose-Tissue Function. &lt;i&gt;Int. J. Mol. Sci.&lt;/i&gt; 2017, &lt;i&gt;18&lt;/i&gt;, 846"
+C0218,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.7554/elife.113403,Rethinking laboratory sustainability
+C0219,include,13.75,Q2-Quantification,L3_incentive_pollution,included_score=13.8,2026,10.1186/s41016-026-00444-8,Retractions of publications on central nervous system tumors based on the Retraction Watch Database
+C0220,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.17816/cp15879,"Let's Use ChatGPT for Research: Fictitious Citations, Who's Responsible?"
+C0221,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.1371/journal.pbio.3003905,"The long horizon of animal study preregistration: Attitudes, barriers, and myths"
+C0222,exclude,2.5,Q4-Policy;Meta-ReviewBench,NA,excluded_below_relevance_threshold,2026,10.3389/fonc.2026.2018725,AI-generated false information in biomedical research: pathways to patient harm and safeguards for the integrity of evidence
+C0223,include,9.25,Q2-Quantification;Q4-Policy,L3_incentive_pollution,included_score=9.2,2026,10.1002/acr.80005,"Retractions in Rheumatology: Trends, Causes, and Implications for Research Integrity"
+C0224,include,100.0,Q2-Quantification,L3_incentive_pollution,flagship_seed_anchor,2025,10.1073/pnas.2420092122,"The entities enabling scientific fraud at scale are large, resilient, and growing rapidly"
+C0225,include,12.75,Q2-Quantification,L3_incentive_pollution,included_score=12.8,2026,10.3346/jkms.2026.41.e84,Altmetric Activity and Scientific Integrity: A Retraction Analysis of PubMed-Indexed Social Media-Related Publications
+C0226,exclude,-10.0,,NA,excluded_offtopic_title_domain,2026,10.1038/s41551-026-01838-w,Retraction Note: Engineered outer membrane vesicles enhance solid tumour CAR-T cell therapy
+C0227,exclude,-10.0,,NA,excluded_offtopic_title_domain,2026,10.1186/s41073-026-00236-9,Retraction and correction of scientific articles due to conflicts of interest: a cross‑sectional analysis of the Retraction Watch database
+C0228,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.1038/s44319-026-00764-x,A call for preregistration of in vitro research : Pregistration as a tool to improve reproducibility and transparency
+C0229,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.4196/kjpp.26.189,What KJPP looks for: guidance from initial editorial screening
+C0230,exclude,-10.0,,NA,excluded_offtopic_title_domain,2026,10.1186/s12951-026-05067-w,Retraction Note: Liposome-lentivirus for miRNA therapy with molecular mechanism study
+C0231,include,16.5,Q2-Quantification,L3_incentive_pollution,included_score=16.5,2025,10.1186/s41073-025-00177-9,Identifying common patterns in journals that retracted papers from paper mills: a cross-sectional study
+C0232,exclude,-10.0,,NA,excluded_offtopic_title_domain,2026,10.1038/s41598-026-66445-w,Retraction Note: Functional kinomics establishes a critical node of volume-sensitive cation-Cl&lt;sup&gt;-&lt;/sup&gt; cotransporter regulation in the mammalian brain
+C0233,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.1007/s00210-026-05362-1,Is any research ever truly bias-free? The myth of objectivity in science
+C0234,exclude,-10.0,,NA,excluded_offtopic_title_domain,2026,10.1038/s41589-026-02346-3,Retraction Note: α-Ketoglutarate dictates AMPK protein synthesis for energy sensing in human cancers
+C0235,exclude,-10.0,,NA,excluded_offtopic_title_domain,2026,10.1038/s41467-026-77966-3,Retraction Note: LRRK2 kinase regulates α-synuclein propagation via RAB35 phosphorylation
+C0236,exclude,-10.0,,NA,excluded_offtopic_title_domain,2026,10.1038/s41467-026-74778-3,Retraction Note: A biomimetic hybrid nanoplatform for encapsulation and precisely controlled delivery of theranostic agents
+C0237,exclude,4.5,Q4-Policy;Q1-ClinicalDrug,NA,excluded_below_relevance_threshold,2026,10.1016/j.imr.2026.101385,"Research Ethics and Integrity and the Different Forms of Misconduct: Applications and Challenges in Traditional, Complementary, and Integrative Medicine Research"
+C0238,exclude,-10.0,,NA,excluded_offtopic_title_domain,2026,10.1038/s41467-026-74645-1,Retraction Note: Targeting 17q23 amplicon to overcome the resistance to anti-HER2 therapy in HER2+ breast cancer
+C0239,exclude,7.0,Q2-Quantification,mixed,excluded_tier2_cap_rank,2026,10.1261/rna.081131.126,Verification of human nucleotide sequence reagents and cell line identities in original circRNA articles published in high impact factor journals
+C0240,exclude,-10.0,,NA,excluded_offtopic_title_domain,2026,10.1038/s41467-026-79407-7,Author Correction: A sensitive red/far-red photoswitch for controllable gene therapy in mouse models of metabolic diseases
+C0241,exclude,-10.0,,NA,excluded_offtopic_title_domain,2026,10.1038/s41467-026-76428-0,Retraction Note: Proteogenomics of diffuse gliomas reveal molecular subtypes associated with specific therapeutic targets and immune-evasion mechanisms
+C0242,exclude,-10.0,,NA,excluded_offtopic_title_domain,2026,10.1038/s41467-026-76422-6,Retraction Note: Proteomic characterization identifies clinically relevant subgroups of soft tissue sarcoma
+C0243,include,9.0,Q2-Quantification,L3_incentive_pollution,included_score=9.0,2025,10.3390/ijms27010348,"RETRACTED: Dasari et al. Neferine Targets the Oncogenic Characteristics of Androgen-Dependent Prostate Cancer Cells via Inducing Reactive Oxygen Species. &lt;i&gt;Int. J. Mol. Sci.&lt;/i&gt; 2023, &lt;i&gt;24&lt;/i&gt;, 14242"
+C0244,exclude,-10.0,,NA,excluded_offtopic_title_domain,2026,10.1080/15384047.2026.2746185,Statement of Retraction: Long noncoding RNA MALAT1 knockdown inhibits progression of anaplastic thyroid carcinoma by regulating miR-200a-3p/FOXA1
+C0245,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.4082/kjfm.26.0364,"The price of knowledge: costs, access, and equity in scholarly publishing"
+C0246,exclude,-10.0,,NA,excluded_offtopic_title_domain,2026,10.1038/s41467-026-79623-1,Author Correction: Programmable DNA pyrimidine base editing via engineered uracil-DNA glycosylase
+C0247,exclude,-10.0,,NA,excluded_offtopic_title_domain,2026,10.1016/j.tvjl.2026.106941,Global prevalence of equine piroplasmosis: A systematic review and meta-analysis of evidence from 2020 to 2025
+C0248,exclude,-10.0,,NA,excluded_offtopic_title_domain,2026,10.1186/s12933-026-03370-2,"Retraction Note to: Dipeptidyl peptidase-4 (DPP-4) inhibition with linagliptin reduces western diet-induced myocardial TRAF3IP2 expression, inflammation and fibrosis in female mice"
+C0249,exclude,-10.0,,NA,excluded_offtopic_title_domain,2026,10.1080/15384047.2026.2740300,Statement of Retraction: Long non-coding RNA MEG3 suppresses the development of bladder urothelial carcinoma by regulating miR-96 and TPM1
+C0250,exclude,-10.0,,NA,excluded_offtopic_title_domain,2026,10.1080/15384047.2026.2740282,Statement of retraction: Long non-coding RNA LINC01133 silencing exerts antioncogenic effect in pancreatic cancer through the methylation of DKK1 promoter and the activation of Wnt signaling pathway
+C0251,exclude,2.5,Q2-Quantification,NA,excluded_below_relevance_threshold,2024,10.1007/s00210-024-03272-8,How to fight fake papers: a review on important information sources and steps towards solution of the problem
+C0252,exclude,-10.0,,NA,excluded_offtopic_title_domain,2026,10.1080/15384047.2026.2740298,Statement of Retraction: Upregulation of long non-coding RNA NNT-AS1 promotes osteosarcoma progression by inhibiting the tumor suppressive miR-320a
+C0253,exclude,-10.0,,NA,excluded_offtopic_title_domain,2026,10.1080/15384047.2026.2740303,Statement of Retraction: STAT3-induced upregulation of long noncoding RNA HNF1A-AS1 promotes the progression of oral squamous cell carcinoma via activating Notch signaling pathway
+C0254,exclude,-10.0,,NA,excluded_offtopic_title_domain,2026,10.1016/j.lfs.2026.124670,"Retraction notice to ""5α-Dihydrotestosterone enhances wound healing in diabetic rats"" [Life Sci. 152 (2016) 67-75]"
+C0255,exclude,6.0,Q2-Quantification,L3_incentive_pollution,excluded_tier2_cap_rank,2026,10.1016/j.rvsc.2026.106416,Seroprevalence and associated epidemiological drivers of glanders in horses: a systematic review and meta-analysis (2002-2026)
+C0256,include,13.5,Q2-Quantification,L3_incentive_pollution,included_score=13.5,2026,10.1186/s41073-026-00254-7,Gender imbalances of retraction prevalence among highly cited authors and among all authors
+C0257,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.1098/rsos.261156,Qualitative study reveals perceived barriers and facilitators of preregistration in animal research
+C0258,include,15.5,Q2-Quantification,L3_incentive_pollution,included_score=15.5,2025,,Pub-Guard-LLM: Detecting Retracted Biomedical Articles with Reliable Explanations
+C0259,include,12.75,Q2-Quantification,L3_incentive_pollution,included_score=12.8,2026,,Latent yet largely unrealized structural vulnerabilities to retracted findings in biomedical research networks
+C0260,include,16.5,Q2-Quantification,L3_incentive_pollution,included_score=16.5,2026,,Do links to retracted papers predict future retractions? An out-of-sample test on the open biomedical citation graph
+C0261,include,10.75,Q2-Quantification;Q4-Policy,L3_incentive_pollution,included_score=10.8,2026,,RetraLytix: An Integrated Analytics Dashboard for Mapping Global Trends in Scientific Retractions
+C0262,exclude,6.0,Meta-ReviewBench,NA,excluded_tier2_cap_rank,2026,,When More Evidence Hurts: Publication-Bias Drift and Principled Stopping for Biomedical Causal Search
+C0263,include,11.5,Q2-Quantification,L3_incentive_pollution,included_score=11.5,2025,10.1016/j.joi.2025.101682,Do male leading authors retract more articles than female leading authors?
+C0264,include,13.5,Q2-Quantification,L3_incentive_pollution,included_score=13.5,2024,,Two Decades of Scientific Misconduct in India: Retraction Reasons and Journal Quality among Inter-country and Intra-country Institutional Collaboration
+C0265,include,13.0,Q2-Quantification,L3_incentive_pollution,included_score=13.0,2025,,Retracted Citations and Self-citations in Retracted Publications: A Comparative Study of Plagiarism and Fake Peer Review
+C0266,exclude,5.0,Q2-Quantification,L3_incentive_pollution,excluded_below_min_score,2023,,Characterizing the effect of retractions on publishing careers
+C0267,exclude,5.0,Q2-Quantification,L3_incentive_pollution,excluded_below_min_score,2022,10.1371/journal.pone.0285383,An analysis of retracted papers in Computer Science
+C0268,exclude,6.0,Meta-ReviewBench;Q2-Quantification,L3_incentive_pollution,excluded_tier2_cap_rank,2024,,WithdrarXiv: A Large-Scale Dataset for Retraction Study
+C0269,exclude,5.0,Q2-Quantification,L3_incentive_pollution,excluded_below_min_score,2023,,Enable people to identify science news based on retracted articles on social media
+C0270,exclude,5.0,Q2-Quantification,L3_incentive_pollution,excluded_below_min_score,2026,10.1108/jd-05-2026-0255,Science discussions of retracted articles on Bluesky: public scrutiny or misinformation spreading?
+C0271,exclude,5.0,Q2-Quantification,L3_incentive_pollution,excluded_below_min_score,2024,,Exploring Structural Dynamics in Retracted and Non-Retracted Author's Collaboration Networks: A Quantitative Analysis
+C0272,exclude,5.0,Q2-Quantification,L3_incentive_pollution,excluded_below_min_score,2023,,The Ripple Effect of Retraction on an Author's Collaboration Network
+C0273,include,9.25,Q2-Quantification,L3_incentive_pollution,included_score=9.2,2021,10.1073/pnas.2119086119,Dynamics of Cross-Platform Attention to Retracted Papers
+C0274,include,11.5,Q2-Quantification;Q4-Policy,L3_incentive_pollution,included_score=11.5,2025,,Mapping Academic Integrity: Global Retraction Trends Explored through a Topic Lens
+C0275,exclude,5.0,Q2-Quantification,L3_incentive_pollution,excluded_below_min_score,2025,,The Persistence of Retracted Papers on Wikipedia
+C0276,exclude,5.0,Q2-Quantification,L3_incentive_pollution,excluded_below_min_score,2023,,Retracted Articles about COVID-19 Vaccines Enable Vaccine Misinformation on Twitter
+C0277,include,11.25,Q2-Quantification,L3_incentive_pollution,included_score=11.2,2021,10.1007/s11192-021-04104-9,"Retracted papers by Iranian authors: Causes, journals, time lags, affiliations, collaborations"
+C0278,include,10.75,Q2-Quantification,L3_incentive_pollution,included_score=10.8,2026,10.1140/epjds/s13688-026-00720-8,"The Retraction Epidemic in Science Across Publishers, Fields, and Countries"
+C0279,exclude,4.5,Q2-Quantification,NA,excluded_below_relevance_threshold,2026,,The Curious Case of Max Planck retracted papers. When past scientific practices meet contemporary publishing norms
+C0280,include,10.0,Q2-Quantification,L3_incentive_pollution,included_score=10.0,2022,,"Online Engagement with Retracted Articles: Who, When, and How?"
+C0281,exclude,5.5,Q2-Quantification,L3_incentive_pollution,excluded_tier2_cap_rank,2021,10.1007/s11948-022-00391-4,Benchmarking Scientific Image Forgery Detectors
+C0282,include,10.5,Q2-Quantification,mixed,included_score=10.5,2024,,A likelihood-based sensitivity analysis for addressing publication bias in meta-analysis of diagnostic studies using exact likelihood
+C0283,include,9.25,Q2-Quantification,L3_incentive_pollution,included_score=9.2,2024,10.1002/asi.70028,Can social media provide early warning of retraction? Evidence from critical tweets identified by human annotation and large language models
+C0284,exclude,7.25,Q2-Quantification,L3_incentive_pollution,excluded_tier2_cap_rank,2026,10.1080/08989621.2026.2733727,Opening Pandora's box: Paper mills in conference proceedings
+C0285,exclude,5.0,Q2-Quantification,L3_incentive_pollution,excluded_below_min_score,2023,,Gender imbalance in retracted publications is more favorable toward women authors
+C0286,exclude,5.0,Q2-Quantification,L3_incentive_pollution,excluded_below_min_score,2023,,Exposing Image Splicing Traces in Scientific Publications via Uncertainty-guided Refinement
+C0287,exclude,1.75,Q2-Quantification,NA,excluded_below_relevance_threshold,2026,,An index to quantify scientific debt
+C0288,include,8.0,Q2-Quantification,L3_incentive_pollution,included_score=8.0,2025,,BMDetect: A Multimodal Deep Learning Framework for Comprehensive Biomedical Misconduct Detection
+C0289,exclude,1.75,Q3-Matrix,NA,excluded_below_relevance_threshold,2026,,"InfiniteScienceGym: An Unbounded, Procedurally-Generated Benchmark for Scientific Analysis"
+C0290,exclude,4.0,Q2-Quantification,NA,excluded_below_relevance_threshold,2024,10.1177/01655515251322478,(Non-)retracted academic papers in OpenAlex
+C0291,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,,Can Scientific Claims Be Removed from Large Language Models? A Systematic Evaluation of Claim-Level Unlearning
+C0292,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,,TRACES: A Benchmark for Epistemic Reliability in Scientific Reasoning by LLMs
+C0293,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2025,,When AI Co-Scientists Fail: SPOT-a Benchmark for Automated Verification of Scientific Research
+C0294,exclude,1.75,Q2-Quantification,NA,excluded_below_relevance_threshold,2025,,The Discovery Engine: A Framework for AI-Driven Synthesis and Navigation of Scientific Knowledge Landscapes
+C0295,exclude,7.75,Q2-Quantification,L3_incentive_pollution,excluded_tier2_cap_rank,2026,,"When AI Meets Science: Research Diversity, Interdisciplinarity, Visibility, and Retractions across Disciplines in a Global Surge"
+C0296,exclude,3.75,Q2-Quantification,NA,excluded_below_relevance_threshold,2024,,MeSH Concept Relevance and Knowledge Evolution: A Data-driven Perspective
+C0297,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,,Triage-PiEvo: Evidence Admission for Principle-Evolving Scientific Agents
+C0298,exclude,4.0,Q2-Quantification,NA,excluded_below_relevance_threshold,2025,,VERIRAG: A Post-Retrieval Auditing of Scientific Study Summaries
+C0299,exclude,3.75,Q2-Quantification,NA,excluded_below_relevance_threshold,2025,10.1016/j.joi.2026.101851,The Landscape of problematic papers in the field of non-coding RNA
+C0300,exclude,4.0,Q2-Quantification,NA,excluded_below_relevance_threshold,2026,,Newton-Schulz Retraction-Based Inference Enables Hidden Quantum Markov Models to Outperform Classical HMMs
+C0301,exclude,1.75,Q2-Quantification,NA,excluded_below_relevance_threshold,2023,,Diagnosing the role of observable distribution shift in scientific replications
+C0302,exclude,5.25,Q2-Quantification,L3_incentive_pollution,excluded_below_min_score,2025,,Balancing the Byline: Exploring Gender and Authorship Patterns in Canadian Science Publishing Journals
+C0303,exclude,7.5,Q2-Quantification,L3_incentive_pollution,excluded_tier2_cap_rank,2025,,Cultural Differences and Perverse Incentives in Science Create a Bad Mix: Exploring Country-Level Publication Bias in Select ACM Conferences
+C0304,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2021,10.1007/978-3-030-87193-2_1,Noisy Labels are Treasure: Mean-Teacher-Assisted Confident Learning for Hepatic Vessel Segmentation
+C0305,exclude,7.25,Q1-ClinicalDrug,NA,excluded_tier2_cap_rank,2021,10.1080/17460441.2021.1910673,Knowledge graphs and their applications in drug discovery
+C0306,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2021,10.1016/j.sbi.2021.09.003,Toward better drug discovery with knowledge graph
+C0307,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2022,10.1093/bib/bbac404,A review of biomedical datasets relating to drug discovery: a knowledge graph perspective
+C0308,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2023,10.1016/j.media.2023.102790,SAC-Net: Learning with weak and noisy labels in histopathology image segmentation
+C0309,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2023,10.1007/978-1-0716-3449-3_9,Knowledge Graphs and Their Applications in Drug Discovery
+C0310,include,10.5,Q3-ClosedLoop,NA,included_score=10.5,2023,10.1016/j.copbio.2022.102881,Perspectives for self-driving labs in synthetic biology
+C0311,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2025,10.1063/5.0283450,Data integration and data fusion approaches in self-driving labs: A perspective
+C0312,include,12.5,Q3-ClosedLoop,NA,included_score=12.5,2025,10.48550/arxiv.2504.00986,Accelerating drug discovery with Artificial: a whole-lab orchestration and scheduling system for self-driving labs
+C0313,include,9.5,Q3-ClosedLoop,NA,included_score=9.5,2024,10.1201/9781003399346-15,Future Labs – Generative Approaches in Self-Driving Labs
+C0314,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2023,10.1038/s44160-022-00231-0,The rise of self-driving labs in chemical and materials sciences
+C0315,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2022,10.1021/jacsau.1c00438,From Platform to Knowledge Graph: Evolution of Laboratory Automation
+C0316,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2025,10.1080/17460441.2025.2490253,An update on knowledge graphs and their current and potential applications in drug discovery
+C0317,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2021,10.1109/bigdata52589.2021.9672006,Explaining Drug-Discovery Hypotheses Using Knowledge-Graph Patterns
+C0318,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2021,10.48550/arxiv.2111.10625,Explainable Biomedical Recommendations via Reinforcement Learning Reasoning on Knowledge Graphs
+C0319,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2024,10.1117/12.3036594,Utilizing the knowledge graph for better drug discovery
+C0320,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2025,10.1038/s41467-025-59231-1,Science acceleration and accessibility with self-driving labs
+C0321,include,10.5,Q3-ClosedLoop,NA,included_score=10.5,2024,10.1021/acs.chemrev.4c00055,Self-Driving Laboratories for Chemistry and Materials Science
+C0322,exclude,3.25,Q3-ClosedLoop,NA,excluded_below_relevance_threshold,2024,10.1186/s12992-024-01049-5,The advancement of artificial intelligence in biomedical research and health innovation: challenges and opportunities in emerging economies
+C0323,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2024,10.48550/arxiv.2310.03320,BioBridge: Bridging Biomedical Foundation Models via Knowledge Graphs
+C0324,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2025,10.1016/j.compchemeng.2025.109318,A knowledge-graph-based pharmaceutical engineering chatbot for drug discovery
+C0325,exclude,2.75,Q1-ClinicalDrug,NA,excluded_below_relevance_threshold,2024,10.2196/46777,The Alzheimer’s Knowledge Base: A Knowledge Graph for Alzheimer Disease Research
+C0326,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2025,10.5220/0014941200005024,AI-Empowered Knowledge Graph Architecture for Rapid and Explainable Drug Discovery
+C0327,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.5281/zenodo.25040085,"Knowledge Graph-Driven Artificial Intelligence for Drug Discovery, Drug Repurposing, and Biomedical Relationship Prediction"
+C0328,include,10.75,Q3-ClosedLoop,NA,included_score=10.8,2025,10.26434/chemrxiv-2025-sxfvl-v2,Closed-Loop: Vision-Guided Experimental Control in Self-Driving Labs
+C0329,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.1016/j.procs.2026.06.125,PharmaSage: Knowledge Graph-Driven RAG for Reliable Drug Discovery with LLMs
+C0330,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2025,10.1145/3744237,Knowledge-augmented Graph Machine Learning for Drug Discovery: A Survey
+C0331,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2023,10.1007/978-1-0716-3449-3_10,Natural Language Processing for Drug Discovery Knowledge Graphs: Promises and Pitfalls
+C0332,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2025,10.1038/s41467-025-56788-9,Self-driving lab for the photochemical synthesis of plasmonic nanoparticles with targeted structural and optical properties
+C0333,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2024,10.1021/acscentsci.3c00800,A Sample-Centric and Knowledge-Driven Computational Framework for Natural Products Drug Discovery
+C0334,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.1007/978-3-032-32476-4_13,A Knowledge Graph and Reinforcement Learning Framework for AI-Driven Drug Discovery and Repurposing
+C0335,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.1038/s41589-026-02295-x,Entering the agentic era of AI in drug discovery
+C0336,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2024,10.1016/j.matt.2024.06.003,Autonomous chemistry: Navigating self-driving labs in chemical and material sciences
+C0337,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2022,10.1016/j.ailsci.2022.100036,Understanding the performance of knowledge graph embeddings in drug discovery
+C0338,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.1007/978-981-95-2525-6_19,Knowledge Graph
+C0339,include,8.0,Q3-ClosedLoop,NA,included_score=8.0,2026,,Recent Advances in Artificial Intelligence for Drug Discovery and Development
+C0340,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2022,10.1109/tkde.2022.3188154,KG-MTL: Knowledge Graph Enhanced Multi-Task Learning for Molecular Interaction
+C0341,include,13.5,Q3-ClosedLoop;Q1-ClinicalDrug,L3_incentive_pollution,included_score=13.5,2026,10.5281/zenodo.23346880,EL-RAKHAWI CLOSED-LOOP AUTONOMOUS PLATFORM FOR PRECISION THERAPEUTICS AND VACCINE DISCOVERY VIA MICROPHYSIOLOGICAL SYSTEMS AND GENERATIVE AI
+C0342,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2024,10.1038/s41467-024-45569-5,Performance metrics to unleash the power of self-driving labs in chemistry and materials science
+C0343,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2021,10.1016/j.addr.2021.05.016,Machine learning directed drug formulation development
+C0344,include,8.0,Q3-Matrix,NA,included_score=8.0,2025,10.25781/kaust-lt8ak,Harmonic Integration and Fusion: Enhancing Multimodal Learning and Data Quality in Biomedical AI
+C0345,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.1002/tcr.70279,Data Infrastructure and Inverse Design in Metal‐Organic Framework‑Based Energy Storage Materials
+C0346,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2024,10.1109/tcbb.2024.3477313,Improving Molecule Generation and Drug Discovery With a Knowledge-Enhanced Generative Model
+C0347,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.1016/j.procs.2026.01.028,Scalable Knowledge Extraction from Biomedical Literature for Drug Discovery Applications
+C0348,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2025,10.1021/acsnano.4c17504,A Self-Driving Lab for Nano- and Advanced Materials Synthesis
+C0349,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2021,10.1186/s12859-021-04292-4,Mining a stroke knowledge graph from literature
+C0350,include,9.25,Q1-ClinicalDrug,NA,included_score=9.2,2024,10.48550/arxiv.2410.05289,MARS: A neurosymbolic approach for interpretable drug discovery
+C0351,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.5281/zenodo.23239750,POPPy: A Phytotherapy Knowledge Graph of Plant Compounds and Molecular Targets for Drug Discovery
+C0352,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2022,10.1093/gigascience/giad057,KGML-xDTD: a knowledge graph–based machine learning framework for drug treatment prediction and mechanism description
+C0353,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2021,10.1109/bibm52615.2021.9669347,Discovering DTI and DDI by Knowledge Graph with MHRW and Improved Neural Network
+C0354,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2025,10.1109/iacis65746.2025.11211411,Graph-Based Drug Discovery and Risk Assessment for Opioid Use Disorder Using Graph Neural Networks and Knowledge Graphs
+C0355,exclude,6.0,Q3-Matrix,NA,excluded_tier2_cap_rank,2021,10.48550/arxiv.2110.12501,Abstractified Multi-instance Learning (AMIL) for Biomedical Relation Extraction
+C0356,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2024,10.1101/2024.08.16.608329,Creating and leveraging bespoke large-scale knowledge graphs for comparative genomics and multi-omics drug discovery with SocialGene
+C0357,include,9.0,Q3-ClosedLoop,NA,included_score=9.0,2026,10.1515/cdbme-2026-0172,Noise Conditioned Bayesian Optimization Strategy Selection for Self-Driving Labs
+C0358,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2024,,Advancing Drug Discovery and Disease Understanding through Knowledge Graphs and Machine Learning Techniques
+C0359,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.25394/pgs.32075229,Knowledge-Enhanced Generative AI for Drug Discovery
+C0360,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2024,10.1038/s41598-024-75263-x,EEG-based emotional valence and emotion regulation classification: a data-centric and explainable approach
+C0361,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2024,10.1038/s41524-024-01274-x,Evolution-guided Bayesian optimization for constrained multi-objective optimization in self-driving labs
+C0362,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.2174/9798898814922126010010,Role of Knowledge Graph in Rare Disease Prediction
+C0363,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2025,10.1109/ictest64710.2025.11042524,A Topological Deep Knowledge Graph Approach for Protein Interaction: Sheaf Neural Networks in Drug Discovery
+C0364,include,10.0,Q3-ClosedLoop;Q1-ClinicalDrug,NA,included_score=10.0,2026,10.1038/s44386-026-00078-x,TechBio 3.0 closes the drug discovery loop with multimodal AI and generative chemistry
+C0365,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.3390/biology15201859,From Mechanistic Models to AI Synergy: A Roadmap for Predictive and Personalized Biology
+C0366,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.1038/s44386-026-00075-0,The rise of agentic AI in drug discovery from static tools to autonomous virtual scientists
+C0367,exclude,1.75,Q1-ClinicalDrug;Q3-ClosedLoop,NA,excluded_below_relevance_threshold,2026,10.1021/acsabm.6c02405,Paradigm Shift in Biodegradable Metals: Machine-Learning-Empowered Rational Design of Biomedical Zn-Li Alloys
+C0368,exclude,4.75,Q1-SingleCell;Q1-ClinicalDrug,NA,excluded_below_relevance_threshold,2026,10.3389/fcell.2026.2004207,Metabolomics-driven AI modeling of cellular metabolism: multi-omics integration and biomedical applications toward metabolic virtual cells
+C0369,exclude,3.25,Q1-ClinicalDrug,NA,excluded_below_relevance_threshold,2026,10.1038/s41698-026-01407-z,AI and network biology for rational polypharmacology in signaling drug design: a review
+C0370,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.2196/114408,From Robots to Organizations: The Role of the AI Scientist
+C0371,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.1049/syb2.70055,TSSP-UNet: A Two-Stage Weakly Supervised Pathological Image Segmentation With Point Annotations
+C0372,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.1109/tcbbio.2026.3724872,A Knowledge Graph-Driven Multimodal Framework for Drug-Disease Association Prediction
+C0373,include,8.0,Q1-ClinicalDrug,L1_natural_complexity,included_score=8.0,2026,10.3389/fimmu.2026.1954008,Network biology to artificial intelligence: building the next generation of predictive drug discovery
+C0374,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.64898/2026.11.12.766252,Infectious Disease Knowledge Graph (IDKG) for Antiviral and Antibacterial Drug Discovery
+C0375,exclude,6.0,Q1-ClinicalDrug,NA,excluded_tier2_cap_rank,2026,10.3390/ijms27219479,Explainable AI for Network Pharmacology: A Critical Framework for Interpreting Multi-Target Drug Discovery on Biological Graphs
+C0376,include,9.25,Q1-CancerPreclinical;Q3-ClosedLoop,NA,included_score=9.2,2026,10.3390/ijms27198489,Artificial Intelligence as a Catalyst for Novel Therapeutic Opportunities in Precision Oncology
+C0377,exclude,2.5,Q1-ClinicalDrug,NA,excluded_below_relevance_threshold,2026,10.3390/microorganisms14102380,Navigating the Eukaryotic Paradox: Insights for AI-Driven Computational Strategies Against Antifungal Resistance
+C0378,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.1021/cbmi.6c00198,AI for Chemical and Biomedical Imaging: From Data Acquisition to Actionable Insight
+C0379,exclude,4.25,Q1-ClinicalDrug;Q3-RawDatabases,NA,excluded_below_relevance_threshold,2026,10.34133/csbj.0130,Artemis: Harnessing Knowledge Graphs for Next-Generation Drug Target Prioritization
+C0380,exclude,6.0,Q3-ClosedLoop,NA,excluded_tier2_cap_rank,2026,10.7171/001c.167609,"Automated Biomedical Research Laboratories: Development, Current State, and a Roadmap for Adaptation into Shared Research Resources"
+C0381,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.3389/fimmu.2026.1924665,Editorial: AI-driven advances in immunology and immune-mediated disorders
+C0382,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.2147/ijn.s663830,Artificial Intelligence-Driven Design of Next-Generation Nanomedicines: From Prediction to Precision Therapeutics
+C0383,include,10.0,Q3-ClosedLoop,NA,included_score=10.0,2026,10.1002/chem.71733,Trends and Future Directions in Organic Chemistry for Drug Discovery
+C0384,exclude,2.5,Q3-Matrix,NA,excluded_below_relevance_threshold,2026,10.1186/s13040-026-00605-6,Patent-augmented knowledge graph drug repurposing for duchenne muscular dystrophy: a time-sliced evaluation
+C0385,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.1038/s41698-026-01513-y,Comprehensive overview of AI methodologies in nano-drug delivery Optimization and Design
+C0386,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.1093/pnasnexus/pgag414,Digital twin of brain neural systems: Opportunities for computational mechanics and AI
+C0387,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.3390/bioengineering13111362,Machine Learning and Artificial Intelligence for Biomedical Applications-3rd Edition
+C0388,exclude,4.0,Q3-ClosedLoop;Q3-Matrix,NA,excluded_below_relevance_threshold,2026,10.1002/adma.74721,Artificial Intelligence Meets Micro/Nanorobotics
+C0389,exclude,6.25,Q1-CancerPreclinical;Q3-ClosedLoop,L2_observation_proxy,excluded_tier2_cap_rank,2026,10.1016/j.jpi.2026.100720,Entity-aware pathology workflow informatics: Structured evidence mapping and a reference architecture for governed orchestration
+C0390,include,8.0,Q3-ClosedLoop;Q1-ClinicalDrug,NA,included_score=8.0,2026,10.1002/adhm.71906,Artificial Cells and Biomimetic Cells: Intelligent Systems Driving a Paradigm Shift in Drug Discovery and Delivery
+C0391,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.1038/s42003-026-11545-6,Closed-loop electromyography-tactile control connects artificial stimulation with natural human perception
+C0392,include,8.0,Q3-ClosedLoop;Q1-CancerPreclinical,NA,included_score=8.0,2026,10.1002/exp2.70228,Autonomous Nanomedicine: Closing the Biological Validation Gap
+C0393,include,10.25,Q1-ClinicalDrug;Q1-CancerPreclinical,mixed,included_score=10.2,2026,10.1016/j.compbiomed.2026.111832,"Integrating experimental biology, computational methods, and artificial intelligence in anticancer drug discovery: Bridging the translational gap"
+C0394,include,8.0,Q3-ClosedLoop;Q1-ClinicalDrug,NA,included_score=8.0,2026,10.1007/s10822-026-00946-8,"Chemical language models for early-stage drug discovery: applications, pitfalls, and future directions"
+C0395,include,8.0,Q3-Matrix,NA,included_score=8.0,2026,10.64898/2026.09.13.751209,Pep-PU-GAN: Positive-Unlabeled Adversarial Learning for Peptide Function Prediction
+C0396,exclude,6.0,Q3-ClosedLoop,NA,excluded_tier2_cap_rank,2026,10.3389/fchem.2026.1914886,DDA: a traceable multi-agent framework for automated structure-based drug design
+C0397,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.1093/nsr/nwag140,Bridging data and discovery: a survey on knowledge graphs in AI for science
+C0398,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.1021/acs.chemrev.6c00154,AI for Accelerated Materials Discovery: From Generative Design to Autonomous Realization
+C0399,include,8.5,Q3-Matrix,NA,included_score=8.5,2026,10.1021/acs.jcim.6c03101,MAPLE-Drug: Model-Agnostic Physics-Informed Active Learning Framework for Drug Discovery
+C0400,include,12.5,Q3-ClosedLoop;Q1-ClinicalDrug;Q1-SingleCell,L1_natural_complexity,included_score=12.5,2026,10.64898/2026.09.20.752967,AnewDDE: An Agentic Drug Discovery Engine for Biomolecular Interaction Modelling and Closed-Loop Design
+C0401,include,8.0,Q3-ClosedLoop,NA,included_score=8.0,2026,10.1186/s11671-026-05192-3,Digital twins and autonomous platforms for nanomaterials synthesis and discovery
+C0402,exclude,2.5,Q1-ClinicalDrug;Q1-Protein,NA,excluded_below_relevance_threshold,2026,10.1109/tcbbio.2026.3710670,A Denoising Adversarial Model Based on Hyperellipsoidal Knowledge Representation Learning for DTI Prediction
+C0403,include,12.5,Q3-ClosedLoop;Q1-ClinicalDrug,NA,included_score=12.5,2026,10.1002/ddr.70400,"The Rise of Agentic AI and Self-Driving Laboratories: Reshaping Drug Discovery, Development, and Precision Medicine"
+C0404,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.1111/1541-4337.70673,"Nonuniformity in Multi‑Physical Field Drying of Fruits and Vegetables: Mechanisms, Cascade Amplification, and Artificial Intelligence-Driven Control"
+C0405,exclude,5.0,Q3-Matrix,NA,excluded_below_min_score,2025,10.3389/fbinf.2025.1727953,KG2ML: integrating knowledge graphs and positive unlabeled learning for identifying disease-associated genes
+C0406,include,11.5,Q1-ClinicalDrug,mixed,included_score=11.5,2027,10.1007/s40203-026-00810-5,AI-augmented network pharmacology and computer-aided drug design for multi-target drug discovery: from target prioritization to lead optimization
+C0407,exclude,4.75,Q1-ClinicalDrug;Q1-CancerPreclinical,NA,excluded_below_relevance_threshold,2026,10.1038/s41698-026-01310-7,AI accelerate the identification of druggable targets by 3D structures of proteins and compounds
+C0408,exclude,7.0,Q3-ClosedLoop,NA,excluded_tier2_cap_rank,2026,10.1021/acs.jcim.6c02793,Artificial Intelligence for Generating Drug-like Molecules: A Taxonomy of Methods and Evaluation Strategies
+C0409,exclude,1.75,Q1-ClinicalDrug,NA,excluded_below_relevance_threshold,2026,10.32481/djph.2026.05.17,Knowledge Graph-Driven AI in Biohealth: From Biomedical Discovery to Health Risk Prediction
+C0410,exclude,6.0,Q3-Matrix;Q3-ClosedLoop,NA,excluded_tier2_cap_rank,2026,10.1021/acs.bioconjchem.6c00309,Artificial Intelligence-Driven Multiscale Design of Protein-Based Materials
+C0411,exclude,6.0,Q3-ClosedLoop,NA,excluded_tier2_cap_rank,2026,10.3390/mi17091041,Integration of Artificial Intelligence and Microfluidics for Drug Delivery Applications
+C0412,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.2147/tcrm.s619879,Knowledge Graphs for Cervical Cancer Across the Care Continuum: From Vaccination and Screening to Personalized Therapy
+C0413,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2027,10.1016/j.compbiomed.2026.112142,A knowledge graph-grounded framework for faithful mechanistic explanation in computational drug repurposing
+C0414,exclude,2.5,Q1-Protein,NA,excluded_below_relevance_threshold,2026,10.1016/j.jare.2026.11.006,GPCRAgent: an intelligent multi-agent platform integrating knowledge graphs and large language models for GPCR-targeted drug discovery
+C0415,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.1186/s12859-026-06746-z,Integrating MeSH semantics and knowledge graph topology for structure-agnostic drug-drug interaction prediction
+C0416,include,8.0,Q3-ClosedLoop,NA,included_score=8.0,2026,10.1093/bib/bbag110,"Large language model agents for biological intelligence across genomics, proteomics, spatial biology, and biomedicine"
+C0417,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2025,,Physics-Informed Machine Learning in Biomedical Science and Engineering
+C0418,include,10.5,Q3-ClosedLoop,NA,included_score=10.5,2022,,Perspectives for self-driving labs in synthetic biology
+C0419,include,11.5,Q3-Matrix,NA,included_score=11.5,2026,,MOLAR: Learning Multimodal Molecular Representations from Noisy Labels
+C0420,exclude,6.0,Q3-Matrix,NA,excluded_tier2_cap_rank,2023,,AI-Aristotle: A Physics-Informed framework for Systems Biology Gray-Box Identification
+C0421,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2023,,Multiple Case Physics-Informed Neural Network for Biomedical Tube Flows
+C0422,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2021,10.1016/j.coisb.2017.05.010,How to address cellular heterogeneity by distribution biology
+C0423,include,11.0,Q3-ClosedLoop,NA,included_score=11.0,2026,,Compressing the Validation Bottleneck: An Agentic Self-Driving Lab for Scientific Discovery
+C0424,include,10.5,Q3-Matrix,NA,included_score=10.5,2026,,Towards trajectory-unsupervised physics-informed neural solvers for molecular dynamics
+C0425,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2025,,Position: Biology is the Challenge Physics-Informed ML Needs to Evolve
+C0426,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2023,,Unsupervised physics-informed neural network in reaction-diffusion biology models (Ulcerative colitis and Crohn's disease cases) A preliminary study
+C0427,include,10.5,Q3-Matrix,NA,included_score=10.5,2026,,MRes-PIFM: Physics-Informed Flow Matching for Multi-Resolution Molecular Backmapping
+C0428,include,10.5,Q3-Matrix,NA,included_score=10.5,2026,,Physics-Informed Neural Quantum Control for Rovibrational Photoassociation in a Morse Molecular System
+C0429,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,,Who Pays for the Knowledge Models Copy? Model Collapse as Lossy Transmission and Rogers' Paradox
+C0430,include,10.5,Q3-Matrix,NA,included_score=10.5,2026,,Learning When to Listen: Physics-Informed Synchronization in Molecular Channels
+C0431,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2021,,Physics-informed neural networks (PINNs) for fluid mechanics: A review
+C0432,exclude,2.5,Q3-Matrix,NA,excluded_below_relevance_threshold,2025,,Learning Biomolecular Motion: The Physics-Informed Machine Learning Paradigm
+C0433,exclude,6.0,Q3-Matrix,NA,excluded_tier2_cap_rank,2024,,Quantitative Analysis of Molecular Transport in the Extracellular Space Using Physics-Informed Neural Network
+C0434,exclude,-10.0,,NA,excluded_offtopic_title_domain,2024,,Enhancing Arterial Blood Flow Simulations through Physics-Informed Neural Networks
+C0435,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2025,,Accelerating Long-Term Molecular Dynamics with Physics-Informed Time-Series Forecasting
+C0436,exclude,4.5,Q3-Matrix,NA,excluded_below_relevance_threshold,2024,,An Investigation of Physics Informed Neural Networks to solve the Poisson-Boltzmann Equation in Molecular Electrostatics
+C0437,exclude,1.75,Q3-Matrix,NA,excluded_below_relevance_threshold,2021,10.1364/josab.430206,Discovering nonlinear resonances through physics-informed machine learning
+C0438,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.1088/1361-6560/ae95d7,OptiGAN for Crystal Arrays: Physics-Informed Generative Modeling of Optical Photon Transport in PET Detector Arrays
+C0439,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2023,10.1364/oe.500529,Referenceless characterisation of complex media using physics-informed neural networks
+C0440,include,9.0,Q3-Matrix,NA,included_score=9.0,2026,,A systematic comparison of hard- and soft-constrained physics-informed molecular machine learning with the Clapeyron equation
+C0441,exclude,-10.0,,NA,excluded_offtopic_title_domain,2024,,Physics-informed generative real-time lens-free imaging
+C0442,exclude,1.75,Q3-Matrix,NA,excluded_below_relevance_threshold,2026,,Beyond Data-Driven: How Physics-Informed Neural Networks are Reshaping Multi-Physics Design and Discovery
+C0443,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2024,,Inference of dynamical gene regulatory networks from single-cell data with physics informed neural networks
+C0444,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,,Identifiability Limits of Physics-Informed Inference for Spatial Stochastic Dynamics from Static Snapshots
+C0445,exclude,1.75,Q3-Matrix,NA,excluded_below_relevance_threshold,2023,10.1088/2632-2153/ad3159,Inverting the Kohn-Sham equations with physics-informed machine learning
+C0446,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2023,10.1016/j.jfranklin.2024.106671,Approaching epidemiological dynamics of COVID-19 with physics-informed neural networks
+C0447,exclude,2.5,Q3-Matrix,NA,excluded_below_relevance_threshold,2026,,Physics-Informed Variational Quantum Classifier for Phase Detection in Strongly Correlated Matter
+C0448,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.1109/tbme.2026.3666306,Physics-Informed Deep Learning for Shear Wave Speed Estimation in MR Elastography
+C0449,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2025,,Fourier-enhanced Neural Networks For Systems Biology Applications
+C0450,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2025,,Decoding Molecular Geometries in Coulomb Explosion Imaging via Physics-Informed Deep Neural Network
+C0451,exclude,-10.0,,NA,excluded_offtopic_title_domain,2026,,Droplet-LNO: Physics-Informed Laplace Neural Operators for Accurate Prediction of Droplet Spreading Dynamics on Complex Surfaces
+C0452,exclude,-10.0,,NA,excluded_offtopic_title_domain,2026,,Physics-informed diffusion model for reconstructing spatio-temporal cardiovascular flow
+C0453,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2024,10.1016/j.media.2026.103974,Physics-informed graph neural networks for flow field estimation in carotid arteries
+C0454,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2022,,Investigating molecular transport in the human brain from MRI with physics-informed neural networks
+C0455,exclude,6.25,Q3-Matrix,NA,excluded_tier2_cap_rank,2022,,Improved proteasomal cleavage prediction with positive-unlabeled learning
+C0456,exclude,3.25,Q3-Matrix,NA,excluded_below_relevance_threshold,2024,10.1021/acs.jctc.4c00821,Physics-informed active learning for accelerating quantum chemical simulations
+C0457,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2024,,"System- and Sample-agnostic Isotropic 3D Microscopy by Weakly Physics-informed, Domain-shift-resistant Axial Deblurring"
+C0458,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2025,,EFiGP: Eigen-Fourier Physics-Informed Gaussian Process for Inference of Dynamic Systems
+C0459,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2025,,Uncertainty-aware Physics-informed Neural Networks for Robust CARS-to-Raman Signal Reconstruction
+C0460,include,8.0,Q3-ClosedLoop,NA,included_score=8.0,2026,,ARES OS 2.0: An Orchestration Software Suite for Autonomous Experimentation Systems and Self-Driving Labs
+C0461,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2023,10.1063/5.0167155,"Auxiliary Physics-Informed Neural Networks for Forward, Inverse, and Coupled Radiative Transfer Problems"
+C0462,include,8.0,Q3-Matrix,NA,included_score=8.0,2023,10.47852/bonviewjdsis52024868,Experts' cognition-driven safe noisy labels learning for precise segmentation of residual tumor in breast cancer
+C0463,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,,Improving Reliability of Machine Learned Interatomic Potentials With Physics-Informed Pretraining
+C0464,include,10.75,Q3-Matrix,NA,included_score=10.8,2025,,Nested Graph Pseudo-Label Refinement for Noisy Label Domain Adaptation Learning
+C0465,exclude,1.75,Q3-Matrix,NA,excluded_below_relevance_threshold,2022,,First principles physics-informed neural network for quantum wavefunctions and eigenvalue surfaces
+C0466,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2024,,Data-Driven Modeling of Dislocation Mobility from Atomistics using Physics-Informed Machine Learning
+C0467,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2023,10.48550/arxiv.2302.09051,"Complex QA and language models hybrid architectures, Survey"
+C0468,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2024,10.48550/arxiv.2402.04614,Faithfulness vs. Plausibility: On the (Un)Reliability of Explanations from Large Language Models
+C0469,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2024,10.48550/arxiv.2406.10625,On the Hardness of Faithful Chain-of-Thought Reasoning in Large Language Models
+C0470,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.61838/bmfopen.658,Graph-Oriented Artificial Intelligence: An Integrated GNN–RAG–KG–LLM Architecture for Developing Trustworthy Enterprise Artificial Intelligence
+C0471,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2024,10.18653/v1/2024.findings-naacl.138,How Interpretable are Reasoning Explanations from Prompting Large Language Models?
+C0472,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2024,10.2139/ssrn.4798403,LLM Categorization Questions: Levels of Groundedness in Questions for Large Language Models
+C0473,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2025,10.48550/arxiv.2508.01781,A comprehensive taxonomy of hallucinations in Large Language Models
+C0474,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2024,10.1109/icra57147.2024.10611663,FLTRNN: Faithful Long-Horizon Task Planning for Robotics with Large Language Models
+C0475,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2025,10.5281/zenodo.17778044,Az MI-hallucinációk és biztonsági hibák kibővített térképe: a SIPERS fogalmi tartomány bevezetése v1.0
+C0476,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2023,10.18653/v1/2023.ijcnlp-main.20,Faithful Chain-of-Thought Reasoning
+C0477,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2024,10.18653/v1/2024.findings-naacl.100,Groundedness in Retrieval-augmented Long-form Generation: An Empirical Study
+C0478,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2024,10.1093/bioinformatics/btae560,Biomedical knowledge graph-optimized prompt generation for large language models
+C0479,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2024,10.63317/44p9x5i2shp2,Improving Faithfulness of Large Language Models in Summarization via Sliding Generation and Self-Consistency
+C0480,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2023,10.48550/arxiv.2304.11633,"Evaluating ChatGPT's Information Extraction Capabilities: An Assessment of Performance, Explainability, Calibration, and Faithfulness"
+C0481,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2023,10.18653/v1/2023.emnlp-main.220,The Curious Case of Hallucinatory (Un)answerability: Finding Truths in the Hidden States of Over-Confident Large Language Models
+C0482,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2025,10.24963/ijcai.2025/873,Toward Reliable Scientific Hypothesis Generation: Evaluating Truthfulness and Hallucination in Large Language Models
+C0483,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2024,10.48550/arxiv.2404.05904,The Hallucinations Leaderboard -- An Open Effort to Measure Hallucinations in Large Language Models
+C0484,include,9.0,Meta-ReviewBench,NA,included_score=9.0,2025,10.1093/jamia/ocaf050,High-performance automated abstract screening with large language model ensembles
+C0485,include,10.5,Meta-ReviewBench,NA,included_score=10.5,2023,10.21203/rs.3.rs-3661764/v1,Faithful AI in Medicine: A Systematic Review with Large Language Models and Beyond
+C0486,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2025,10.1145/3706598.3713633,Ontologies in Design: How Imagining a Tree Reveals Possibilities and Assumptions in Large Language Models
+C0487,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2024,10.1145/3640794.3665573,Advancing Faithfulness of Large Language Models in Goal-Oriented Dialogue Question Answering
+C0488,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2025,10.48550/arxiv.2506.13746,"Evaluating Large Language Models for Phishing Detection, Self-Consistency, Faithfulness, and Explainability"
+C0489,exclude,2.5,Meta-ReviewBench,NA,excluded_below_relevance_threshold,2026,10.48550/arxiv.2606.11337,Can AI Agents Synthesize Scientific Conclusions in Health?
+C0490,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2024,10.1162/tacl_a_00702,Reading Subtext: Evaluating Large Language Models on Short Story Summarization with Writers
+C0491,include,8.0,Meta-ReviewBench,NA,included_score=8.0,2026,10.36713/epra26155,A SYSTEMATIC REVIEW OF OPTIMIZED RETRIEVAL-AUGMENTED GENERATION FRAMEWORKS FOR REDUCING HALLUCINATIONS IN LARGE LANGUAGE MODELS
+C0492,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.18653/2026.emnlp-main.614,The Mirage of Explainability: A Survey on Chain-of-Thought Faithfulness in Large Language Models
+C0493,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.1609/aaai.v40i40.40719,Breaking the Trade-Off Between Faithfulness and Expressiveness for Large Language Models
+C0494,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2023,10.18653/v1/2023.findings-emnlp.968,Context-faithful Prompting for Large Language Models
+C0495,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2024,10.1016/j.cola.2024.101287,Screening articles for systematic reviews with ChatGPT
+C0496,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.48448/egbr-s796,Unifying Large Language Models and Knowledge Graphs for Faithful and Interpretable Reasoning
+C0497,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2022,10.48550/arxiv.2208.14271,Faithful Reasoning Using Large Language Models
+C0498,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.1109/access.2026.3760046,Chain-of-Thought Reasoning in Large Language Models: A Survey of Faithfulness and Monitorability
+C0499,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.48550/arxiv.2609.37788,A Proposed Rubric for Evaluating Expressed Clinical Reasoning in Large Language Model Responses
+C0500,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2024,10.48550/arxiv.2310.01061,Reasoning on Graphs: Faithful and Interpretable Large Language Model Reasoning
+C0501,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2024,10.48550/arxiv.2412.05469,Multi-Objective Alignment of Large Language Models Through Hypervolume Maximization
+C0502,exclude,5.0,Q2-Quantification,L3_incentive_pollution,excluded_below_min_score,2022,10.1016/j.jclinepi.2022.06.015,Retracted randomized controlled trials were cited and not corrected in systematic reviews and clinical practice guidelines
+C0503,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.18178/ijiet.2026.16.9.2697,EduDesignEval: A Structured Evaluation Framework for Educational Program Designer Using Large Language Models
+C0504,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,,TraceableAI:An Open-Source Agentic Framework For Prisma-Compliant Literature Synthesis
+C0505,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2023,10.48550/arxiv.2301.00303,Rethinking with Retrieval: Faithful Large Language Model Inference
+C0506,exclude,3.5,Q1-SingleCell,NA,excluded_below_relevance_threshold,2026,10.1109/cbms69103.2026.00098,Faithfulness and Uncertainty Calibration of Large Language Models in Portuguese Medical Question Answering
+C0507,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2025,10.5281/zenodo.17971230,Chain-of-Thought Faithfulness in Large Language Models: A Survey on Mechanistic Interpretability of Reasoning
+C0508,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.48448/yexe-4589,167 - Breaking the Trade-Off Between Faithfulness and Expressiveness for Large Language Models
+C0509,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2024,10.1109/icacrs62842.2024.10841711,Enhancing Financial Risk Analysis using RAG-based Large Language Models
+C0510,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2025,10.1145/3715964,Automating Research Synthesis with Domain-Specific Large Language Model Fine-Tuning
+C0511,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2025,10.18653/v1/2025.emnlp-main.348,CoCoA: Confidence- and Context-Aware Adaptive Decoding for Resolving Knowledge Conflicts in Large Language Models
+C0512,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2025,10.18653/v1/2025.acl-long.1062,FaithfulRAG: Fact-Level Conflict Modeling for Context-Faithful Retrieval-Augmented Generation
+C0513,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2025,10.52202/085713-4127,Deliberation on Priors: Trustworthy Reasoning of Large Language Models on Knowledge Graphs
+C0514,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.2139/ssrn.7711498,Cynical Reason at Scale A Comprehensive Survey of Philosophy in Large Language Models and Large Language Models in Philosophy
+C0515,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2024,10.18653/v1/2024.findings-acl.19,Are self-explanations from Large Language Models faithful?
+C0516,include,12.5,Meta-ReviewBench,NA,included_score=12.5,2026,10.17632/y98cp9w2zb,Systematic Review Dataset on Factuality and Faithfulness in LLM-Based Multi-Source News Summarization
+C0517,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,,Expert-Driven Evaluation Platforms for Scientific Information Extraction Using Large Language Models
+C0518,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.48550/arxiv.2602.00300,Faithful-Patchscopes: Understanding and Mitigating Model Bias in Hidden Representations Explanation of Large Language Models
+C0519,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.48550/arxiv.2608.22762,Compositional Chain-of-Relations for Faithful Knowledge Graph Question Answering with Large Language Models
+C0520,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2025,10.18653/v1/2025.climatenlp-1.17,Listen to the Context: Towards Faithful Large Language Models for Retrieval Augmented Generation on Climate Questions
+C0521,exclude,6.0,Q1-SingleCell,NA,excluded_tier2_cap_rank,2025,10.1109/eecsi67060.2025.11290439,Faithful by Design: Improving Large Language Model Rationales through Counterfactual Consistency Verification
+C0522,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.48550/arxiv.2512.00601,Clinical-R1: Empowering Large Language Models for Faithful and Comprehensive Reasoning with Clinical Objective Relative Policy Optimization
+C0523,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2024,10.1109/icic64337.2024.10957676,Retrieval-Augmented Generation (RAG) Large Language Model For Educational Chatbot
+C0524,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.21203/rs.3.rs-10643317/v1,Semantic Planning with Large Language Models and Vision-Language Models for Collaborative Robots: A Review
+C0525,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.13140/rg.2.2.33570.70083,"Human-Like Properties in Large Language Model Explanations: Selectivity, Social Plausibility, and the Limits of Faithfulness"
+C0526,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.3390/diagnostics16193142,Design and Evaluation of a Source-Grounded Medical LLM for Clinical Decision Support and Patient Care in Trustworthy Diagnostic Systems
+C0527,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.3389/frai.2026.1827553,Generative LLMs for educational recommendation
+C0528,exclude,6.0,Meta-ReviewBench,NA,excluded_tier2_cap_rank,2026,10.3389/frai.2026.1785766,Overview of RAG-based and LLM-based approaches to personalization in healthcare AI applications
+C0529,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.20944/preprints202610.1948.v1,Evidence-Ledger Multi-Agent Investigation for Traceable Anti-Money-Laundering Reporting
+C0530,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.21203/rs.3.rs-11102306/v1,LLM Maintainer: A Judge-in-the-Loop Framework for Continuous Quality Monitoring and Regression Detection in Deployed Large Language Model Systems
+C0531,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2025,10.3390/bioengineering12111219,The Development and Evaluation of a Retrieval-Augmented Generation Large Language Model Virtual Assistant for Postoperative Instructions
+C0532,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.3390/diagnostics16152456,A Self-Controlled Benchmark of Retrieval-Augmented Generation for Large Language Models on Clinical Guideline Questions
+C0533,exclude,3.25,Q1-ClinicalDrug;Q4-Policy,NA,excluded_below_relevance_threshold,2026,10.3390/diagnostics16142266,"Why Radiomics Rarely Reaches the Clinic: Reproducibility, Validation, and Evidence Gap-A Critical Narrative Review"
+C0534,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.3390/s26165246,Component-Level Contributions of Retrieval-Augmented LLM Post-Processing in Streaming Anomaly Detection: A Matched-Operating-Point Case Audit
+C0535,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.1007/s00405-026-10245-5,"""MELMA"" in otolaryngology: Medical evaluation of large language model answers. Clinician-rated scoring (MELMA-Q) and web-based auditing (MELMA-W) novel tools for AI assessment"
+C0536,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.3389/fdgth.2026.1950514,E-MDD: an evidence-guided explainable framework for EEG-based depression recognition
+C0537,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.2196/90692,"Fine-Tuning, Retrieval-Augmented Generation, and Hybrid Large Language Models for Postoperative Decision Support: Comparative Analysis"
+C0538,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.21203/rs.3.rs-10232500/v1,Knowledge-graph anchoring enables safer large language model reasoning for rare-tumor management
+C0539,exclude,7.25,Q1-CancerPreclinical;Meta-ReviewBench,NA,excluded_tier2_cap_rank,2026,10.3389/fsysb.2026.1975987,Explainable artificial intelligence in Pap smear and cervical cytology image analysis for cervical cancer screening: a systematic review
+C0540,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.3389/frai.2026.1926067,Graph-to-text counterfactual verification for interpretable emotion recognition in conversation
+C0541,include,8.5,Meta-ReviewBench,NA,included_score=8.5,2026,10.1093/dmfr/twag074,"Seeing the Gaps: Heatmaps, Metrics, and the Hidden Failures of Explainable AI in Dentomaxillofacial Radiology - A Systematic Review"
+C0542,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.4258/hir.2026.32.2.190,Multi-Agent System for Early Sepsis Management Support: A Follow-up Evaluation Study
+C0543,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.1093/jamiaopen/ooag078,Enhancing the quality and trustworthiness of large language model-generated summaries of clinical oncology literature
+C0544,exclude,4.0,Meta-ReviewBench,NA,excluded_below_relevance_threshold,2026,10.2196/98495,"Applications, Technical Characteristics, and Evaluation Approaches of Retrieval-Augmented Generation in Nursing: Scoping Review"
+C0545,exclude,-10.0,,NA,excluded_offtopic_title_domain,2026,10.1007/s10143-026-04248-3,Retraction Note: Pedal to the metal: accelerating intracerebral hemorrhage treatment with robotic-assisted surgery. A systematic review &amp; meta-analysis of clinical effectiveness
+C0546,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.1159/ear/acrag006,"Artificial Intelligence-Enabled Prescribing in Opioid Use Disorder Care: Decision Support, Risk Scores, Large Language Model Copilots, and Digital Therapeutics (2024-2025)"
+C0547,exclude,-10.0,,NA,excluded_offtopic_title_domain,2026,10.1007/s10143-026-04251-8,Retraction Note: Bridging the gap: robotic applications in cerebral aneurysms neurointerventions - a systematic review
+C0548,exclude,7.25,Q4-Policy,NA,excluded_tier2_cap_rank,2026,10.1186/s12958-026-01628-8,"Artificial intelligence and research integrity in reproductive medicine: reproducibility, transparency, accountability, and responsible translation"
+C0549,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.21203/rs.3.rs-11450785/v1,AI-Assisted Regulatory Intelligence and Adaptive Compliance Verification System for Banking Supervision
+C0550,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.1093/jamia/ocag038,Med.ai ASK: an agentic system for biomedical question answering
+C0551,exclude,6.0,Meta-ReviewBench,NA,excluded_tier2_cap_rank,2026,10.2196/90046,Evaluation Methods for Inference-Time Retrieval-Augmented and Graph Retrieval-Augmented Large Language Models in Health Care: Scoping Review
+C0552,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.20944/preprints202607.1502.v1,TurkishMedLLM: A Source-Grounded and Safety-Aware Turkish Medical LLM for Clinical Decision Support and Digital Health Applications
+C0553,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.21203/rs.3.rs-9131850/v1,Multi-Layer Semantic Alignment for LLM Text Summarization Faithfulness Detection: A Safety Verification Framework for Chinese Historical and Cultural Domain
+C0554,exclude,4.0,Meta-ReviewBench,NA,excluded_below_relevance_threshold,2026,10.3389/fdmed.2026.1948676,Explainable artificial intelligence in dental imaging: a systematic review of interpretability and the current state of trust evidence
+C0555,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.21203/rs.3.rs-9529609/v1,A Reproducible Framework for Safe LLM-Based Simplification of ICU Discharge Summaries in Clinical Information Systems
+C0556,exclude,5.5,Q1-SingleCell,L2_observation_proxy,excluded_tier2_cap_rank,2026,10.2196/81644,Understanding Transformer-Based Classifications of Medical Text Using a Large Language Model for the Attribution of Feature Importance: Proof-of-Concept Algorithm Development and Validation Study
+C0557,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.1111/jocd.71254,Periorbital Fat Loss From Prostaglandin Analogues: Dermatologic and Cosmetic Considerations
+C0558,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.21203/rs.3.rs-10505668/v1,A Neurosymbolic Multiagent Framework for Culturally Responsive Personalised Explainable and Fair AI Tutoring
+C0559,exclude,1.75,Q1-CancerPreclinical,NA,excluded_below_relevance_threshold,2026,10.2196/92315,Performance of DeepSeek V3.2 and ChatGPT 5.1 in Musculoskeletal Triage and Differential Diagnosis of Outpatients With Low Back Pain: Multidimensional Comparative Study
+C0560,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.1002/psp4.70201,Retrieval Augmented Generation (RAG) for Evaluating Regulatory Compliance of Drug Information and Clinical Trial Protocols
+C0561,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.3390/diagnostics16233986,"CARDIA-TR: Faithful, Guideline-Grounded Explanation of Machine Learning Decisions for Coronary Heart Disease Using Retrieval-Augmented Large Language Models in Turkish"
+C0562,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.2196/93518,"R-SPEAK, an AI-Based Smartphone App to Enhance Communication in People With Expressive Aphasia: Qualitative Acceptability and Usability Study"
+C0563,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.21203/rs.3.rs-8994226/v1,Cultural Faithfulness in Tourism Chatbots: A Structured Human Adjudication Framework for Traceable Retrieval-Augmented Generation
+C0564,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.14293/pr2199.003509.v1,Explainable Automatic Evaluation: Interpretable Decision-Making in Large Language Model Autoraters
+C0565,exclude,5.25,Q2-Quantification,L3_incentive_pollution,excluded_below_min_score,2026,10.3389/fpsyg.2026.1973816,"Elicitation, disclosure, and scoring errors in the assessment of suicidal thoughts and behaviors: transcript analysis of undergraduate psychology students interviewing an LLM-based virtual patient"
+C0566,exclude,2.5,Q1-CancerPreclinical,NA,excluded_below_relevance_threshold,2026,10.3390/jimaging12110549,Annotation-Free Vision-Language Concept Bottleneck Models for Interpretable Medical Image Classification: A Review
+C0567,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.1093/jamia/ocag189,Advancing patient-centered outcomes research data capacity and infrastructure through policy and demonstration projects
+C0568,exclude,-10.0,,NA,excluded_offtopic_title_domain,2026,10.1080/21655979.2026.2748528,Statement of Retraction: The prevalence and risk factors of posttraumatic cerebral infarction in patients with traumatic brain injury: a systematic review and meta-analysis
+C0569,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.3389/fpubh.2026.1904062,Confident but unsupported: auditing large language models against supplied evidence boundaries in drug-induced liver injury assessment
+C0570,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.3389/fgene.2026.1996700,Governing genomic AI in the era of agentic systems
+C0571,include,9.5,Q3-RawDatabases;Q4-Policy,NA,included_score=9.5,2026,10.7171/001c.167764,Embedding FAIR Data Practices in Shared Core Resource Facilities
+C0572,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.3389/fdata.2026.1933830,A retrieval-augmented multi-stage prompting framework for legal analysis in the Indian judicial system
+C0573,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.2196/90759,Toward Retrieval-Grounded Evaluation for Conversational Large Language Model-Based Risk Assessment
+C0574,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.1016/j.crmeth.2026.101503,"IAN, an intelligent system for omics data analysis and discovery"
+C0575,exclude,-10.0,,NA,excluded_offtopic_title_domain,2026,10.7759/cureus.r262,Retraction: Variability in Bracing Design and Bracing Protocols for the Non-Operative Management of Legg-Calvé-Perthes Disease: A Scoping Systematic Review
+C0576,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,10.1136/wjps-2026-001276,Navigating digital surgical advice: evaluating the reliability of large language models for pediatric phimosis
+C0577,exclude,-10.0,,NA,excluded_offtopic_title_domain,2026,10.1016/j.ajodo.2026.10.012,Comparative effectiveness of surgical-assisted orthodontic approaches on rate of orthodontic tooth movement during canine retraction with fixed appliances: A systematic review incorporating a network meta-analysis
+C0578,include,9.0,Q2-Quantification,L3_incentive_pollution,included_score=9.0,2026,10.3390/ijms272210123,"RETRACTED: Bucataru et al. Systematic Review and Meta-Analysis of Clinical Efficacy and Safety of Meropenem-Vaborbactam Versus Best-Available Therapy in Patients with Carbapenem-Resistant Enterobacteriaceae Infections. &lt;i&gt;Int. J. Mol. Sci.&lt;/i&gt; 2024, &lt;i&gt;25&lt;/i&gt;, 9574"
+C0579,exclude,-10.0,,NA,excluded_offtopic_title_domain,2026,10.1371/journal.pone.0362033,Retraction: Armed violent conflict and healthcare-seeking behavior for maternal and child health in sub-Saharan Africa: A systematic review
+C0580,exclude,6.5,Q2-Quantification,L3_incentive_pollution,excluded_tier2_cap_rank,2026,10.1097/aog.0000000000006439,"Notice of Retraction: ""Fezolinetant and Elinzanetant Therapy for Menopausal Women Experiencing Vasomotor Symptoms: A Systematic Review and Meta-analysis"" (Menegaz de Almeida A, Oliveira P, Lopes L, et al.)"
+C0581,exclude,-10.0,,NA,excluded_offtopic_title_domain,2026,10.3389/fendo.2026.2023216,Retraction: Exploring the role of gut microbiota in autoimmune thyroid disorders: a systematic review and meta-analysis
+C0582,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,,Uncertainty-Calibrated Explainable Artificial Intelligence for Fetal Ultrasound Plane Classification: A Systematic Review
+C0583,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2025,,Sales Research Agent and Sales Research Bench
+C0584,include,12.5,Meta-ReviewBench,NA,included_score=12.5,2026,,LLM4Log: A Systematic Review of Large Language Model-based Log Analysis
+C0585,include,10.5,Meta-ReviewBench,NA,included_score=10.5,2025,,Medical Reasoning in the Era of LLMs: A Systematic Review of Enhancement Techniques and Applications
+C0586,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2025,,Accelerating Causal Network Discovery of Alzheimer Disease Biomarkers via Scientific Literature-based Retrieval Augmented Generation
+C0587,include,11.5,Meta-ReviewBench,NA,included_score=11.5,2025,,LLMs Do Not See Age: Assessing Demographic Bias in Automated Systematic Review Synthesis
+C0588,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,,"On-Device Deep Research at 4B: Exposure Bounds Faithfulness, Retrieval Bounds Coverage"
+C0589,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2025,,ReportBench: Evaluating Deep Research Agents via Academic Survey Tasks
+C0590,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,,MMDeepResearch-Bench: A Benchmark for Multimodal Deep Research Agents
+C0591,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,,ATTRICITE: Training an Open 4B Model for Citation Recovery toward Faithful Attribution
+C0592,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,,Not Worth Another Token: Marginal Value Estimation for Efficient Deep Research Agents
+C0593,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2025,,Deep Research: A Survey of Autonomous Research Agents
+C0594,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,,Towards Researcher Agents for Knowledge-Graph Question Answering
+C0595,exclude,7.0,Meta-ReviewBench,NA,excluded_tier2_cap_rank,2026,,RIDAR: Safeguarding Research Integrity in Autonomous Research Agents via Automated Detection and Runtime Intervention
+C0596,exclude,-10.0,,NA,excluded_offtopic_title_domain,2026,,SpectraQuery: A Hybrid Retrieval-Augmented Conversational Assistant for Battery Science
+C0597,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,,"Build, Don't Play: Self-Improving LLM Research Agents Develop a Hearthstone Battlegrounds AI That Rivals Top Players"
+C0598,include,9.5,Meta-ReviewBench,NA,included_score=9.5,2025,,Open-Source Agentic Hybrid RAG Framework for Scientific Literature Review
+C0599,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,,Baikal: Structured Search for Deep Research over Data Lakes
+C0600,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,10.24963/ijcai.2026/675,ScholarSum: Student-Teacher Abstractive Summarization via Knowledge Graph Reasoning and Reflective Refinement
+C0601,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2025,,"HARPA: A Testability-Driven, Literature-Grounded Framework for Research Ideation"
+C0602,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,,A Domain-Aware Pipeline for Structured Extraction and Retrieval-Augmented Question Answering over arXiv Superconductivity Literature
+C0603,exclude,7.25,Q2-Quantification,L3_incentive_pollution,excluded_tier2_cap_rank,2022,,Title detection: a novel approach to automatically finding retractions and other editorial notices in the scholarly literature
+C0604,exclude,4.5,Meta-ReviewBench,NA,excluded_below_relevance_threshold,2026,,ReCite: Agentic Reasoning for Faithful Citation
+C0605,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2025,,BIOME-Bench: A Benchmark for Biomolecular Interaction Inference and Multi-Omics Pathway Mechanism Elucidation from Scientific Literature
+C0606,exclude,7.25,Meta-ReviewBench,NA,excluded_tier2_cap_rank,2026,,Evaluating and Guarding Citation Faithfulness in Agentic Scientific Synthesis
+C0607,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,,MeasHalu: Mitigation of Scientific Measurement Hallucinations for Large Language Models with Enhanced Reasoning
+C0608,exclude,3.5,Meta-ReviewBench,NA,excluded_below_relevance_threshold,2026,,Software Frameworks for Explainable AI in Time Series Classification: A Systematic Review
+C0609,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2024,,Simplifying Scholarly Abstracts for Accessible Digital Libraries
+C0610,exclude,6.0,Meta-ReviewBench,NA,excluded_tier2_cap_rank,2026,,"Mathematical Reasoning in Large Language Models: Benchmarks, Architectures, Evaluation, and Open Challenges"
+C0611,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2025,,Explainability in Practice: A Survey of Explainable NLP Across Various Domains
+C0612,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,,MolRecBench-Wild: A Real-World Benchmark for Optical Chemical Structure Recognition
+C0613,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,,Contextualization of Third-Party Cloud Security Findings
+C0614,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,,SAE-Xplainers: Rule-Based Feature Interpretation for Extreme Earth Events
+C0615,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,,SHAKTI: Evidence-Grounded Conversational AI for Nutrition and Health
+C0616,include,11.5,Meta-ReviewBench,NA,included_score=11.5,2025,,TriAgent: Automated Biomarker Discovery with Deep Research Grounding for Triage in Acute Care by LLM-Based Multi-Agent Collaboration
+C0617,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2026,,LitTraceQA: A Benchmark for Multi-Stage Grounding and Verification in Scientific Question Answering
+C0618,exclude,3.25,Meta-ReviewBench,NA,excluded_below_relevance_threshold,2026,,The Science Data Lake: A Unified Open Infrastructure Integrating 293 Million Papers Across Eight Scholarly Sources with Embedding-Based Ontology Alignment
+C0619,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2025,,Demo: Guide-RAG: Evidence-Driven Corpus Curation for Retrieval-Augmented Generation in Long COVID
+C0620,exclude,1.0,,NA,excluded_missing_mechanism_or_boundary_pair,2024,10.1109/tkde.2025.3559023,"Ontology Embedding: A Survey of Methods, Applications and Resources"
+C0621,include,15.5,Q1-SingleCell,NA,included_score=15.5,2026,,SC-Arena: A Natural Language Benchmark for Single-Cell Reasoning with Knowledge-Augmented Evaluation
+C0622,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,,Poor Man's Agentic Modeling: Simulating Large LLM-Agent Societies on a Laptop
+C0623,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,,"Heuresis: Search Strategies for Autonomous AI Research Agents Across Quality, Diversity and Novelty"
+C0624,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2026,,Extending AI for Research to the Humanities: A Multi-Agent Framework for Evidence-Grounded Scholarship
+C0625,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2022,,Empirical Evaluation of Data Augmentations for Biobehavioral Time Series Data with Deep Learning
+C0626,exclude,0.0,,NA,excluded_no_bio_or_metascience_anchor,2025,,Explain Before You Answer: A Survey on Compositional Visual Reasoning
+C0627,include,100.0,Q1-Protein;Q3-Matrix,L3_incentive_pollution,flagship_seed_anchor,2026,10.64898/2026.09.30.755672,Flock: A Negative-Enriched Protein-Protein Interaction Dataset
+C0628,include,100.0,Q1-SingleCell,mixed,flagship_seed_anchor,2025,10.1038/s41592-025-02772-6,Deep-learning-based gene perturbation effect prediction does not yet outperform simple linear baselines
+C0629,include,100.0,Q1-CancerPreclinical;Q2-Quantification,mixed,flagship_seed_anchor,2021,10.7554/elife.71601,Investigating the replicability of preclinical cancer biology
+C0630,include,100.0,Q1-ClinicalDrug;Q1-Protein;Q3-RawDatabases;Q4-Policy,mixed,flagship_seed_anchor,2026,10.1038/s41573-026-01496-2,"Artificial intelligence in drug discovery — what it is, where we stand and the path forward"
+C0631,include,100.0,Q2-Quantification,L3_incentive_pollution,flagship_seed_anchor,2012,10.1073/pnas.1212247109,Misconduct accounts for the majority of retracted scientific publications
+C0632,include,100.0,Q3-Matrix,L3_incentive_pollution,flagship_seed_anchor,2024,10.1038/s41586-024-07566-y,AI models collapse when trained on recursively generated data
+C0633,include,100.0,Intro-Metaphor;Q3-RawDatabases;Q3-ClosedLoop;Q4-Policy,mixed,flagship_seed_anchor,2026,,Claude Conjectures and $100M Biology Validation Grant Program
+C0634,include,100.0,Meta-ReviewBench;Q2-Quantification,L3_incentive_pollution,flagship_seed_anchor,2026,10.18653/2026.findings-emnlp.2070,Web Search Is Not Enough: LLMs Fail to Account for Paper Retraction Status
+C0635,include,100.0,Q4-Policy,NA,flagship_seed_anchor,2024,,"NIH Public Access Policy (NOT-OD-25-047 & NOT-OD-25-101, Effective July 1 2025)"
+C0636,include,100.0,Q4-Policy,NA,flagship_seed_anchor,2025,,Considerations for the Use of Artificial Intelligence To Support Regulatory Decision-Making for Drug and Biological Products (Draft Guidance)
+C0637,include,100.0,Q2-Quantification,L3_incentive_pollution,flagship_seed_anchor,2016,10.1128/mbio.00809-16,The Prevalence of Inappropriate Image Duplication in Biomedical Research Publications
+C0638,include,100.0,Q4-Policy;Q2-Quantification,L3_incentive_pollution,flagship_seed_anchor,2021,10.1177/25152459211007467,An Excess of Positive Results: Comparing the Standard Psychology Literature With Registered Reports
+C0639,include,100.0,Q1-SingleCell,L2_observation_proxy,flagship_seed_anchor,2025,10.1186/s13059-025-03574-x,Zero-shot evaluation reveals limitations of single-cell foundation models
+C0640,include,100.0,Q1-SingleCell;Q3-RawDatabases,L2_observation_proxy,flagship_seed_anchor,2026,10.1016/j.cell.2026.08.035,Tahoe-100M: Mapping drug-induced molecular phenotypes at single-cell resolution
+C0641,include,100.0,Q3-Matrix,NA,flagship_seed_anchor,2021,10.1613/jair.1.12125,Confident Learning: Estimating Uncertainty in Dataset Labels
+C0642,include,100.0,Q3-Matrix,NA,flagship_seed_anchor,2017,10.48550/arxiv.1703.00593,Positive-Unlabeled Learning with Non-Negative Risk Estimator
+C0643,include,100.0,Meta-ReviewBench,NA,flagship_seed_anchor,2026,10.64898/2026.07.30.26359375,A PRISMA-Aligned Agentic Framework for Medical Systematic Reviews and Evidence Synthesis
+C0644,include,100.0,Meta-ReviewBench,NA,flagship_seed_anchor,2026,10.52202/087202-0026,ResearcherBench: Evaluating Deep AI Research Systems on Open-ended AI Research Tasks
+C0645,include,100.0,Intro-Metaphor,L1_natural_complexity,flagship_seed_anchor,1977,10.1126/science.860134,Evolution and tinkering
+C0646,include,100.0,Intro-Metaphor,L2_observation_proxy,flagship_seed_anchor,2002,10.1016/s1535-6108(02)00133-2,"Can a biologist fix a radio?--Or, what I learned while studying apoptosis"
+C0647,include,100.0,Q1-Protein;Q3-Matrix,L1_natural_complexity,flagship_seed_anchor,2024,10.1039/d3sc04185a,PoseBusters: AI-based docking methods fail to generate physically valid poses or generalise to novel sequences
+C0648,include,100.0,Q1-Protein;Q3-RawDatabases,L1_natural_complexity,flagship_seed_anchor,2024,10.1038/s41586-024-07487-w,Accurate structure prediction of biomolecular interactions with AlphaFold 3
+C0649,include,100.0,Q1-Protein,L1_natural_complexity,flagship_seed_anchor,2025,10.1101/2025.06.14.659707,Boltz-2: Towards Accurate and Efficient Binding Affinity Prediction
+C0650,include,100.0,Q1-Protein;Q3-Matrix,mixed,flagship_seed_anchor,2025,10.1038/s41467-025-63947-5,Investigating whether deep learning models for co-folding learn the physics of protein-ligand interactions
+C0651,include,100.0,Q1-CancerPreclinical;Q2-Quantification,L3_incentive_pollution,flagship_seed_anchor,2023,10.1016/j.patter.2023.100804,Leakage and the reproducibility crisis in machine-learning-based science
+C0652,include,100.0,Q1-ClinicalDrug,L1_natural_complexity,flagship_seed_anchor,2024,10.1016/j.drudis.2024.104009,How successful are AI-discovered drugs in clinical trials? A first analysis and emerging lessons
+C0653,include,100.0,Q1-ClinicalDrug,L1_natural_complexity,flagship_seed_anchor,2025,10.1038/s41591-025-03743-2,A generative AI-discovered TNIK inhibitor for idiopathic pulmonary fibrosis: a randomized phase 2a trial
+C0654,include,100.0,Q1-SingleCell,mixed,flagship_seed_anchor,2025,10.1016/j.cell.2025.06.008,Virtual Cell Challenge: Toward a Turing test for the virtual cell
+C0655,include,100.0,Q1-ClinicalDrug;Q3-RawDatabases,L2_observation_proxy,flagship_seed_anchor,2024,10.1021/acs.jcim.4c00049,Combining IC50 or Ki Values from Different Sources Is a Source of Significant Noise
+C0656,include,100.0,Q2-Quantification,L3_incentive_pollution,flagship_seed_anchor,2009,10.1371/journal.pone.0005738,How Many Scientists Fabricate and Falsify Research? A Systematic Review and Meta-Analysis of Survey Data
+C0657,include,100.0,Q2-Quantification,L3_incentive_pollution,flagship_seed_anchor,2021,10.1007/s11948-021-00314-9,Prevalence of Research Misconduct and Questionable Research Practices: A Systematic Review and Meta-Analysis
+C0658,include,100.0,Q2-Quantification;Q3-Matrix,L3_incentive_pollution,flagship_seed_anchor,2025,10.1128/mbio.01990-25,ASM incorporates Imagetwin to address image duplication and integrity concerns
+C0659,include,100.0,Q3-RawDatabases;Q4-Policy,L3_incentive_pollution,flagship_seed_anchor,2024,10.1021/acs.jcim.3c00799,MELLODDY: Cross-pharma Federated Learning at Unprecedented Scale Unlocks Benefits in QSAR Without Compromising Proprietary Information
+C0660,include,100.0,Q3-Matrix,NA,flagship_seed_anchor,2026,10.1093/bioinformatics/btag712,ProDTI: prior-guided positive-unlabeled learning for robust drug-target interaction prediction
+C0661,include,100.0,Q3-Matrix,NA,flagship_seed_anchor,2020,10.1007/s10994-020-05877-5,Learning from positive and unlabeled data: a survey
+C0662,include,100.0,Meta-ReviewBench;Q4-Policy,NA,flagship_seed_anchor,2025,10.11124/jbies-25-00480,"Position statement on artificial intelligence (AI) use in evidence synthesis across Cochrane, the Campbell Collaboration, JBI, and the Collaboration for Environmental Evidence"
+C0663,include,100.0,Meta-ReviewBench;Q3-Matrix,NA,flagship_seed_anchor,2022,10.18653/v1/2022.findings-emnlp.347,SciFact-Open: Towards open-domain scientific claim verification
+C0664,include,100.0,Q4-Policy,NA,flagship_seed_anchor,2026,,Guiding Principles of Good AI Practice in Drug Development
+C0665,include,100.0,Q4-Policy,NA,flagship_seed_anchor,2025,,科技部办公厅关于开展学术不端撤稿论文专项整治行动的通知（国科办督〔2025〕108号）
