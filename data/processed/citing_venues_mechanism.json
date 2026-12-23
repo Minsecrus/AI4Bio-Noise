@@ -1,0 +1,710 @@
+{
+  "audit_date": "2026-12-23",
+  "cohort_rule": "Full-year lag >= 2 (2016 <= orig_year, ret_year <= 2024), post_cites >= 5; up to 100 post-retraction citers per paper (publication_year > ret_year).",
+  "groups": {
+    "ai_core_bio_non_hindawi": {
+      "retracted_papers_audited": 20,
+      "total_post_retraction_citers_analyzed": 691,
+      "known_field_citers": 691,
+      "field_bucket_pct_of_known": {
+        "CS_Eng_Math": 43.3,
+        "Bio_Med_Health": 52.4,
+        "Other_Fields": 4.3
+      },
+      "median_per_paper_cs_eng_math_pct": 33.6,
+      "median_per_paper_pubmed_pct": 10.3,
+      "citer_pubmed_indexed_pct": 12.6,
+      "citer_arxiv_indexed_pct": 2.0,
+      "citer_themselves_retracted_pct": 1.16,
+      "citer_themselves_retracted_count": 8,
+      "citer_themselves_pulled_pct": 1.16,
+      "citer_review_or_survey_pct": 10.7,
+      "citer_retraction_aware_title_pct": 1.16,
+      "citer_retraction_aware_title_count": 8,
+      "top_fields": [
+        [
+          "Computer Science",
+          264
+        ],
+        [
+          "Health Professions",
+          177
+        ],
+        [
+          "Medicine",
+          75
+        ],
+        [
+          "Agricultural and Biological Sciences",
+          61
+        ],
+        [
+          "Neuroscience",
+          45
+        ],
+        [
+          "Engineering",
+          27
+        ],
+        [
+          "Social Sciences",
+          10
+        ],
+        [
+          "Business, Management and Accounting",
+          6
+        ]
+      ],
+      "source_types": [
+        [
+          "journal",
+          437
+        ],
+        [
+          "conference",
+          125
+        ],
+        [
+          "book series",
+          81
+        ],
+        [
+          "repository",
+          23
+        ],
+        [
+          "ebook platform",
+          20
+        ],
+        [
+          "unknown",
+          5
+        ]
+      ],
+      "top_citing_venues": [
+        [
+          "Lecture notes in networks and systems",
+          28
+        ],
+        [
+          "Scientific Reports",
+          13
+        ],
+        [
+          "Biomedical Signal Processing and Control",
+          12
+        ],
+        [
+          "AIP conference proceedings",
+          12
+        ],
+        [
+          "Communications in computer and information science",
+          10
+        ],
+        [
+          "Lecture notes in electrical engineering",
+          10
+        ],
+        [
+          "Multimedia Tools and Applications",
+          10
+        ],
+        [
+          "PLoS ONE",
+          7
+        ],
+        [
+          "Wiley eBooks",
+          7
+        ],
+        [
+          "SN Computer Science",
+          6
+        ]
+      ],
+      "sample_papers": [
+        {
+          "doi": "10.1007/s12652-020-02181-x",
+          "orig_year": 2020,
+          "ret_year": 2022,
+          "publisher": "Springer - Nature Publishing Group",
+          "is_bls": false,
+          "post_cites_window": 59,
+          "citers_fetched": 57,
+          "cs_eng_math_pct": 15.8,
+          "bio_med_pct": 82.5,
+          "pubmed_indexed_pct": 10.5,
+          "citer_retracted_count": 1,
+          "title": "An optimal artificial neural network based big data application for heart disease diagnosis and"
+        },
+        {
+          "doi": "10.1007/s00500-022-07163-z",
+          "orig_year": 2022,
+          "ret_year": 2024,
+          "publisher": "Springer - Nature Publishing Group",
+          "is_bls": false,
+          "post_cites_window": 45,
+          "citers_fetched": 44,
+          "cs_eng_math_pct": 97.7,
+          "bio_med_pct": 2.3,
+          "pubmed_indexed_pct": 6.8,
+          "citer_retracted_count": 0,
+          "title": "Brain tumor magnetic resonance image classification: a deep learning approach"
+        },
+        {
+          "doi": "10.1007/s12652-019-01559-w",
+          "orig_year": 2019,
+          "ret_year": 2022,
+          "publisher": "Springer",
+          "is_bls": false,
+          "post_cites_window": 44,
+          "citers_fetched": 43,
+          "cs_eng_math_pct": 27.9,
+          "bio_med_pct": 67.4,
+          "pubmed_indexed_pct": 18.6,
+          "citer_retracted_count": 0,
+          "title": "Robust retinal blood vessel segmentation using convolutional neural network and support vector "
+        },
+        {
+          "doi": "10.1007/s00521-018-3824-3",
+          "orig_year": 2018,
+          "ret_year": 2022,
+          "publisher": "Springer",
+          "is_bls": true,
+          "post_cites_window": 43,
+          "citers_fetched": 43,
+          "cs_eng_math_pct": 86.0,
+          "bio_med_pct": 9.3,
+          "pubmed_indexed_pct": 9.3,
+          "citer_retracted_count": 0,
+          "title": "Lung cancer prediction using higher-order recurrent neural network based on glowworm swarm opti"
+        },
+        {
+          "doi": "10.1007/s12652-020-02071-2",
+          "orig_year": 2020,
+          "ret_year": 2022,
+          "publisher": "Springer",
+          "is_bls": false,
+          "post_cites_window": 43,
+          "citers_fetched": 41,
+          "cs_eng_math_pct": 53.7,
+          "bio_med_pct": 46.3,
+          "pubmed_indexed_pct": 7.3,
+          "citer_retracted_count": 2,
+          "title": "Classification of lung cancer stages with machine learning over big data healthcare framework"
+        },
+        {
+          "doi": "10.1007/s00521-019-04041-y",
+          "orig_year": 2019,
+          "ret_year": 2024,
+          "publisher": "Springer",
+          "is_bls": false,
+          "post_cites_window": 42,
+          "citers_fetched": 40,
+          "cs_eng_math_pct": 10.0,
+          "bio_med_pct": 87.5,
+          "pubmed_indexed_pct": 10.0,
+          "citer_retracted_count": 0,
+          "title": "Classification of stroke disease using machine learning algorithms"
+        },
+        {
+          "doi": "10.1155/2022/9809932",
+          "orig_year": 2022,
+          "ret_year": 2024,
+          "publisher": "Wiley",
+          "is_bls": false,
+          "post_cites_window": 41,
+          "citers_fetched": 39,
+          "cs_eng_math_pct": 17.9,
+          "bio_med_pct": 79.5,
+          "pubmed_indexed_pct": 7.7,
+          "citer_retracted_count": 0,
+          "title": "Empirical Method for Thyroid Disease Classification Using a Machine Learning Approach"
+        },
+        {
+          "doi": "10.1007/s10617-018-9205-4",
+          "orig_year": 2018,
+          "ret_year": 2022,
+          "publisher": "Springer",
+          "is_bls": false,
+          "post_cites_window": 40,
+          "citers_fetched": 39,
+          "cs_eng_math_pct": 30.8,
+          "bio_med_pct": 59.0,
+          "pubmed_indexed_pct": 7.7,
+          "citer_retracted_count": 2,
+          "title": "A novel Gini index decision tree data mining method with neural network classifiers for predict"
+        }
+      ]
+    },
+    "ai_core_bio_hindawi": {
+      "retracted_papers_audited": 20,
+      "total_post_retraction_citers_analyzed": 670,
+      "known_field_citers": 670,
+      "field_bucket_pct_of_known": {
+        "CS_Eng_Math": 43.3,
+        "Bio_Med_Health": 48.4,
+        "Other_Fields": 8.4
+      },
+      "median_per_paper_cs_eng_math_pct": 32.5,
+      "median_per_paper_pubmed_pct": 12.0,
+      "citer_pubmed_indexed_pct": 11.3,
+      "citer_arxiv_indexed_pct": 2.1,
+      "citer_themselves_retracted_pct": 0.45,
+      "citer_themselves_retracted_count": 3,
+      "citer_themselves_pulled_pct": 0.45,
+      "citer_review_or_survey_pct": 9.6,
+      "citer_retraction_aware_title_pct": 0.45,
+      "citer_retraction_aware_title_count": 3,
+      "top_fields": [
+        [
+          "Computer Science",
+          249
+        ],
+        [
+          "Medicine",
+          157
+        ],
+        [
+          "Health Professions",
+          143
+        ],
+        [
+          "Engineering",
+          31
+        ],
+        [
+          "Business, Management and Accounting",
+          23
+        ],
+        [
+          "Agricultural and Biological Sciences",
+          16
+        ],
+        [
+          "Social Sciences",
+          14
+        ],
+        [
+          "Economics, Econometrics and Finance",
+          11
+        ]
+      ],
+      "source_types": [
+        [
+          "journal",
+          374
+        ],
+        [
+          "conference",
+          162
+        ],
+        [
+          "book series",
+          73
+        ],
+        [
+          "repository",
+          31
+        ],
+        [
+          "ebook platform",
+          26
+        ],
+        [
+          "unknown",
+          4
+        ]
+      ],
+      "top_citing_venues": [
+        [
+          "AIP conference proceedings",
+          29
+        ],
+        [
+          "Communications in computer and information science",
+          21
+        ],
+        [
+          "Lecture notes in networks and systems",
+          19
+        ],
+        [
+          "Scientific Reports",
+          18
+        ],
+        [
+          "International Conference on Decision Aid Sciences and Applications (DASA)",
+          14
+        ],
+        [
+          "IEEE Access",
+          10
+        ],
+        [
+          "Springer eBooks",
+          10
+        ],
+        [
+          "Biomedical Signal Processing and Control",
+          9
+        ],
+        [
+          "Elsevier eBooks",
+          8
+        ],
+        [
+          "Research Square",
+          6
+        ]
+      ],
+      "sample_papers": [
+        {
+          "doi": "10.1155/2022/1755460",
+          "orig_year": 2022,
+          "ret_year": 2024,
+          "publisher": "Hindawi",
+          "is_bls": true,
+          "post_cites_window": 76,
+          "citers_fetched": 74,
+          "cs_eng_math_pct": 78.4,
+          "bio_med_pct": 21.6,
+          "pubmed_indexed_pct": 5.4,
+          "citer_retracted_count": 1,
+          "title": "Lung Cancer Classification and Prediction Using Machine Learning and Image Processing"
+        },
+        {
+          "doi": "10.1155/2021/6141470",
+          "orig_year": 2021,
+          "ret_year": 2023,
+          "publisher": "Hindawi",
+          "is_bls": false,
+          "post_cites_window": 73,
+          "citers_fetched": 72,
+          "cs_eng_math_pct": 5.6,
+          "bio_med_pct": 94.4,
+          "pubmed_indexed_pct": 6.9,
+          "citer_retracted_count": 0,
+          "title": "Comparative Analysis for Prediction of Kidney Disease Using Intelligent Machine Learning Method"
+        },
+        {
+          "doi": "10.1155/2021/6260022",
+          "orig_year": 2021,
+          "ret_year": 2023,
+          "publisher": "Hindawi",
+          "is_bls": false,
+          "post_cites_window": 66,
+          "citers_fetched": 62,
+          "cs_eng_math_pct": 11.3,
+          "bio_med_pct": 88.7,
+          "pubmed_indexed_pct": 14.5,
+          "citer_retracted_count": 0,
+          "title": "Heart Disease Prediction Based on the Embedded Feature Selection Method and Deep Neural Network"
+        },
+        {
+          "doi": "10.1155/2021/4321131",
+          "orig_year": 2021,
+          "ret_year": 2023,
+          "publisher": "Hindawi",
+          "is_bls": false,
+          "post_cites_window": 54,
+          "citers_fetched": 50,
+          "cs_eng_math_pct": 78.0,
+          "bio_med_pct": 14.0,
+          "pubmed_indexed_pct": 12.0,
+          "citer_retracted_count": 0,
+          "title": "Deep Learning-Based Sentiment Analysis of COVID-19 Vaccination Responses from Twitter Data"
+        },
+        {
+          "doi": "10.1155/2021/2392395",
+          "orig_year": 2021,
+          "ret_year": 2023,
+          "publisher": "Hindawi",
+          "is_bls": false,
+          "post_cites_window": 52,
+          "citers_fetched": 50,
+          "cs_eng_math_pct": 96.0,
+          "bio_med_pct": 4.0,
+          "pubmed_indexed_pct": 10.0,
+          "citer_retracted_count": 0,
+          "title": "A Robust and Novel Approach for Brain Tumor Classification Using Convolutional Neural Network"
+        },
+        {
+          "doi": "10.1155/2021/8133076",
+          "orig_year": 2021,
+          "ret_year": 2023,
+          "publisher": "Hindawi",
+          "is_bls": false,
+          "post_cites_window": 51,
+          "citers_fetched": 49,
+          "cs_eng_math_pct": 89.8,
+          "bio_med_pct": 6.1,
+          "pubmed_indexed_pct": 2.0,
+          "citer_retracted_count": 1,
+          "title": "Deep Learning-Based Real-Time AI Virtual Mouse System Using Computer Vision to Avoid COVID-19 S"
+        },
+        {
+          "doi": "10.1155/2021/5812499",
+          "orig_year": 2021,
+          "ret_year": 2023,
+          "publisher": "Hindawi",
+          "is_bls": false,
+          "post_cites_window": 50,
+          "citers_fetched": 48,
+          "cs_eng_math_pct": 22.9,
+          "bio_med_pct": 70.8,
+          "pubmed_indexed_pct": 22.9,
+          "citer_retracted_count": 0,
+          "title": "Influential Usage of Big Data and Artificial Intelligence in Healthcare"
+        },
+        {
+          "doi": "10.1155/2021/6690539",
+          "orig_year": 2021,
+          "ret_year": 2023,
+          "publisher": "Hindawi",
+          "is_bls": false,
+          "post_cites_window": 41,
+          "citers_fetched": 42,
+          "cs_eng_math_pct": 7.1,
+          "bio_med_pct": 92.9,
+          "pubmed_indexed_pct": 16.7,
+          "citer_retracted_count": 0,
+          "title": "Diagnosis of Alzheimer Disease Using 2D MRI Slices by Convolutional Neural Network"
+        }
+      ]
+    },
+    "cancer_wetlab_non_hindawi_control": {
+      "retracted_papers_audited": 25,
+      "total_post_retraction_citers_analyzed": 620,
+      "known_field_citers": 620,
+      "field_bucket_pct_of_known": {
+        "CS_Eng_Math": 0.6,
+        "Bio_Med_Health": 95.2,
+        "Other_Fields": 4.2
+      },
+      "median_per_paper_cs_eng_math_pct": 0.0,
+      "median_per_paper_pubmed_pct": 84.4,
+      "citer_pubmed_indexed_pct": 80.8,
+      "citer_arxiv_indexed_pct": 0.0,
+      "citer_themselves_retracted_pct": 0.97,
+      "citer_themselves_retracted_count": 6,
+      "citer_themselves_pulled_pct": 0.97,
+      "citer_review_or_survey_pct": 32.3,
+      "citer_retraction_aware_title_pct": 2.26,
+      "citer_retraction_aware_title_count": 14,
+      "top_fields": [
+        [
+          "Biochemistry, Genetics and Molecular Biology",
+          343
+        ],
+        [
+          "Medicine",
+          182
+        ],
+        [
+          "Agricultural and Biological Sciences",
+          34
+        ],
+        [
+          "Immunology and Microbiology",
+          15
+        ],
+        [
+          "Materials Science",
+          9
+        ],
+        [
+          "Chemistry",
+          8
+        ],
+        [
+          "Pharmacology, Toxicology and Pharmaceutics",
+          8
+        ],
+        [
+          "Neuroscience",
+          5
+        ]
+      ],
+      "source_types": [
+        [
+          "journal",
+          560
+        ],
+        [
+          "ebook platform",
+          26
+        ],
+        [
+          "repository",
+          21
+        ],
+        [
+          "book series",
+          13
+        ]
+      ],
+      "top_citing_venues": [
+        [
+          "The Bulletin of Contemporary Clinical Medicine",
+          18
+        ],
+        [
+          "Elsevier eBooks",
+          14
+        ],
+        [
+          "International Journal of Molecular Sciences",
+          13
+        ],
+        [
+          "Frontiers in Oncology",
+          11
+        ],
+        [
+          "Research Square",
+          11
+        ],
+        [
+          "Springer eBooks",
+          9
+        ],
+        [
+          "Frontiers in Immunology",
+          9
+        ],
+        [
+          "Pathology - Research and Practice",
+          9
+        ],
+        [
+          "Heliyon",
+          8
+        ],
+        [
+          "Frontiers in Pharmacology",
+          6
+        ]
+      ],
+      "sample_papers": [
+        {
+          "doi": "10.1007/s00535-015-1158-9",
+          "orig_year": 2016,
+          "ret_year": 2020,
+          "publisher": "Springer",
+          "is_bls": true,
+          "post_cites_window": 60,
+          "citers_fetched": 59,
+          "cs_eng_math_pct": 0.0,
+          "bio_med_pct": 100.0,
+          "pubmed_indexed_pct": 61.0,
+          "citer_retracted_count": 1,
+          "title": "Lactobacillus casei BL23 regulates Treg and Th17 T-cell populations and reduces DMH-associated "
+        },
+        {
+          "doi": "10.1186/s12943-019-0981-7",
+          "orig_year": 2019,
+          "ret_year": 2022,
+          "publisher": "Springer - Biomed Central (BMC)",
+          "is_bls": true,
+          "post_cites_window": 59,
+          "citers_fetched": 59,
+          "cs_eng_math_pct": 0.0,
+          "bio_med_pct": 93.2,
+          "pubmed_indexed_pct": 93.2,
+          "citer_retracted_count": 0,
+          "title": "Exosome-transmitted miR-128-3p increase chemosensitivity of oxaliplatin-resistant colorectal ca"
+        },
+        {
+          "doi": "10.1159/000492096",
+          "orig_year": 2018,
+          "ret_year": 2020,
+          "publisher": "Karger",
+          "is_bls": true,
+          "post_cites_window": 51,
+          "citers_fetched": 50,
+          "cs_eng_math_pct": 2.0,
+          "bio_med_pct": 96.0,
+          "pubmed_indexed_pct": 82.0,
+          "citer_retracted_count": 1,
+          "title": "Effects of Fibronectin 1 on Cell Proliferation, Senescence and Apoptosis of Human Glioma Cells "
+        },
+        {
+          "doi": "10.1002/jcb.26524",
+          "orig_year": 2017,
+          "ret_year": 2021,
+          "publisher": "Wiley",
+          "is_bls": true,
+          "post_cites_window": 50,
+          "citers_fetched": 48,
+          "cs_eng_math_pct": 0.0,
+          "bio_med_pct": 93.8,
+          "pubmed_indexed_pct": 83.3,
+          "citer_retracted_count": 0,
+          "title": "Silencing of COL1A2, COL6A3, and THBS2 inhibits gastric cancer cell proliferation, migration, a"
+        },
+        {
+          "doi": "10.1002/1878-0261.12090",
+          "orig_year": 2017,
+          "ret_year": 2022,
+          "publisher": "Elsevier",
+          "is_bls": true,
+          "post_cites_window": 33,
+          "citers_fetched": 32,
+          "cs_eng_math_pct": 0.0,
+          "bio_med_pct": 100.0,
+          "pubmed_indexed_pct": 84.4,
+          "citer_retracted_count": 0,
+          "title": "HBx‐mediated decrease of AIM2 contributes to hepatocellular carcinoma metastasis"
+        },
+        {
+          "doi": "10.1111/cns.12785",
+          "orig_year": 2018,
+          "ret_year": 2021,
+          "publisher": "Wiley",
+          "is_bls": true,
+          "post_cites_window": 32,
+          "citers_fetched": 32,
+          "cs_eng_math_pct": 0.0,
+          "bio_med_pct": 90.6,
+          "pubmed_indexed_pct": 87.5,
+          "citer_retracted_count": 0,
+          "title": "MicroRNA‐21 promotes glioma cell proliferation and inhibits senescence and apoptosis by targeti"
+        },
+        {
+          "doi": "10.1038/s41419-020-2250-5",
+          "orig_year": 2020,
+          "ret_year": 2023,
+          "publisher": "Springer - Nature Publishing Group",
+          "is_bls": true,
+          "post_cites_window": 26,
+          "citers_fetched": 26,
+          "cs_eng_math_pct": 3.8,
+          "bio_med_pct": 88.5,
+          "pubmed_indexed_pct": 80.8,
+          "citer_retracted_count": 0,
+          "title": "Exosome-transmitted miR-567 reverses trastuzumab resistance by inhibiting ATG5 in breast cancer"
+        },
+        {
+          "doi": "10.1016/j.neulet.2017.09.043",
+          "orig_year": 2017,
+          "ret_year": 2022,
+          "publisher": "Elsevier",
+          "is_bls": true,
+          "post_cites_window": 23,
+          "citers_fetched": 21,
+          "cs_eng_math_pct": 0.0,
+          "bio_med_pct": 90.5,
+          "pubmed_indexed_pct": 66.7,
+          "citer_retracted_count": 0,
+          "title": "MicroRNA-125b promotes neurons cell apoptosis and tau phosphorylation in Alzheimer's disease"
+        }
+      ]
+    }
+  },
+  "significance_cs_eng_share_per_paper": {
+    "ai_all_vs_cancer_wetlab_p": 0.0006,
+    "ai_non_hindawi_vs_cancer_wetlab_p": 0.0001
+  }
+}

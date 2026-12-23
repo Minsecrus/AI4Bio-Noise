@@ -1,0 +1,220 @@
+{
+  "total_notices": 74876,
+  "latest_retraction_date": "2026-12-17",
+  "nature_counts": {
+    "Retraction": 69380,
+    "Expression of concern": 3751,
+    "Correction": 1578,
+    "Reinstatement": 167
+  },
+  "all_retractions_lag": {
+    "n": 69379,
+    "median_years": 1.36,
+    "p25_years": 0.42,
+    "p75_years": 3.0,
+    "p90_years": 6.1
+  },
+  "bio_bls_hsc_retractions_total": 35405,
+  "bio_bls_hsc_lag": {
+    "n": 35405,
+    "median_years": 1.79,
+    "p25_years": 0.84,
+    "p75_years": 4.17,
+    "p90_years": 8.23
+  },
+  "bio_reasons_pct": {
+    "error_or_unreliable_results": 39.4,
+    "third_party_or_rogue_editor": 34.6,
+    "data_fabrication_or_unreliable": 34.5,
+    "image_issue": 19.8,
+    "paper_mill": 17.7,
+    "fake_peer_review": 12.4,
+    "generated_or_hoax": 10.3,
+    "plagiarism_or_dup_text": 9.7
+  },
+  "retractions_by_year_2018_2026": {
+    "2018": {
+      "all": 2534,
+      "bio_bls_hsc": 1207
+    },
+    "2019": {
+      "all": 2907,
+      "bio_bls_hsc": 1347
+    },
+    "2020": {
+      "all": 3162,
+      "bio_bls_hsc": 1905
+    },
+    "2021": {
+      "all": 3957,
+      "bio_bls_hsc": 2418
+    },
+    "2022": {
+      "all": 5594,
+      "bio_bls_hsc": 2880
+    },
+    "2023": {
+      "all": 13377,
+      "bio_bls_hsc": 7394
+    },
+    "2024": {
+      "all": 6523,
+      "bio_bls_hsc": 3895
+    },
+    "2025": {
+      "all": 6046,
+      "bio_bls_hsc": 3029
+    },
+    "2026": {
+      "all": 3413,
+      "bio_bls_hsc": 1916
+    }
+  },
+  "q1_subfields": {
+    "protein_struct_dock": {
+      "retractions": 713,
+      "lag": {
+        "n": 713,
+        "median_years": 2.18,
+        "p25_years": 0.94,
+        "p75_years": 3.78,
+        "p90_years": 6.39
+      },
+      "reasons_pct": {
+        "error_or_unreliable_results": 48.0,
+        "data_fabrication_or_unreliable": 43.8,
+        "third_party_or_rogue_editor": 19.1,
+        "image_issue": 17.5,
+        "plagiarism_or_dup_text": 8.7,
+        "paper_mill": 5.9,
+        "fake_peer_review": 5.6,
+        "generated_or_hoax": 2.0
+      },
+      "by_year_2020_2026": {
+        "2020": 33,
+        "2021": 36,
+        "2022": 33,
+        "2023": 43,
+        "2024": 42,
+        "2025": 76,
+        "2026": 33
+      }
+    },
+    "single_cell_omics": {
+      "retractions": 185,
+      "lag": {
+        "n": 185,
+        "median_years": 1.22,
+        "p25_years": 0.79,
+        "p75_years": 3.27,
+        "p90_years": 4.37
+      },
+      "reasons_pct": {
+        "error_or_unreliable_results": 43.2,
+        "third_party_or_rogue_editor": 40.5,
+        "data_fabrication_or_unreliable": 25.9,
+        "fake_peer_review": 23.8,
+        "image_issue": 11.9,
+        "plagiarism_or_dup_text": 11.4,
+        "paper_mill": 9.2,
+        "generated_or_hoax": 4.3
+      },
+      "by_year_2020_2026": {
+        "2020": 6,
+        "2021": 6,
+        "2022": 13,
+        "2023": 22,
+        "2024": 57,
+        "2025": 14,
+        "2026": 20
+      }
+    },
+    "cancer_preclinical": {
+      "retractions": 10255,
+      "lag": {
+        "n": 10255,
+        "median_years": 2.58,
+        "p25_years": 1.26,
+        "p75_years": 5.02,
+        "p90_years": 8.21
+      },
+      "reasons_pct": {
+        "data_fabrication_or_unreliable": 42.5,
+        "third_party_or_rogue_editor": 42.4,
+        "error_or_unreliable_results": 41.7,
+        "image_issue": 38.9,
+        "paper_mill": 27.3,
+        "plagiarism_or_dup_text": 11.2,
+        "fake_peer_review": 10.3,
+        "generated_or_hoax": 8.3
+      },
+      "by_year_2020_2026": {
+        "2020": 648,
+        "2021": 1268,
+        "2022": 1146,
+        "2023": 2208,
+        "2024": 1353,
+        "2025": 876,
+        "2026": 564
+      }
+    },
+    "drug_pharma_clinical": {
+      "retractions": 6153,
+      "lag": {
+        "n": 6153,
+        "median_years": 2.3,
+        "p25_years": 1.03,
+        "p75_years": 5.92,
+        "p90_years": 11.0
+      },
+      "reasons_pct": {
+        "error_or_unreliable_results": 41.6,
+        "data_fabrication_or_unreliable": 40.0,
+        "third_party_or_rogue_editor": 36.0,
+        "image_issue": 24.4,
+        "paper_mill": 14.9,
+        "fake_peer_review": 9.2,
+        "plagiarism_or_dup_text": 8.9,
+        "generated_or_hoax": 7.4
+      },
+      "by_year_2020_2026": {
+        "2020": 336,
+        "2021": 407,
+        "2022": 436,
+        "2023": 1203,
+        "2024": 774,
+        "2025": 638,
+        "2026": 437
+      }
+    }
+  },
+  "ai_ml_in_bio_retractions_count": 989,
+  "ai_ml_in_bio_by_ret_year": {
+    "2010": 9,
+    "2011": 11,
+    "2012": 3,
+    "2013": 1,
+    "2014": 1,
+    "2016": 1,
+    "2017": 1,
+    "2018": 1,
+    "2019": 4,
+    "2020": 10,
+    "2021": 16,
+    "2022": 98,
+    "2023": 460,
+    "2024": 166,
+    "2025": 94,
+    "2026": 113
+  },
+  "ai_ml_in_bio_reasons_pct": {
+    "third_party_or_rogue_editor": 73.9,
+    "error_or_unreliable_results": 71.8,
+    "paper_mill": 40.3,
+    "generated_or_hoax": 38.1,
+    "data_fabrication_or_unreliable": 37.9,
+    "fake_peer_review": 37.9,
+    "plagiarism_or_dup_text": 2.7,
+    "image_issue": 1.2
+  }
+}

@@ -1,0 +1,375 @@
+{
+  "audit_date": "2026-12-23",
+  "clean_ai_ml_in_bio_total_2020_2026_excl_agri": 911,
+  "study_a_sync_gap_by_retraction_year": {
+    "2020": {
+      "sampled": 100,
+      "openalex_matched": 98,
+      "is_retracted_true": 98,
+      "is_pulled_true": 96,
+      "silent_unflagged_in_openalex": 0,
+      "sync_gap_pct": 0.0
+    },
+    "2021": {
+      "sampled": 100,
+      "openalex_matched": 98,
+      "is_retracted_true": 98,
+      "is_pulled_true": 97,
+      "silent_unflagged_in_openalex": 0,
+      "sync_gap_pct": 0.0
+    },
+    "2022": {
+      "sampled": 100,
+      "openalex_matched": 100,
+      "is_retracted_true": 100,
+      "is_pulled_true": 98,
+      "silent_unflagged_in_openalex": 0,
+      "sync_gap_pct": 0.0
+    },
+    "2023": {
+      "sampled": 100,
+      "openalex_matched": 100,
+      "is_retracted_true": 100,
+      "is_pulled_true": 100,
+      "silent_unflagged_in_openalex": 0,
+      "sync_gap_pct": 0.0
+    },
+    "2024": {
+      "sampled": 100,
+      "openalex_matched": 100,
+      "is_retracted_true": 100,
+      "is_pulled_true": 100,
+      "silent_unflagged_in_openalex": 0,
+      "sync_gap_pct": 0.0
+    },
+    "2025": {
+      "sampled": 100,
+      "openalex_matched": 100,
+      "is_retracted_true": 100,
+      "is_pulled_true": 100,
+      "silent_unflagged_in_openalex": 0,
+      "sync_gap_pct": 0.0
+    },
+    "2026": {
+      "sampled": 100,
+      "openalex_matched": 100,
+      "is_retracted_true": 100,
+      "is_pulled_true": 99,
+      "silent_unflagged_in_openalex": 0,
+      "sync_gap_pct": 0.0
+    }
+  },
+  "study_a_overall": {
+    "total_matched": 696,
+    "is_retracted_true": 696,
+    "is_pulled_true": 690,
+    "overall_unflagged_pct": 0.9
+  },
+  "study_b_ghost_citations_2016_2024_retractions": {
+    "drug_pharma_clinical": {
+      "sampled": 100,
+      "openalex_matched": 98,
+      "silent_unflagged_in_openalex_pct": 0.0,
+      "total_cites_in_counts_by_year": 2816,
+      "post_retraction_cites": 783,
+      "post_retraction_cite_share_pct": 27.8,
+      "papers_still_cited_after_retraction_pct": 88.8,
+      "top_ghost_examples": [
+        {
+          "doi": "10.1038/s41598-018-21331-y",
+          "orig_year": 2018,
+          "ret_year": 2022,
+          "total_cites_oa": 262,
+          "cites_post_ret_year": 55,
+          "is_retracted_oa": true,
+          "journal": "Scientific Reports",
+          "title": "Gold Nanoparticles-enabled Efficient Dual Delivery of Anticancer Therapeutics to HeLa cell"
+        },
+        {
+          "doi": "10.1002/14651858.cd003335.pub3",
+          "orig_year": 2013,
+          "ret_year": 2016,
+          "total_cites_oa": 83,
+          "cites_post_ret_year": 46,
+          "is_retracted_oa": true,
+          "journal": "Cochrane Database of Systematic Reviews",
+          "title": "Artichoke leaf extract for treating hypercholesterolaemia (Pub 3)"
+        },
+        {
+          "doi": "10.1016/j.bcp.2006.12.010",
+          "orig_year": 2007,
+          "ret_year": 2016,
+          "total_cites_oa": 169,
+          "cites_post_ret_year": 46,
+          "is_retracted_oa": true,
+          "journal": "Biochemical Pharmacology",
+          "title": "Curcumin Induces the Degradation of Cyclin E Expression Through Ubiquitin-dependent Pathwa"
+        },
+        {
+          "doi": "10.1038/srep13583",
+          "orig_year": 2015,
+          "ret_year": 2018,
+          "total_cites_oa": 67,
+          "cites_post_ret_year": 46,
+          "is_retracted_oa": true,
+          "journal": "Scientific Reports",
+          "title": "Mathematical Modelling and Prediction of the Effect of Chemotherapy on Cancer Cells"
+        },
+        {
+          "doi": "10.1007/s12192-018-0937-7",
+          "orig_year": 2018,
+          "ret_year": 2021,
+          "total_cites_oa": 91,
+          "cites_post_ret_year": 39,
+          "is_retracted_oa": true,
+          "journal": "Cell Stress and Chaperones",
+          "title": "Matrine promotes liver cancer cell apoptosis by inhibiting mitophagy and PINK1/Parkin path"
+        }
+      ]
+    },
+    "cancer_preclinical": {
+      "sampled": 100,
+      "openalex_matched": 100,
+      "silent_unflagged_in_openalex_pct": 0.0,
+      "total_cites_in_counts_by_year": 2632,
+      "post_retraction_cites": 565,
+      "post_retraction_cite_share_pct": 21.5,
+      "papers_still_cited_after_retraction_pct": 81.0,
+      "top_ghost_examples": [
+        {
+          "doi": "10.1155/2022/2693621",
+          "orig_year": 2022,
+          "ret_year": 2023,
+          "total_cites_oa": 182,
+          "cites_post_ret_year": 108,
+          "is_retracted_oa": true,
+          "journal": "Journal of Healthcare Engineering",
+          "title": "Brain Tumor Detection and Classification by MRI Using Biologically Inspired Orthogonal Wav"
+        },
+        {
+          "doi": "10.1002/jcb.26524",
+          "orig_year": 2017,
+          "ret_year": 2021,
+          "total_cites_oa": 126,
+          "cites_post_ret_year": 50,
+          "is_retracted_oa": true,
+          "journal": "Journal of Cellular Biochemistry",
+          "title": "Silencing of COL1A2, COL6A3, and THBS2 inhibits gastric cancer cell proliferation, migrati"
+        },
+        {
+          "doi": "10.1038/s41388-018-0619-z",
+          "orig_year": 2018,
+          "ret_year": 2023,
+          "total_cites_oa": 302,
+          "cites_post_ret_year": 34,
+          "is_retracted_oa": true,
+          "journal": "Oncogene",
+          "title": "Exosome circRNA secreted from adipocytes promotes the growth of hepatocellular carcinoma b"
+        },
+        {
+          "doi": "10.1074/jbc.m306295200",
+          "orig_year": 2003,
+          "ret_year": 2016,
+          "total_cites_oa": 204,
+          "cites_post_ret_year": 30,
+          "is_retracted_oa": true,
+          "journal": "The Journal of Biological Chemistry",
+          "title": "Activation of Phosphatidylinositol 3-kinase/Akt Pathway by Androgen Through Interaction of"
+        },
+        {
+          "doi": "10.1186/s13018-019-1430-4",
+          "orig_year": 2019,
+          "ret_year": 2020,
+          "total_cites_oa": 31,
+          "cites_post_ret_year": 22,
+          "is_retracted_oa": true,
+          "journal": "Journal of Orthopaedic Surgery and Research",
+          "title": "LncRNA TUG1 was upregulated in osteoporosis and regulates the proliferation and apoptosis "
+        }
+      ]
+    },
+    "single_cell_omics": {
+      "sampled": 100,
+      "openalex_matched": 99,
+      "silent_unflagged_in_openalex_pct": 0.0,
+      "total_cites_in_counts_by_year": 1248,
+      "post_retraction_cites": 334,
+      "post_retraction_cite_share_pct": 26.8,
+      "papers_still_cited_after_retraction_pct": 66.7,
+      "top_ghost_examples": [
+        {
+          "doi": "10.1038/srep20582",
+          "orig_year": 2016,
+          "ret_year": 2019,
+          "total_cites_oa": 138,
+          "cites_post_ret_year": 91,
+          "is_retracted_oa": true,
+          "journal": "Scientific Reports",
+          "title": "Genetic regulation of salt stress tolerance revealed by RNA-Seq in cotton diploid wild spe"
+        },
+        {
+          "doi": "10.1007/978-3-030-20728-1_1",
+          "orig_year": 2019,
+          "ret_year": 2022,
+          "total_cites_oa": 28,
+          "cites_post_ret_year": 16,
+          "is_retracted_oa": true,
+          "journal": "Disease Resistance in Crop Plants: Molecular, Genetic and Genomic Perspectives",
+          "title": "Impact of Biotic and Abiotic Stresses on Plants, and Their Responses"
+        },
+        {
+          "doi": "10.1038/s43587-021-00063-1",
+          "orig_year": 2021,
+          "ret_year": 2024,
+          "total_cites_oa": 67,
+          "cites_post_ret_year": 15,
+          "is_retracted_oa": true,
+          "journal": "Nature Aging",
+          "title": "KDM4 orchestrates epigenomic remodeling of senescent cells and potentiates the senescence-"
+        },
+        {
+          "doi": "10.1002/mgg3.1548",
+          "orig_year": 2021,
+          "ret_year": 2021,
+          "total_cites_oa": 21,
+          "cites_post_ret_year": 11,
+          "is_retracted_oa": true,
+          "journal": "Molecular Genetics & Genomic Medicine",
+          "title": "MiR-485-3p serves as a biomarker and therapeutic target of Alzheimer's disease via regulat"
+        },
+        {
+          "doi": "10.1002/mgg3.1349",
+          "orig_year": 2020,
+          "ret_year": 2022,
+          "total_cites_oa": 29,
+          "cites_post_ret_year": 11,
+          "is_retracted_oa": true,
+          "journal": "Molecular Genetics & Genomic Medicine",
+          "title": "LncRNA SNHG4 promotes osteosarcoma proliferation and migration by sponging miR-377-3p"
+        }
+      ]
+    },
+    "protein_struct_dock": {
+      "sampled": 100,
+      "openalex_matched": 98,
+      "silent_unflagged_in_openalex_pct": 0.0,
+      "total_cites_in_counts_by_year": 1602,
+      "post_retraction_cites": 366,
+      "post_retraction_cite_share_pct": 22.8,
+      "papers_still_cited_after_retraction_pct": 63.3,
+      "top_ghost_examples": [
+        {
+          "doi": "10.1371/journal.pone.0186234",
+          "orig_year": 2017,
+          "ret_year": 2022,
+          "total_cites_oa": 120,
+          "cites_post_ret_year": 47,
+          "is_retracted_oa": true,
+          "journal": "PLoS One",
+          "title": "Determination and production of antimicrobial compounds by Aspergillus clavatonanicus stra"
+        },
+        {
+          "doi": "10.1016/j.gca.2015.05.036",
+          "orig_year": 2015,
+          "ret_year": 2020,
+          "total_cites_oa": 239,
+          "cites_post_ret_year": 24,
+          "is_retracted_oa": true,
+          "journal": "Geochimica et Cosmochimica Acta",
+          "title": "Effects of Bacillus subtilis on the reduction of U(VI) by nano-Fe0"
+        },
+        {
+          "doi": "10.1002/elsc.202100083",
+          "orig_year": 2021,
+          "ret_year": 2022,
+          "total_cites_oa": 23,
+          "cites_post_ret_year": 19,
+          "is_retracted_oa": true,
+          "journal": "Engineering in Life Sciences",
+          "title": "Comparative molecular docking and molecular-dynamic simulation of wild-type- and mutant ca"
+        },
+        {
+          "doi": "10.1038/nature05258",
+          "orig_year": 2006,
+          "ret_year": 2016,
+          "total_cites_oa": 79,
+          "cites_post_ret_year": 16,
+          "is_retracted_oa": true,
+          "journal": "Nature",
+          "title": "The Structure of Complement C3b Provides Insights Into Complement Activation and Regulatio"
+        },
+        {
+          "doi": "10.1039/c5ja00358j",
+          "orig_year": 2015,
+          "ret_year": 2019,
+          "total_cites_oa": 30,
+          "cites_post_ret_year": 14,
+          "is_retracted_oa": true,
+          "journal": "Journal of Analytical Atomic Spectrometry",
+          "title": "Laser produced plasma diagnosis of carcinogenic heavy metals in gallstones"
+        }
+      ]
+    },
+    "ai_ml_in_bio_clean_2020_2024": {
+      "sampled": 115,
+      "openalex_matched": 115,
+      "silent_unflagged_in_openalex_pct": 0.0,
+      "total_cites_in_counts_by_year": 2880,
+      "post_retraction_cites": 1366,
+      "post_retraction_cite_share_pct": 47.4,
+      "papers_still_cited_after_retraction_pct": 88.7,
+      "top_ghost_examples": [
+        {
+          "doi": "10.1155/2022/8709145",
+          "orig_year": 2022,
+          "ret_year": 2023,
+          "total_cites_oa": 175,
+          "cites_post_ret_year": 116,
+          "is_retracted_oa": true,
+          "journal": "Computational Intelligence and Neuroscience",
+          "title": "Classification and Detection of Autism Spectrum Disorder Based on Deep Learning Algorithms"
+        },
+        {
+          "doi": "10.1155/2022/3287561",
+          "orig_year": 2022,
+          "ret_year": 2023,
+          "total_cites_oa": 111,
+          "cites_post_ret_year": 91,
+          "is_retracted_oa": true,
+          "journal": "Journal of Sensors",
+          "title": "A Systematic Analysis of Machine Learning and Deep Learning Based Approaches for Plant Lea"
+        },
+        {
+          "doi": "10.1155/2021/9293877",
+          "orig_year": 2021,
+          "ret_year": 2023,
+          "total_cites_oa": 142,
+          "cites_post_ret_year": 86,
+          "is_retracted_oa": true,
+          "journal": "Security and Communication Networks",
+          "title": "Financial Fraud Detection in Healthcare Using Machine Learning and Deep Learning Technique"
+        },
+        {
+          "doi": "10.1155/2022/1755460",
+          "orig_year": 2022,
+          "ret_year": 2024,
+          "total_cites_oa": 181,
+          "cites_post_ret_year": 76,
+          "is_retracted_oa": true,
+          "journal": "BioMed Research International",
+          "title": "Lung Cancer Classification and Prediction Using Machine Learning and Image Processing"
+        },
+        {
+          "doi": "10.1155/2021/6141470",
+          "orig_year": 2021,
+          "ret_year": 2023,
+          "total_cites_oa": 119,
+          "cites_post_ret_year": 73,
+          "is_retracted_oa": true,
+          "journal": "Computational and Mathematical Methods in Medicine",
+          "title": "Comparative Analysis for Prediction of Kidney Disease Using Intelligent Machine Learning M"
+        }
+      ]
+    }
+  }
+}

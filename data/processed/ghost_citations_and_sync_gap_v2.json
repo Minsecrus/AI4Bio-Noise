@@ -1,0 +1,289 @@
+{
+  "audit_date": "2026-12-23",
+  "cohort_rule": "2016 <= orig_year < ret_year <= 2024; strict biomedical title match excluding plants/agri/env; excludes mixed retraction year",
+  "subfields": {
+    "cancer_preclinical": {
+      "total_clean_title_matched_all_years": 7502,
+      "clean_reasons_pct": {
+        "image_issue": 48.0,
+        "computer_generated": 8.3,
+        "referencing_issue": 13.2,
+        "paper_mill": 29.4,
+        "fake_peer_review": 11.3
+      },
+      "strict_cohort_total_eligible": 4383,
+      "sampled_matched_openalex": 150,
+      "median_lag_years_in_cohort": 2.0,
+      "mean_pre_cites_per_year": 3.22,
+      "mean_post_cites_per_year": 1.18,
+      "pooled_citation_decay_ratio": 0.367,
+      "still_cited_after_retraction_pct": 81.3,
+      "pre_cites_ge5_count": 79,
+      "median_paper_decay_ratio_ge5": 0.231,
+      "retained_ge50pct_rate_pct": 19.0,
+      "accelerated_ge100pct_rate_pct": 1.3,
+      "top_examples": [
+        {
+          "doi": "10.1002/cam4.1353",
+          "orig_year": 2018,
+          "ret_year": 2023,
+          "pre_cites": 239,
+          "post_cites": 61,
+          "pre_rate": 47.8,
+          "post_rate": 20.33,
+          "decay_ratio": 0.43,
+          "journal": "Cancer Medicine",
+          "title": "LncRNA HOTAIR influences cell growth, migration, invasion, and apoptosis via the miR-20a-5p/HMG"
+        },
+        {
+          "doi": "10.1080/15384047.2018.1564563",
+          "orig_year": 2019,
+          "ret_year": 2020,
+          "pre_cites": 3,
+          "post_cites": 18,
+          "pre_rate": 3.0,
+          "post_rate": 3.0,
+          "decay_ratio": 1.0,
+          "journal": "Cancer Biology & Therapy",
+          "title": "Identification of lncRNA TRPM2-AS/miR-140-3p/PYCR1 axis's proliferates and anti-apoptotic effec"
+        },
+        {
+          "doi": "10.1038/s41598-018-34462-z",
+          "orig_year": 2018,
+          "ret_year": 2019,
+          "pre_cites": 0,
+          "post_cites": 17,
+          "pre_rate": 0.0,
+          "post_rate": 2.43,
+          "decay_ratio": null,
+          "journal": "Scientific Reports",
+          "title": "TET2 inhibits tumorigenesis of breast cancer cells by regulating caspase-4"
+        },
+        {
+          "doi": "10.1590/1414-431x20187574",
+          "orig_year": 2018,
+          "ret_year": 2020,
+          "pre_cites": 7,
+          "post_cites": 16,
+          "pre_rate": 3.5,
+          "post_rate": 2.67,
+          "decay_ratio": 0.76,
+          "journal": "Brazilian Journal of Medical and Biological Research: Revista Brasileira de Pesquisas Médicas e Biológicas",
+          "title": "MicroRNA-221 promotes cell proliferation, migration, and differentiation by regulation of ZFPM2"
+        }
+      ]
+    },
+    "ai_ml_in_bio": {
+      "total_clean_title_matched_all_years": 917,
+      "clean_reasons_pct": {
+        "referencing_issue": 56.8,
+        "computer_generated": 38.2,
+        "image_issue": 2.1,
+        "fake_peer_review": 38.1,
+        "paper_mill": 40.9
+      },
+      "strict_cohort_total_eligible": 660,
+      "sampled_matched_openalex": 150,
+      "median_lag_years_in_cohort": 1.0,
+      "mean_pre_cites_per_year": 2.85,
+      "mean_post_cites_per_year": 3.16,
+      "pooled_citation_decay_ratio": 1.107,
+      "still_cited_after_retraction_pct": 89.3,
+      "pre_cites_ge5_count": 36,
+      "median_paper_decay_ratio_ge5": 0.754,
+      "retained_ge50pct_rate_pct": 58.3,
+      "accelerated_ge100pct_rate_pct": 41.7,
+      "top_examples": [
+        {
+          "doi": "10.1155/2022/1684017",
+          "orig_year": 2022,
+          "ret_year": 2023,
+          "pre_cites": 38,
+          "post_cites": 159,
+          "pre_rate": 38.0,
+          "post_rate": 53.0,
+          "decay_ratio": 1.39,
+          "journal": "Journal of Healthcare Engineering",
+          "title": "A Novel Diabetes Healthcare Disease Prediction Framework Using Machine Learning Techniques"
+        },
+        {
+          "doi": "10.1155/2022/3941049",
+          "orig_year": 2022,
+          "ret_year": 2023,
+          "pre_cites": 5,
+          "post_cites": 68,
+          "pre_rate": 5.0,
+          "post_rate": 22.67,
+          "decay_ratio": 4.53,
+          "journal": "Computational and Mathematical Methods in Medicine",
+          "title": "Facial Features Detection System To Identify Children With Autism Spectrum Disorder: Deep Learn"
+        },
+        {
+          "doi": "10.1088/1742-6596/1916/1/012226",
+          "orig_year": 2021,
+          "ret_year": 2022,
+          "pre_cites": 0,
+          "post_cites": 56,
+          "pre_rate": 0.0,
+          "post_rate": 14.0,
+          "decay_ratio": null,
+          "journal": "Journal of Physics: Conference Series",
+          "title": "Brain Tumor Detection and Classification Using Deep Learning Techniques based on MRI Images"
+        },
+        {
+          "doi": "10.1007/s13369-021-06083-8",
+          "orig_year": 2021,
+          "ret_year": 2022,
+          "pre_cites": 17,
+          "post_cites": 54,
+          "pre_rate": 17.0,
+          "post_rate": 13.5,
+          "decay_ratio": 0.79,
+          "journal": "Arabian Journal for Science and Engineering",
+          "title": "Internet of Things with Artificial Intelligence for Health Care Security"
+        }
+      ]
+    },
+    "drug_pharma_clinical": {
+      "total_clean_title_matched_all_years": 477,
+      "clean_reasons_pct": {
+        "image_issue": 13.4,
+        "computer_generated": 6.9,
+        "referencing_issue": 11.1,
+        "fake_peer_review": 7.5,
+        "paper_mill": 9.9
+      },
+      "strict_cohort_total_eligible": 197,
+      "sampled_matched_openalex": 150,
+      "median_lag_years_in_cohort": 2.0,
+      "mean_pre_cites_per_year": 2.79,
+      "mean_post_cites_per_year": 1.89,
+      "pooled_citation_decay_ratio": 0.677,
+      "still_cited_after_retraction_pct": 85.3,
+      "pre_cites_ge5_count": 52,
+      "median_paper_decay_ratio_ge5": 0.596,
+      "retained_ge50pct_rate_pct": 61.5,
+      "accelerated_ge100pct_rate_pct": 17.3,
+      "top_examples": [
+        {
+          "doi": "10.1007/s00213-019-05249-5",
+          "orig_year": 2019,
+          "ret_year": 2024,
+          "pre_cites": 283,
+          "post_cites": 70,
+          "pre_rate": 56.6,
+          "post_rate": 35.0,
+          "decay_ratio": 0.62,
+          "journal": "Psychopharmacology",
+          "title": "MDMA-assisted psychotherapy for treatment of PTSD: study design and rationale for phase 3 trial"
+        },
+        {
+          "doi": "10.1200/jco.2017.74.7824",
+          "orig_year": 2017,
+          "ret_year": 2020,
+          "pre_cites": 32,
+          "post_cites": 55,
+          "pre_rate": 10.67,
+          "post_rate": 9.17,
+          "decay_ratio": 0.86,
+          "journal": "Journal of Clinical Oncology : Official Journal of the American Society of Clinical Oncology",
+          "title": "Phase III, Randomized Study of Dual Human Epidermal Growth Factor Receptor 2 (HER2) Blockade Wi"
+        },
+        {
+          "doi": "10.4269/ajtmh.21-0606",
+          "orig_year": 2021,
+          "ret_year": 2022,
+          "pre_cites": 5,
+          "post_cites": 32,
+          "pre_rate": 5.0,
+          "post_rate": 8.0,
+          "decay_ratio": 1.6,
+          "journal": "The American Journal of Tropical Medicine and Hygiene",
+          "title": "Remdesivir Efficacy in COVID-19 Treatment: A Randomized Controlled Trial"
+        },
+        {
+          "doi": "10.1093/jn/nxy116",
+          "orig_year": 2018,
+          "ret_year": 2021,
+          "pre_cites": 21,
+          "post_cites": 27,
+          "pre_rate": 7.0,
+          "post_rate": 5.4,
+          "decay_ratio": 0.77,
+          "journal": "The Journal of Nutrition",
+          "title": "High-dose ω-3 Fatty Acid Plus Vitamin D3 Supplementation Affects Clinical Symptoms and Metaboli"
+        }
+      ]
+    },
+    "single_cell_omics": {
+      "total_clean_title_matched_all_years": 75,
+      "clean_reasons_pct": {
+        "image_issue": 10.7,
+        "fake_peer_review": 32.0,
+        "referencing_issue": 17.3,
+        "paper_mill": 21.3,
+        "computer_generated": 9.3
+      },
+      "strict_cohort_total_eligible": 31,
+      "sampled_matched_openalex": 31,
+      "median_lag_years_in_cohort": 1,
+      "mean_pre_cites_per_year": 1.55,
+      "mean_post_cites_per_year": 1.08,
+      "pooled_citation_decay_ratio": 0.699,
+      "still_cited_after_retraction_pct": 71.0,
+      "pre_cites_ge5_count": 7,
+      "median_paper_decay_ratio_ge5": 0.267,
+      "retained_ge50pct_rate_pct": 28.6,
+      "accelerated_ge100pct_rate_pct": 14.3,
+      "top_examples": [
+        {
+          "doi": "10.1016/j.bbrep.2018.04.009",
+          "orig_year": 2018,
+          "ret_year": 2019,
+          "pre_cites": 5,
+          "post_cites": 44,
+          "pre_rate": 5.0,
+          "post_rate": 6.29,
+          "decay_ratio": 1.26,
+          "journal": "Biochemistry and Biophysics Reports",
+          "title": "Proteomic studies on lactic acid bacteria: A review"
+        }
+      ]
+    },
+    "protein_struct_dock": {
+      "total_clean_title_matched_all_years": 83,
+      "clean_reasons_pct": {
+        "image_issue": 22.9,
+        "fake_peer_review": 20.5,
+        "referencing_issue": 20.5,
+        "paper_mill": 15.7,
+        "computer_generated": 9.6
+      },
+      "strict_cohort_total_eligible": 29,
+      "sampled_matched_openalex": 29,
+      "median_lag_years_in_cohort": 1,
+      "mean_pre_cites_per_year": 0.68,
+      "mean_post_cites_per_year": 0.84,
+      "pooled_citation_decay_ratio": 1.231,
+      "still_cited_after_retraction_pct": 58.6,
+      "pre_cites_ge5_count": 3,
+      "median_paper_decay_ratio_ge5": 0.0,
+      "retained_ge50pct_rate_pct": 0.0,
+      "accelerated_ge100pct_rate_pct": 0.0,
+      "top_examples": [
+        {
+          "doi": "10.1002/elsc.202100083",
+          "orig_year": 2021,
+          "ret_year": 2022,
+          "pre_cites": 0,
+          "post_cites": 19,
+          "pre_rate": 0.0,
+          "post_rate": 4.75,
+          "decay_ratio": null,
+          "journal": "Engineering in Life Sciences",
+          "title": "Comparative molecular docking and molecular-dynamic simulation of wild-type- and mutant carboxy"
+        }
+      ]
+    }
+  }
+}

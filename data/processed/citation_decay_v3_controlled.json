@@ -1,0 +1,1453 @@
+{
+  "audit_date": "2026-12-23",
+  "methodology": {
+    "full_year_rule": "lag >= 2 (2016 <= orig_year, ret_year <= 2024); pre_rate computed strictly over FULL years (orig_year+1 .. ret_year-1), post_rate over FULL years (ret_year+1 .. 2026); BOTH partial publication year and mixed retraction year excluded.",
+    "lag1_sensitivity_rule": "lag == 1 only (uses orig_year as pre_year and ret_year+1..2026 as post_years) to directly measure the publication-age ramp artifact."
+  },
+  "ai_domain_purity_all_years": {
+    "ai_core_bio_no_iot": {
+      "total_all_years": 872,
+      "hindawi_pct": 50.9,
+      "reasons_pct": {
+        "referencing_issue": 56.4,
+        "computer_generated": 37.5,
+        "image_issue": 2.2,
+        "fake_peer_review": 37.7,
+        "paper_mill": 41.2
+      }
+    },
+    "ai_bls_molecular_only": {
+      "total_all_years": 163,
+      "hindawi_pct": 47.9,
+      "reasons_pct": {
+        "computer_generated": 30.7,
+        "referencing_issue": 49.1,
+        "fake_peer_review": 37.4,
+        "image_issue": 1.2,
+        "paper_mill": 38.0
+      }
+    },
+    "ai_health_it_iot": {
+      "total_all_years": 45,
+      "hindawi_pct": 37.8,
+      "reasons_pct": {
+        "computer_generated": 51.1,
+        "fake_peer_review": 44.4,
+        "referencing_issue": 64.4,
+        "paper_mill": 35.6
+      }
+    }
+  },
+  "full_year_controlled_lag2plus": {
+    "cancer_preclinical": {
+      "n_matched": 240,
+      "median_lag": 2.5,
+      "mean_pre_rate": 6.05,
+      "mean_post_rate": 1.8,
+      "pooled_decay_ratio": 0.297,
+      "still_cited_post_pct": 79.6,
+      "ge5_n": 140,
+      "median_ratio_ge5": 0.158,
+      "retained_ge50_pct": 7.9,
+      "accelerated_ge100_pct": 1.4,
+      "top_examples": [
+        {
+          "doi": "10.1038/s41586-020-2095-1",
+          "orig_year": 2020,
+          "ret_year": 2024,
+          "lag": 4,
+          "publisher": "Springer - Nature Publishing Group",
+          "is_bls": true,
+          "pre_cites": 567,
+          "post_cites": 201,
+          "pre_rate": 189.0,
+          "post_rate": 100.5,
+          "decay_ratio": 0.53,
+          "title": "Microbiome analyses of blood and tissues suggest cancer diagnostic approach"
+        },
+        {
+          "doi": "10.1186/s12943-020-01206-5",
+          "orig_year": 2020,
+          "ret_year": 2022,
+          "lag": 2,
+          "publisher": "Springer - Biomed Central (BMC)",
+          "is_bls": true,
+          "pre_cites": 92,
+          "post_cites": 122,
+          "pre_rate": 92.0,
+          "post_rate": 30.5,
+          "decay_ratio": 0.33,
+          "title": "LncRNA BCRT1 promotes breast cancer progression by targeting miR-1303/PTBP3 axis"
+        },
+        {
+          "doi": "10.1007/s00500-022-07163-z",
+          "orig_year": 2022,
+          "ret_year": 2024,
+          "lag": 2,
+          "publisher": "Springer - Nature Publishing Group",
+          "is_bls": false,
+          "pre_cites": 14,
+          "post_cites": 45,
+          "pre_rate": 14.0,
+          "post_rate": 22.5,
+          "decay_ratio": 1.61,
+          "title": "Brain tumor magnetic resonance image classification: a deep learning approach"
+        }
+      ]
+    },
+    "drug_pharma_clinical": {
+      "n_matched": 109,
+      "median_lag": 3,
+      "mean_pre_rate": 13.26,
+      "mean_post_rate": 3.15,
+      "pooled_decay_ratio": 0.237,
+      "still_cited_post_pct": 89.0,
+      "ge5_n": 66,
+      "median_ratio_ge5": 0.447,
+      "retained_ge50_pct": 45.5,
+      "accelerated_ge100_pct": 6.1,
+      "top_examples": [
+        {
+          "doi": "10.1016/j.ijantimicag.2020.105949",
+          "orig_year": 2020,
+          "ret_year": 2024,
+          "lag": 4,
+          "publisher": "Elsevier",
+          "is_bls": false,
+          "pre_cites": 2317,
+          "post_cites": 126,
+          "pre_rate": 772.33,
+          "post_rate": 63.0,
+          "decay_ratio": 0.08,
+          "title": "Hydroxychloroquine and azithromycin as a treatment of COVID-19: results of an open-label non-ra"
+        },
+        {
+          "doi": "10.1007/s00213-019-05249-5",
+          "orig_year": 2019,
+          "ret_year": 2024,
+          "lag": 5,
+          "publisher": "Springer",
+          "is_bls": false,
+          "pre_cites": 271,
+          "post_cites": 70,
+          "pre_rate": 67.75,
+          "post_rate": 35.0,
+          "decay_ratio": 0.52,
+          "title": "MDMA-assisted psychotherapy for treatment of PTSD: study design and rationale for phase 3 trial"
+        },
+        {
+          "doi": "10.1111/jcpp.12652",
+          "orig_year": 2016,
+          "ret_year": 2019,
+          "lag": 3,
+          "publisher": "Wiley",
+          "is_bls": true,
+          "pre_cites": 43,
+          "post_cites": 57,
+          "pre_rate": 21.5,
+          "post_rate": 8.14,
+          "decay_ratio": 0.38,
+          "title": "Randomized controlled trial of vitamin D supplementation in children with autism spectrum disor"
+        }
+      ]
+    },
+    "ai_core_bio": {
+      "n_matched": 247,
+      "median_lag": 2,
+      "mean_pre_rate": 6.15,
+      "mean_post_rate": 3.28,
+      "pooled_decay_ratio": 0.533,
+      "still_cited_post_pct": 83.8,
+      "ge5_n": 93,
+      "median_ratio_ge5": 0.382,
+      "retained_ge50_pct": 40.9,
+      "accelerated_ge100_pct": 14.0,
+      "top_examples": [
+        {
+          "doi": "10.1155/2022/1755460",
+          "orig_year": 2022,
+          "ret_year": 2024,
+          "lag": 2,
+          "publisher": "Hindawi",
+          "is_bls": true,
+          "pre_cites": 46,
+          "post_cites": 76,
+          "pre_rate": 46.0,
+          "post_rate": 38.0,
+          "decay_ratio": 0.83,
+          "title": "Lung Cancer Classification and Prediction Using Machine Learning and Image Processing"
+        },
+        {
+          "doi": "10.1155/2021/6141470",
+          "orig_year": 2021,
+          "ret_year": 2023,
+          "lag": 2,
+          "publisher": "Hindawi",
+          "is_bls": false,
+          "pre_cites": 11,
+          "post_cites": 73,
+          "pre_rate": 11.0,
+          "post_rate": 24.33,
+          "decay_ratio": 2.21,
+          "title": "Comparative Analysis for Prediction of Kidney Disease Using Intelligent Machine Learning Method"
+        },
+        {
+          "doi": "10.1155/2021/6260022",
+          "orig_year": 2021,
+          "ret_year": 2023,
+          "lag": 2,
+          "publisher": "Hindawi",
+          "is_bls": false,
+          "pre_cites": 14,
+          "post_cites": 66,
+          "pre_rate": 14.0,
+          "post_rate": 22.0,
+          "decay_ratio": 1.57,
+          "title": "Heart Disease Prediction Based on the Embedded Feature Selection Method and Deep Neural Network"
+        }
+      ]
+    }
+  },
+  "exact_lag_strata": {
+    "cancer_preclinical": {
+      "lag1_with_orig_year": {
+        "n_matched": 120,
+        "median_lag": 1.0,
+        "mean_pre_rate": 0.94,
+        "mean_post_rate": 1.25,
+        "pooled_decay_ratio": 1.326,
+        "still_cited_post_pct": 81.7,
+        "ge5_n": 4,
+        "median_ratio_ge5": 1.667,
+        "retained_ge50_pct": 100.0,
+        "accelerated_ge100_pct": 75.0,
+        "top_examples": [
+          {
+            "doi": "10.1155/2022/5140148",
+            "orig_year": 2022,
+            "ret_year": 2023,
+            "lag": 1,
+            "publisher": "Hindawi",
+            "is_bls": false,
+            "pre_cites": 8,
+            "post_cites": 60,
+            "pre_rate": 8.0,
+            "post_rate": 20.0,
+            "decay_ratio": 2.5,
+            "title": "Explainable AI in Diagnosing and Anticipating Leukemia Using Transfer Learning Method"
+          },
+          {
+            "doi": "10.1155/2022/4365855",
+            "orig_year": 2022,
+            "ret_year": 2023,
+            "lag": 1,
+            "publisher": "Hindawi",
+            "is_bls": false,
+            "pre_cites": 10,
+            "post_cites": 38,
+            "pre_rate": 10.0,
+            "post_rate": 12.67,
+            "decay_ratio": 1.27,
+            "title": "Machine Learning Based Comparative Analysis for Breast Cancer Prediction"
+          },
+          {
+            "doi": "10.3892/or.2017.5445",
+            "orig_year": 2017,
+            "ret_year": 2018,
+            "lag": 1,
+            "publisher": "Spandidos",
+            "is_bls": true,
+            "pre_cites": 8,
+            "post_cites": 36,
+            "pre_rate": 8.0,
+            "post_rate": 4.5,
+            "decay_ratio": 0.56,
+            "title": "Long non-coding RNA MALAT1 interacts with miR-124 and modulates tongue cancer growth by targeti"
+          }
+        ]
+      },
+      "lag2_full_year": {
+        "n_matched": 120,
+        "median_lag": 2.0,
+        "mean_pre_rate": 4.94,
+        "mean_post_rate": 1.61,
+        "pooled_decay_ratio": 0.326,
+        "still_cited_post_pct": 84.2,
+        "ge5_n": 40,
+        "median_ratio_ge5": 0.161,
+        "retained_ge50_pct": 12.5,
+        "accelerated_ge100_pct": 2.5,
+        "top_examples": [
+          {
+            "doi": "10.1186/s12943-020-01206-5",
+            "orig_year": 2020,
+            "ret_year": 2022,
+            "lag": 2,
+            "publisher": "Springer - Biomed Central (BMC)",
+            "is_bls": true,
+            "pre_cites": 92,
+            "post_cites": 122,
+            "pre_rate": 92.0,
+            "post_rate": 30.5,
+            "decay_ratio": 0.33,
+            "title": "LncRNA BCRT1 promotes breast cancer progression by targeting miR-1303/PTBP3 axis"
+          },
+          {
+            "doi": "10.1007/s00500-022-07163-z",
+            "orig_year": 2022,
+            "ret_year": 2024,
+            "lag": 2,
+            "publisher": "Springer - Nature Publishing Group",
+            "is_bls": false,
+            "pre_cites": 14,
+            "post_cites": 45,
+            "pre_rate": 14.0,
+            "post_rate": 22.5,
+            "decay_ratio": 1.61,
+            "title": "Brain tumor magnetic resonance image classification: a deep learning approach"
+          },
+          {
+            "doi": "10.1155/2021/1619809",
+            "orig_year": 2021,
+            "ret_year": 2023,
+            "lag": 2,
+            "publisher": "Hindawi",
+            "is_bls": true,
+            "pre_cites": 2,
+            "post_cites": 33,
+            "pre_rate": 2.0,
+            "post_rate": 11.0,
+            "decay_ratio": 5.5,
+            "title": "Effect of Xiaoyutang Combined with Intraperitoneal Heat Perfusion Chemotherapy on Immune Functi"
+          }
+        ]
+      },
+      "lag3plus_full_year": {
+        "n_matched": 120,
+        "median_lag": 4.0,
+        "mean_pre_rate": 7.16,
+        "mean_post_rate": 1.98,
+        "pooled_decay_ratio": 0.277,
+        "still_cited_post_pct": 75.0,
+        "ge5_n": 100,
+        "median_ratio_ge5": 0.158,
+        "retained_ge50_pct": 6.0,
+        "accelerated_ge100_pct": 1.0,
+        "top_examples": [
+          {
+            "doi": "10.1038/s41586-020-2095-1",
+            "orig_year": 2020,
+            "ret_year": 2024,
+            "lag": 4,
+            "publisher": "Springer - Nature Publishing Group",
+            "is_bls": true,
+            "pre_cites": 567,
+            "post_cites": 201,
+            "pre_rate": 189.0,
+            "post_rate": 100.5,
+            "decay_ratio": 0.53,
+            "title": "Microbiome analyses of blood and tissues suggest cancer diagnostic approach"
+          },
+          {
+            "doi": "10.1016/j.biopha.2018.09.087",
+            "orig_year": 2018,
+            "ret_year": 2022,
+            "lag": 4,
+            "publisher": "Elsevier",
+            "is_bls": true,
+            "pre_cites": 43,
+            "post_cites": 27,
+            "pre_rate": 14.33,
+            "post_rate": 6.75,
+            "decay_ratio": 0.47,
+            "title": "Kaempferol suppresses proliferation but increases apoptosis and autophagy by up-regulating micr"
+          },
+          {
+            "doi": "10.1038/s41419-020-2250-5",
+            "orig_year": 2020,
+            "ret_year": 2023,
+            "lag": 3,
+            "publisher": "Springer - Nature Publishing Group",
+            "is_bls": true,
+            "pre_cites": 65,
+            "post_cites": 26,
+            "pre_rate": 32.5,
+            "post_rate": 8.67,
+            "decay_ratio": 0.27,
+            "title": "Exosome-transmitted miR-567 reverses trastuzumab resistance by inhibiting ATG5 in breast cancer"
+          }
+        ]
+      }
+    },
+    "drug_pharma_clinical": {
+      "lag1_with_orig_year": {
+        "n_matched": 88,
+        "median_lag": 1.0,
+        "mean_pre_rate": 0.85,
+        "mean_post_rate": 1.5,
+        "pooled_decay_ratio": 1.76,
+        "still_cited_post_pct": 84.1,
+        "ge5_n": 3,
+        "median_ratio_ge5": 1.6,
+        "retained_ge50_pct": 100.0,
+        "accelerated_ge100_pct": 66.7,
+        "top_examples": [
+          {
+            "doi": "10.1097/md.0000000000014752",
+            "orig_year": 2019,
+            "ret_year": 2020,
+            "lag": 1,
+            "publisher": "Wolters Kluwer",
+            "is_bls": false,
+            "pre_cites": 3,
+            "post_cites": 81,
+            "pre_rate": 3.0,
+            "post_rate": 13.5,
+            "decay_ratio": 4.5,
+            "title": "Effects of Virtual Reality Immersive Training With Computerized Cognitive Training on Cognitive"
+          },
+          {
+            "doi": "10.1016/s1470-2045(21)00286-2",
+            "orig_year": 2021,
+            "ret_year": 2022,
+            "lag": 1,
+            "publisher": "Elsevier",
+            "is_bls": false,
+            "pre_cites": 6,
+            "post_cites": 41,
+            "pre_rate": 6.0,
+            "post_rate": 10.25,
+            "decay_ratio": 1.71,
+            "title": "Stereotactic body radiotherapy plus pembrolizumab and trametinib versus stereotactic body radio"
+          },
+          {
+            "doi": "10.4269/ajtmh.21-0606",
+            "orig_year": 2021,
+            "ret_year": 2022,
+            "lag": 1,
+            "publisher": "American Society of Tropical Medicine and Hygiene",
+            "is_bls": false,
+            "pre_cites": 5,
+            "post_cites": 32,
+            "pre_rate": 5.0,
+            "post_rate": 8.0,
+            "decay_ratio": 1.6,
+            "title": "Remdesivir Efficacy in COVID-19 Treatment: A Randomized Controlled Trial"
+          }
+        ]
+      },
+      "lag2_full_year": {
+        "n_matched": 39,
+        "median_lag": 2,
+        "mean_pre_rate": 4.87,
+        "mean_post_rate": 1.5,
+        "pooled_decay_ratio": 0.307,
+        "still_cited_post_pct": 82.1,
+        "ge5_n": 11,
+        "median_ratio_ge5": 0.289,
+        "retained_ge50_pct": 36.4,
+        "accelerated_ge100_pct": 0.0,
+        "top_examples": [
+          {
+            "doi": "10.4269/ajtmh.20-0873",
+            "orig_year": 2020,
+            "ret_year": 2022,
+            "lag": 2,
+            "publisher": "American Society of Tropical Medicine and Hygiene",
+            "is_bls": false,
+            "pre_cites": 76,
+            "post_cites": 19,
+            "pre_rate": 76.0,
+            "post_rate": 4.75,
+            "decay_ratio": 0.06,
+            "title": "Hydroxychloroquine in the Treatment of COVID-19: A Multicenter Randomized Controlled Study"
+          },
+          {
+            "doi": "10.1155/2021/5530149",
+            "orig_year": 2021,
+            "ret_year": 2023,
+            "lag": 2,
+            "publisher": "Hindawi",
+            "is_bls": false,
+            "pre_cites": 3,
+            "post_cites": 16,
+            "pre_rate": 3.0,
+            "post_rate": 5.33,
+            "decay_ratio": 1.78,
+            "title": "Effects of Tai Chi on Patients with Mild Cognitive Impairment: A Systematic Review and Meta-ana"
+          }
+        ]
+      },
+      "lag3plus_full_year": {
+        "n_matched": 70,
+        "median_lag": 4.0,
+        "mean_pre_rate": 17.93,
+        "mean_post_rate": 4.07,
+        "pooled_decay_ratio": 0.227,
+        "still_cited_post_pct": 92.9,
+        "ge5_n": 55,
+        "median_ratio_ge5": 0.45,
+        "retained_ge50_pct": 47.3,
+        "accelerated_ge100_pct": 7.3,
+        "top_examples": [
+          {
+            "doi": "10.1016/j.ijantimicag.2020.105949",
+            "orig_year": 2020,
+            "ret_year": 2024,
+            "lag": 4,
+            "publisher": "Elsevier",
+            "is_bls": false,
+            "pre_cites": 2317,
+            "post_cites": 126,
+            "pre_rate": 772.33,
+            "post_rate": 63.0,
+            "decay_ratio": 0.08,
+            "title": "Hydroxychloroquine and azithromycin as a treatment of COVID-19: results of an open-label non-ra"
+          },
+          {
+            "doi": "10.1007/s00213-019-05249-5",
+            "orig_year": 2019,
+            "ret_year": 2024,
+            "lag": 5,
+            "publisher": "Springer",
+            "is_bls": false,
+            "pre_cites": 271,
+            "post_cites": 70,
+            "pre_rate": 67.75,
+            "post_rate": 35.0,
+            "decay_ratio": 0.52,
+            "title": "MDMA-assisted psychotherapy for treatment of PTSD: study design and rationale for phase 3 trial"
+          },
+          {
+            "doi": "10.1111/jcpp.12652",
+            "orig_year": 2016,
+            "ret_year": 2019,
+            "lag": 3,
+            "publisher": "Wiley",
+            "is_bls": true,
+            "pre_cites": 43,
+            "post_cites": 57,
+            "pre_rate": 21.5,
+            "post_rate": 8.14,
+            "decay_ratio": 0.38,
+            "title": "Randomized controlled trial of vitamin D supplementation in children with autism spectrum disor"
+          }
+        ]
+      }
+    },
+    "ai_core_bio": {
+      "lag1_with_orig_year": {
+        "n_matched": 379,
+        "median_lag": 1,
+        "mean_pre_rate": 2.19,
+        "mean_post_rate": 3.45,
+        "pooled_decay_ratio": 1.576,
+        "still_cited_post_pct": 90.0,
+        "ge5_n": 44,
+        "median_ratio_ge5": 1.092,
+        "retained_ge50_pct": 75.0,
+        "accelerated_ge100_pct": 54.5,
+        "top_examples": [
+          {
+            "doi": "10.1155/2022/7799812",
+            "orig_year": 2022,
+            "ret_year": 2023,
+            "lag": 1,
+            "publisher": "Hindawi",
+            "is_bls": true,
+            "pre_cites": 21,
+            "post_cites": 202,
+            "pre_rate": 21.0,
+            "post_rate": 67.33,
+            "decay_ratio": 3.21,
+            "title": "Improved Artificial Neural Network with State Order Dataset Estimation for Brain Cancer Cell Di"
+          },
+          {
+            "doi": "10.1155/2022/1684017",
+            "orig_year": 2022,
+            "ret_year": 2023,
+            "lag": 1,
+            "publisher": "Hindawi",
+            "is_bls": false,
+            "pre_cites": 38,
+            "post_cites": 159,
+            "pre_rate": 38.0,
+            "post_rate": 53.0,
+            "decay_ratio": 1.39,
+            "title": "A Novel Diabetes Healthcare Disease Prediction Framework Using Machine Learning Techniques"
+          },
+          {
+            "doi": "10.1155/2022/7384131",
+            "orig_year": 2022,
+            "ret_year": 2023,
+            "lag": 1,
+            "publisher": "Hindawi",
+            "is_bls": true,
+            "pre_cites": 25,
+            "post_cites": 148,
+            "pre_rate": 25.0,
+            "post_rate": 49.33,
+            "decay_ratio": 1.97,
+            "title": "Deep Learning Model for the Automatic Classification of White Blood Cells"
+          }
+        ]
+      },
+      "lag2_full_year": {
+        "n_matched": 196,
+        "median_lag": 2.0,
+        "mean_pre_rate": 5.68,
+        "mean_post_rate": 3.17,
+        "pooled_decay_ratio": 0.558,
+        "still_cited_post_pct": 84.7,
+        "ge5_n": 61,
+        "median_ratio_ge5": 0.458,
+        "retained_ge50_pct": 47.5,
+        "accelerated_ge100_pct": 14.8,
+        "top_examples": [
+          {
+            "doi": "10.1155/2022/1755460",
+            "orig_year": 2022,
+            "ret_year": 2024,
+            "lag": 2,
+            "publisher": "Hindawi",
+            "is_bls": true,
+            "pre_cites": 46,
+            "post_cites": 76,
+            "pre_rate": 46.0,
+            "post_rate": 38.0,
+            "decay_ratio": 0.83,
+            "title": "Lung Cancer Classification and Prediction Using Machine Learning and Image Processing"
+          },
+          {
+            "doi": "10.1155/2021/6141470",
+            "orig_year": 2021,
+            "ret_year": 2023,
+            "lag": 2,
+            "publisher": "Hindawi",
+            "is_bls": false,
+            "pre_cites": 11,
+            "post_cites": 73,
+            "pre_rate": 11.0,
+            "post_rate": 24.33,
+            "decay_ratio": 2.21,
+            "title": "Comparative Analysis for Prediction of Kidney Disease Using Intelligent Machine Learning Method"
+          },
+          {
+            "doi": "10.1155/2021/6260022",
+            "orig_year": 2021,
+            "ret_year": 2023,
+            "lag": 2,
+            "publisher": "Hindawi",
+            "is_bls": false,
+            "pre_cites": 14,
+            "post_cites": 66,
+            "pre_rate": 14.0,
+            "post_rate": 22.0,
+            "decay_ratio": 1.57,
+            "title": "Heart Disease Prediction Based on the Embedded Feature Selection Method and Deep Neural Network"
+          }
+        ]
+      },
+      "lag3plus_full_year": {
+        "n_matched": 51,
+        "median_lag": 4,
+        "mean_pre_rate": 7.97,
+        "mean_post_rate": 3.71,
+        "pooled_decay_ratio": 0.465,
+        "still_cited_post_pct": 80.4,
+        "ge5_n": 32,
+        "median_ratio_ge5": 0.375,
+        "retained_ge50_pct": 28.1,
+        "accelerated_ge100_pct": 12.5,
+        "top_examples": [
+          {
+            "doi": "10.1007/s12652-019-01559-w",
+            "orig_year": 2019,
+            "ret_year": 2022,
+            "lag": 3,
+            "publisher": "Springer",
+            "is_bls": false,
+            "pre_cites": 8,
+            "post_cites": 44,
+            "pre_rate": 4.0,
+            "post_rate": 11.0,
+            "decay_ratio": 2.75,
+            "title": "Robust retinal blood vessel segmentation using convolutional neural network and support vector "
+          },
+          {
+            "doi": "10.1007/s00521-018-3824-3",
+            "orig_year": 2018,
+            "ret_year": 2022,
+            "lag": 4,
+            "publisher": "Springer",
+            "is_bls": true,
+            "pre_cites": 18,
+            "post_cites": 43,
+            "pre_rate": 6.0,
+            "post_rate": 10.75,
+            "decay_ratio": 1.79,
+            "title": "Lung cancer prediction using higher-order recurrent neural network based on glowworm swarm opti"
+          },
+          {
+            "doi": "10.1007/s00521-019-04041-y",
+            "orig_year": 2019,
+            "ret_year": 2024,
+            "lag": 5,
+            "publisher": "Springer",
+            "is_bls": false,
+            "pre_cites": 121,
+            "post_cites": 42,
+            "pre_rate": 30.25,
+            "post_rate": 21.0,
+            "decay_ratio": 0.69,
+            "title": "Classification of stroke disease using machine learning algorithms"
+          }
+        ]
+      }
+    }
+  },
+  "hindawi_vs_non_hindawi_lag2plus": {
+    "cancer_preclinical": {
+      "hindawi": {
+        "n_matched": 42,
+        "median_lag": 2.0,
+        "mean_pre_rate": 2.1,
+        "mean_post_rate": 1.17,
+        "pooled_decay_ratio": 0.558,
+        "still_cited_post_pct": 66.7,
+        "ge5_n": 9,
+        "median_ratio_ge5": 0.2,
+        "retained_ge50_pct": 22.2,
+        "accelerated_ge100_pct": 0.0,
+        "top_examples": [
+          {
+            "doi": "10.1155/2021/1619809",
+            "orig_year": 2021,
+            "ret_year": 2023,
+            "lag": 2,
+            "publisher": "Hindawi",
+            "is_bls": true,
+            "pre_cites": 2,
+            "post_cites": 33,
+            "pre_rate": 2.0,
+            "post_rate": 11.0,
+            "decay_ratio": 5.5,
+            "title": "Effect of Xiaoyutang Combined with Intraperitoneal Heat Perfusion Chemotherapy on Immune Functi"
+          }
+        ]
+      },
+      "non_hindawi": {
+        "n_matched": 198,
+        "median_lag": 3.0,
+        "mean_pre_rate": 6.89,
+        "mean_post_rate": 1.93,
+        "pooled_decay_ratio": 0.28,
+        "still_cited_post_pct": 82.3,
+        "ge5_n": 131,
+        "median_ratio_ge5": 0.156,
+        "retained_ge50_pct": 6.9,
+        "accelerated_ge100_pct": 1.5,
+        "top_examples": [
+          {
+            "doi": "10.1038/s41586-020-2095-1",
+            "orig_year": 2020,
+            "ret_year": 2024,
+            "lag": 4,
+            "publisher": "Springer - Nature Publishing Group",
+            "is_bls": true,
+            "pre_cites": 567,
+            "post_cites": 201,
+            "pre_rate": 189.0,
+            "post_rate": 100.5,
+            "decay_ratio": 0.53,
+            "title": "Microbiome analyses of blood and tissues suggest cancer diagnostic approach"
+          },
+          {
+            "doi": "10.1186/s12943-020-01206-5",
+            "orig_year": 2020,
+            "ret_year": 2022,
+            "lag": 2,
+            "publisher": "Springer - Biomed Central (BMC)",
+            "is_bls": true,
+            "pre_cites": 92,
+            "post_cites": 122,
+            "pre_rate": 92.0,
+            "post_rate": 30.5,
+            "decay_ratio": 0.33,
+            "title": "LncRNA BCRT1 promotes breast cancer progression by targeting miR-1303/PTBP3 axis"
+          },
+          {
+            "doi": "10.1007/s00500-022-07163-z",
+            "orig_year": 2022,
+            "ret_year": 2024,
+            "lag": 2,
+            "publisher": "Springer - Nature Publishing Group",
+            "is_bls": false,
+            "pre_cites": 14,
+            "post_cites": 45,
+            "pre_rate": 14.0,
+            "post_rate": 22.5,
+            "decay_ratio": 1.61,
+            "title": "Brain tumor magnetic resonance image classification: a deep learning approach"
+          }
+        ]
+      }
+    },
+    "drug_pharma_clinical": {
+      "hindawi": {
+        "n_matched": 16,
+        "median_lag": 2.0,
+        "mean_pre_rate": 3.52,
+        "mean_post_rate": 1.93,
+        "pooled_decay_ratio": 0.548,
+        "still_cited_post_pct": 87.5,
+        "ge5_n": 5,
+        "median_ratio_ge5": 0.733,
+        "retained_ge50_pct": 60.0,
+        "accelerated_ge100_pct": 0.0,
+        "top_examples": [
+          {
+            "doi": "10.1155/2021/5530149",
+            "orig_year": 2021,
+            "ret_year": 2023,
+            "lag": 2,
+            "publisher": "Hindawi",
+            "is_bls": false,
+            "pre_cites": 3,
+            "post_cites": 16,
+            "pre_rate": 3.0,
+            "post_rate": 5.33,
+            "decay_ratio": 1.78,
+            "title": "Effects of Tai Chi on Patients with Mild Cognitive Impairment: A Systematic Review and Meta-ana"
+          }
+        ]
+      },
+      "non_hindawi": {
+        "n_matched": 93,
+        "median_lag": 4,
+        "mean_pre_rate": 14.94,
+        "mean_post_rate": 3.36,
+        "pooled_decay_ratio": 0.225,
+        "still_cited_post_pct": 89.2,
+        "ge5_n": 61,
+        "median_ratio_ge5": 0.444,
+        "retained_ge50_pct": 44.3,
+        "accelerated_ge100_pct": 6.6,
+        "top_examples": [
+          {
+            "doi": "10.1016/j.ijantimicag.2020.105949",
+            "orig_year": 2020,
+            "ret_year": 2024,
+            "lag": 4,
+            "publisher": "Elsevier",
+            "is_bls": false,
+            "pre_cites": 2317,
+            "post_cites": 126,
+            "pre_rate": 772.33,
+            "post_rate": 63.0,
+            "decay_ratio": 0.08,
+            "title": "Hydroxychloroquine and azithromycin as a treatment of COVID-19: results of an open-label non-ra"
+          },
+          {
+            "doi": "10.1007/s00213-019-05249-5",
+            "orig_year": 2019,
+            "ret_year": 2024,
+            "lag": 5,
+            "publisher": "Springer",
+            "is_bls": false,
+            "pre_cites": 271,
+            "post_cites": 70,
+            "pre_rate": 67.75,
+            "post_rate": 35.0,
+            "decay_ratio": 0.52,
+            "title": "MDMA-assisted psychotherapy for treatment of PTSD: study design and rationale for phase 3 trial"
+          },
+          {
+            "doi": "10.1111/jcpp.12652",
+            "orig_year": 2016,
+            "ret_year": 2019,
+            "lag": 3,
+            "publisher": "Wiley",
+            "is_bls": true,
+            "pre_cites": 43,
+            "post_cites": 57,
+            "pre_rate": 21.5,
+            "post_rate": 8.14,
+            "decay_ratio": 0.38,
+            "title": "Randomized controlled trial of vitamin D supplementation in children with autism spectrum disor"
+          }
+        ]
+      }
+    },
+    "ai_core_bio": {
+      "hindawi": {
+        "n_matched": 137,
+        "median_lag": 2,
+        "mean_pre_rate": 5.33,
+        "mean_post_rate": 2.73,
+        "pooled_decay_ratio": 0.513,
+        "still_cited_post_pct": 82.5,
+        "ge5_n": 35,
+        "median_ratio_ge5": 0.333,
+        "retained_ge50_pct": 37.1,
+        "accelerated_ge100_pct": 14.3,
+        "top_examples": [
+          {
+            "doi": "10.1155/2022/1755460",
+            "orig_year": 2022,
+            "ret_year": 2024,
+            "lag": 2,
+            "publisher": "Hindawi",
+            "is_bls": true,
+            "pre_cites": 46,
+            "post_cites": 76,
+            "pre_rate": 46.0,
+            "post_rate": 38.0,
+            "decay_ratio": 0.83,
+            "title": "Lung Cancer Classification and Prediction Using Machine Learning and Image Processing"
+          },
+          {
+            "doi": "10.1155/2021/6141470",
+            "orig_year": 2021,
+            "ret_year": 2023,
+            "lag": 2,
+            "publisher": "Hindawi",
+            "is_bls": false,
+            "pre_cites": 11,
+            "post_cites": 73,
+            "pre_rate": 11.0,
+            "post_rate": 24.33,
+            "decay_ratio": 2.21,
+            "title": "Comparative Analysis for Prediction of Kidney Disease Using Intelligent Machine Learning Method"
+          },
+          {
+            "doi": "10.1155/2021/6260022",
+            "orig_year": 2021,
+            "ret_year": 2023,
+            "lag": 2,
+            "publisher": "Hindawi",
+            "is_bls": false,
+            "pre_cites": 14,
+            "post_cites": 66,
+            "pre_rate": 14.0,
+            "post_rate": 22.0,
+            "decay_ratio": 1.57,
+            "title": "Heart Disease Prediction Based on the Embedded Feature Selection Method and Deep Neural Network"
+          }
+        ]
+      },
+      "non_hindawi": {
+        "n_matched": 110,
+        "median_lag": 2.0,
+        "mean_pre_rate": 7.17,
+        "mean_post_rate": 3.96,
+        "pooled_decay_ratio": 0.552,
+        "still_cited_post_pct": 85.5,
+        "ge5_n": 58,
+        "median_ratio_ge5": 0.402,
+        "retained_ge50_pct": 43.1,
+        "accelerated_ge100_pct": 13.8,
+        "top_examples": [
+          {
+            "doi": "10.1007/s12652-020-02181-x",
+            "orig_year": 2020,
+            "ret_year": 2022,
+            "lag": 2,
+            "publisher": "Springer - Nature Publishing Group",
+            "is_bls": false,
+            "pre_cites": 16,
+            "post_cites": 59,
+            "pre_rate": 16.0,
+            "post_rate": 14.75,
+            "decay_ratio": 0.92,
+            "title": "An optimal artificial neural network based big data application for heart disease diagnosis and"
+          },
+          {
+            "doi": "10.1007/s00500-022-07163-z",
+            "orig_year": 2022,
+            "ret_year": 2024,
+            "lag": 2,
+            "publisher": "Springer - Nature Publishing Group",
+            "is_bls": false,
+            "pre_cites": 14,
+            "post_cites": 45,
+            "pre_rate": 14.0,
+            "post_rate": 22.5,
+            "decay_ratio": 1.61,
+            "title": "Brain tumor magnetic resonance image classification: a deep learning approach"
+          },
+          {
+            "doi": "10.1007/s12652-019-01559-w",
+            "orig_year": 2019,
+            "ret_year": 2022,
+            "lag": 3,
+            "publisher": "Springer",
+            "is_bls": false,
+            "pre_cites": 8,
+            "post_cites": 44,
+            "pre_rate": 4.0,
+            "post_rate": 11.0,
+            "decay_ratio": 2.75,
+            "title": "Robust retinal blood vessel segmentation using convolutional neural network and support vector "
+          }
+        ]
+      }
+    }
+  },
+  "ai_bls_vs_hsc_lag2plus": {
+    "ai_bls_life_science": {
+      "n_matched": 48,
+      "median_lag": 2.0,
+      "mean_pre_rate": 6.97,
+      "mean_post_rate": 3.8,
+      "pooled_decay_ratio": 0.546,
+      "still_cited_post_pct": 81.2,
+      "ge5_n": 21,
+      "median_ratio_ge5": 0.574,
+      "retained_ge50_pct": 52.4,
+      "accelerated_ge100_pct": 9.5,
+      "top_examples": [
+        {
+          "doi": "10.1155/2022/1755460",
+          "orig_year": 2022,
+          "ret_year": 2024,
+          "lag": 2,
+          "publisher": "Hindawi",
+          "is_bls": true,
+          "pre_cites": 46,
+          "post_cites": 76,
+          "pre_rate": 46.0,
+          "post_rate": 38.0,
+          "decay_ratio": 0.83,
+          "title": "Lung Cancer Classification and Prediction Using Machine Learning and Image Processing"
+        },
+        {
+          "doi": "10.1007/s00521-018-3824-3",
+          "orig_year": 2018,
+          "ret_year": 2022,
+          "lag": 4,
+          "publisher": "Springer",
+          "is_bls": true,
+          "pre_cites": 18,
+          "post_cites": 43,
+          "pre_rate": 6.0,
+          "post_rate": 10.75,
+          "decay_ratio": 1.79,
+          "title": "Lung cancer prediction using higher-order recurrent neural network based on glowworm swarm opti"
+        },
+        {
+          "doi": "10.1007/s00500-019-04515-0",
+          "orig_year": 2019,
+          "ret_year": 2024,
+          "lag": 5,
+          "publisher": "Springer - Nature Publishing Group",
+          "is_bls": true,
+          "pre_cites": 122,
+          "post_cites": 35,
+          "pre_rate": 30.5,
+          "post_rate": 17.5,
+          "decay_ratio": 0.57,
+          "title": "EEG signal classification using LSTM and improved neural network algorithms"
+        }
+      ]
+    },
+    "ai_hsc_only_clinical": {
+      "n_matched": 199,
+      "median_lag": 2,
+      "mean_pre_rate": 5.95,
+      "mean_post_rate": 3.15,
+      "pooled_decay_ratio": 0.529,
+      "still_cited_post_pct": 84.4,
+      "ge5_n": 72,
+      "median_ratio_ge5": 0.375,
+      "retained_ge50_pct": 37.5,
+      "accelerated_ge100_pct": 15.3,
+      "top_examples": [
+        {
+          "doi": "10.1155/2021/6141470",
+          "orig_year": 2021,
+          "ret_year": 2023,
+          "lag": 2,
+          "publisher": "Hindawi",
+          "is_bls": false,
+          "pre_cites": 11,
+          "post_cites": 73,
+          "pre_rate": 11.0,
+          "post_rate": 24.33,
+          "decay_ratio": 2.21,
+          "title": "Comparative Analysis for Prediction of Kidney Disease Using Intelligent Machine Learning Method"
+        },
+        {
+          "doi": "10.1155/2021/6260022",
+          "orig_year": 2021,
+          "ret_year": 2023,
+          "lag": 2,
+          "publisher": "Hindawi",
+          "is_bls": false,
+          "pre_cites": 14,
+          "post_cites": 66,
+          "pre_rate": 14.0,
+          "post_rate": 22.0,
+          "decay_ratio": 1.57,
+          "title": "Heart Disease Prediction Based on the Embedded Feature Selection Method and Deep Neural Network"
+        },
+        {
+          "doi": "10.1007/s12652-020-02181-x",
+          "orig_year": 2020,
+          "ret_year": 2022,
+          "lag": 2,
+          "publisher": "Springer - Nature Publishing Group",
+          "is_bls": false,
+          "pre_cites": 16,
+          "post_cites": 59,
+          "pre_rate": 16.0,
+          "post_rate": 14.75,
+          "decay_ratio": 0.92,
+          "title": "An optimal artificial neural network based big data application for heart disease diagnosis and"
+        }
+      ]
+    }
+  },
+  "hindawi_vs_non_hindawi_lag1": {
+    "cancer_preclinical": {
+      "hindawi": {
+        "n_matched": 59,
+        "median_lag": 1,
+        "mean_pre_rate": 0.86,
+        "mean_post_rate": 1.51,
+        "pooled_decay_ratio": 1.747,
+        "still_cited_post_pct": 76.3,
+        "ge5_n": 3,
+        "median_ratio_ge5": 2.067,
+        "retained_ge50_pct": 100.0,
+        "accelerated_ge100_pct": 100.0,
+        "top_examples": [
+          {
+            "doi": "10.1155/2022/5140148",
+            "orig_year": 2022,
+            "ret_year": 2023,
+            "lag": 1,
+            "publisher": "Hindawi",
+            "is_bls": false,
+            "pre_cites": 8,
+            "post_cites": 60,
+            "pre_rate": 8.0,
+            "post_rate": 20.0,
+            "decay_ratio": 2.5,
+            "title": "Explainable AI in Diagnosing and Anticipating Leukemia Using Transfer Learning Method"
+          },
+          {
+            "doi": "10.1155/2022/4365855",
+            "orig_year": 2022,
+            "ret_year": 2023,
+            "lag": 1,
+            "publisher": "Hindawi",
+            "is_bls": false,
+            "pre_cites": 10,
+            "post_cites": 38,
+            "pre_rate": 10.0,
+            "post_rate": 12.67,
+            "decay_ratio": 1.27,
+            "title": "Machine Learning Based Comparative Analysis for Breast Cancer Prediction"
+          },
+          {
+            "doi": "10.1155/2022/4153211",
+            "orig_year": 2022,
+            "ret_year": 2023,
+            "lag": 1,
+            "publisher": "Hindawi",
+            "is_bls": false,
+            "pre_cites": 5,
+            "post_cites": 31,
+            "pre_rate": 5.0,
+            "post_rate": 10.33,
+            "decay_ratio": 2.07,
+            "title": "Deep Learning-Based Chest CT Image Features in Diagnosis of Lung Cancer"
+          }
+        ]
+      },
+      "non_hindawi": {
+        "n_matched": 61,
+        "median_lag": 1,
+        "mean_pre_rate": 1.02,
+        "mean_post_rate": 1.0,
+        "pooled_decay_ratio": 0.98,
+        "still_cited_post_pct": 86.9,
+        "ge5_n": 1,
+        "median_ratio_ge5": 0.562,
+        "retained_ge50_pct": 100.0,
+        "accelerated_ge100_pct": 0.0,
+        "top_examples": [
+          {
+            "doi": "10.3892/or.2017.5445",
+            "orig_year": 2017,
+            "ret_year": 2018,
+            "lag": 1,
+            "publisher": "Spandidos",
+            "is_bls": true,
+            "pre_cites": 8,
+            "post_cites": 36,
+            "pre_rate": 8.0,
+            "post_rate": 4.5,
+            "decay_ratio": 0.56,
+            "title": "Long non-coding RNA MALAT1 interacts with miR-124 and modulates tongue cancer growth by targeti"
+          },
+          {
+            "doi": "10.1016/j.yexmp.2020.104448",
+            "orig_year": 2020,
+            "ret_year": 2021,
+            "lag": 1,
+            "publisher": "Elsevier",
+            "is_bls": true,
+            "pre_cites": 4,
+            "post_cites": 18,
+            "pre_rate": 4.0,
+            "post_rate": 3.6,
+            "decay_ratio": 0.9,
+            "title": "Aberrant expression of lncRNA MALAT1 modulates radioresistance in colorectal cancer in vitro vi"
+          },
+          {
+            "doi": "10.1002/ar.24415",
+            "orig_year": 2020,
+            "ret_year": 2021,
+            "lag": 1,
+            "publisher": "Wiley",
+            "is_bls": true,
+            "pre_cites": 1,
+            "post_cites": 15,
+            "pre_rate": 1.0,
+            "post_rate": 3.0,
+            "decay_ratio": 3.0,
+            "title": "Resibufogenin suppresses growth and metastasis through inducing caspase-1-dependent pyroptosis "
+          }
+        ]
+      }
+    },
+    "drug_pharma_clinical": {
+      "hindawi": {
+        "n_matched": 46,
+        "median_lag": 1.0,
+        "mean_pre_rate": 0.54,
+        "mean_post_rate": 0.85,
+        "pooled_decay_ratio": 1.56,
+        "still_cited_post_pct": 78.3,
+        "ge5_n": 0,
+        "median_ratio_ge5": null,
+        "retained_ge50_pct": null,
+        "accelerated_ge100_pct": null,
+        "top_examples": [
+          {
+            "doi": "10.1155/2022/5095282",
+            "orig_year": 2022,
+            "ret_year": 2023,
+            "lag": 1,
+            "publisher": "Hindawi",
+            "is_bls": false,
+            "pre_cites": 1,
+            "post_cites": 18,
+            "pre_rate": 1.0,
+            "post_rate": 6.0,
+            "decay_ratio": 6.0,
+            "title": "Efficacy of Analgesic Propofol/Esketamine and Propofol/Fentanyl for Painless Induced Abortion: "
+          }
+        ]
+      },
+      "non_hindawi": {
+        "n_matched": 42,
+        "median_lag": 1.0,
+        "mean_pre_rate": 1.19,
+        "mean_post_rate": 2.21,
+        "pooled_decay_ratio": 1.86,
+        "still_cited_post_pct": 90.5,
+        "ge5_n": 3,
+        "median_ratio_ge5": 1.6,
+        "retained_ge50_pct": 100.0,
+        "accelerated_ge100_pct": 66.7,
+        "top_examples": [
+          {
+            "doi": "10.1097/md.0000000000014752",
+            "orig_year": 2019,
+            "ret_year": 2020,
+            "lag": 1,
+            "publisher": "Wolters Kluwer",
+            "is_bls": false,
+            "pre_cites": 3,
+            "post_cites": 81,
+            "pre_rate": 3.0,
+            "post_rate": 13.5,
+            "decay_ratio": 4.5,
+            "title": "Effects of Virtual Reality Immersive Training With Computerized Cognitive Training on Cognitive"
+          },
+          {
+            "doi": "10.1016/s1470-2045(21)00286-2",
+            "orig_year": 2021,
+            "ret_year": 2022,
+            "lag": 1,
+            "publisher": "Elsevier",
+            "is_bls": false,
+            "pre_cites": 6,
+            "post_cites": 41,
+            "pre_rate": 6.0,
+            "post_rate": 10.25,
+            "decay_ratio": 1.71,
+            "title": "Stereotactic body radiotherapy plus pembrolizumab and trametinib versus stereotactic body radio"
+          },
+          {
+            "doi": "10.4269/ajtmh.21-0606",
+            "orig_year": 2021,
+            "ret_year": 2022,
+            "lag": 1,
+            "publisher": "American Society of Tropical Medicine and Hygiene",
+            "is_bls": false,
+            "pre_cites": 5,
+            "post_cites": 32,
+            "pre_rate": 5.0,
+            "post_rate": 8.0,
+            "decay_ratio": 1.6,
+            "title": "Remdesivir Efficacy in COVID-19 Treatment: A Randomized Controlled Trial"
+          }
+        ]
+      }
+    },
+    "ai_core_bio": {
+      "hindawi": {
+        "n_matched": 291,
+        "median_lag": 1,
+        "mean_pre_rate": 2.41,
+        "mean_post_rate": 3.86,
+        "pooled_decay_ratio": 1.602,
+        "still_cited_post_pct": 90.7,
+        "ge5_n": 38,
+        "median_ratio_ge5": 1.183,
+        "retained_ge50_pct": 73.7,
+        "accelerated_ge100_pct": 60.5,
+        "top_examples": [
+          {
+            "doi": "10.1155/2022/7799812",
+            "orig_year": 2022,
+            "ret_year": 2023,
+            "lag": 1,
+            "publisher": "Hindawi",
+            "is_bls": true,
+            "pre_cites": 21,
+            "post_cites": 202,
+            "pre_rate": 21.0,
+            "post_rate": 67.33,
+            "decay_ratio": 3.21,
+            "title": "Improved Artificial Neural Network with State Order Dataset Estimation for Brain Cancer Cell Di"
+          },
+          {
+            "doi": "10.1155/2022/1684017",
+            "orig_year": 2022,
+            "ret_year": 2023,
+            "lag": 1,
+            "publisher": "Hindawi",
+            "is_bls": false,
+            "pre_cites": 38,
+            "post_cites": 159,
+            "pre_rate": 38.0,
+            "post_rate": 53.0,
+            "decay_ratio": 1.39,
+            "title": "A Novel Diabetes Healthcare Disease Prediction Framework Using Machine Learning Techniques"
+          },
+          {
+            "doi": "10.1155/2022/7384131",
+            "orig_year": 2022,
+            "ret_year": 2023,
+            "lag": 1,
+            "publisher": "Hindawi",
+            "is_bls": true,
+            "pre_cites": 25,
+            "post_cites": 148,
+            "pre_rate": 25.0,
+            "post_rate": 49.33,
+            "decay_ratio": 1.97,
+            "title": "Deep Learning Model for the Automatic Classification of White Blood Cells"
+          }
+        ]
+      },
+      "non_hindawi": {
+        "n_matched": 88,
+        "median_lag": 1.0,
+        "mean_pre_rate": 1.45,
+        "mean_post_rate": 2.08,
+        "pooled_decay_ratio": 1.431,
+        "still_cited_post_pct": 87.5,
+        "ge5_n": 6,
+        "median_ratio_ge5": 0.732,
+        "retained_ge50_pct": 83.3,
+        "accelerated_ge100_pct": 16.7,
+        "top_examples": [
+          {
+            "doi": "10.1088/1742-6596/1916/1/012226",
+            "orig_year": 2021,
+            "ret_year": 2022,
+            "lag": 1,
+            "publisher": "IOP Publishing",
+            "is_bls": false,
+            "pre_cites": 0,
+            "post_cites": 56,
+            "pre_rate": 0.0,
+            "post_rate": 14.0,
+            "decay_ratio": null,
+            "title": "Brain Tumor Detection and Classification Using Deep Learning Techniques based on MRI Images"
+          },
+          {
+            "doi": "10.3389/fncom.2021.789998",
+            "orig_year": 2022,
+            "ret_year": 2023,
+            "lag": 1,
+            "publisher": "Frontiers",
+            "is_bls": false,
+            "pre_cites": 4,
+            "post_cites": 48,
+            "pre_rate": 4.0,
+            "post_rate": 16.0,
+            "decay_ratio": 4.0,
+            "title": "Deep learning for autism diagnosis and facial analysis in children"
+          },
+          {
+            "doi": "10.21037/atm-20-5100",
+            "orig_year": 2020,
+            "ret_year": 2021,
+            "lag": 1,
+            "publisher": "AME Publishing Company",
+            "is_bls": false,
+            "pre_cites": 0,
+            "post_cites": 48,
+            "pre_rate": 0.0,
+            "post_rate": 9.6,
+            "decay_ratio": null,
+            "title": "Using a deep recurrent neural network with EEG signal to detect Parkinson’s disease"
+          }
+        ]
+      }
+    }
+  },
+  "significance_tests_lag2plus_ge5": {
+    "ai_core_bio_vs_cancer_preclinical_all": {
+      "n_a": 93,
+      "n_b": 140,
+      "median_a": 0.382,
+      "median_b": 0.158,
+      "obs_diff_median": 0.224,
+      "p_two_sided": 0.0001
+    },
+    "ai_core_bio_vs_cancer_preclinical_non_hindawi": {
+      "n_a": 58,
+      "n_b": 131,
+      "median_a": 0.402,
+      "median_b": 0.156,
+      "obs_diff_median": 0.246,
+      "p_two_sided": 0.0001
+    },
+    "ai_bls_only_vs_cancer_preclinical_non_hindawi": {
+      "n_a": 21,
+      "n_b": 131,
+      "median_a": 0.574,
+      "median_b": 0.156,
+      "obs_diff_median": 0.418,
+      "p_two_sided": 0.0001
+    }
+  }
+}

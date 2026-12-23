@@ -1,76 +1,114 @@
 {
-  "generated_at_utc": "2026-12-23T13:08:19.819704+00:00",
+  "generated_at_utc": "2026-12-23T14:45:16.372182+00:00",
   "prisma_funnel": {
     "raw_records_retrieved": 697,
     "dropped_missing_identifier": 9,
     "duplicates_merged": 23,
     "unique_candidates": 665,
     "tier2_broad_coverage": 175,
-    "tier1_human_anchored": 1
+    "tier1_human_anchored": 24
   },
   "tier1": {
-    "total_rows": 1,
+    "total_rows": 24,
     "source_type_counts": {
-      "peer_reviewed": 1
+      "peer_reviewed": 19,
+      "preprint": 3,
+      "policy_document": 2
     },
     "verification_status_counts": {
-      "active": 1
+      "active": 20,
+      "corrected": 1,
+      "url_manual_check": 3
     },
     "qc_status_counts": {
-      "anchor_verified": 1
+      "anchor_verified": 24
     },
     "module_counts": {
-      "Q1-ClinicalDrug": 1,
-      "Q1-Protein": 1,
-      "Q3-RawDatabases": 1,
-      "Q4-Policy": 1
+      "Q1-ClinicalDrug": 3,
+      "Q1-Protein": 3,
+      "Q3-RawDatabases": 6,
+      "Q4-Policy": 12,
+      "Q3-Matrix": 11,
+      "Q1-SingleCell": 4,
+      "Q1-CancerPreclinical": 6,
+      "Q2-Quantification": 8,
+      "Meta-ReviewBench": 3,
+      "Intro-Evolution": 1,
+      "Intro-Metaphor": 1
     },
     "q1_layer_by_subfield": {
       "Q1-ClinicalDrug": {
-        "mixed": 1
+        "mixed": 3
       },
       "Q1-Protein": {
-        "mixed": 1
+        "mixed": 2,
+        "L3_incentive_pollution": 1
+      },
+      "Q1-SingleCell": {
+        "mixed": 4
+      },
+      "Q1-CancerPreclinical": {
+        "mixed": 1,
+        "L3_incentive_pollution": 4,
+        "L1_natural_complexity": 1
       }
     },
     "matrix_cell_counts": {
       "P3xM4": 1,
-      "P3xM5": 1,
-      "P3xM6": 1,
-      "P4xM4": 1,
-      "P4xM5": 1,
-      "P4xM6": 1,
-      "P5xM4": 1,
-      "P5xM5": 1,
-      "P5xM6": 1
+      "P3xM5": 4,
+      "P3xM6": 5,
+      "P4xM4": 2,
+      "P4xM5": 8,
+      "P4xM6": 7,
+      "P5xM4": 2,
+      "P5xM5": 9,
+      "P5xM6": 6,
+      "P3xM1": 3,
+      "P3xM3": 1,
+      "P4xM1": 4,
+      "P4xM3": 2,
+      "P5xM1": 2,
+      "P5xM3": 1,
+      "P1xM1": 5,
+      "P6xM1": 6,
+      "P1xM3": 1,
+      "P6xM3": 4,
+      "P6xM2": 1,
+      "P6xM5": 3,
+      "P1xM6": 1,
+      "P1xM2": 1,
+      "P2xM2": 1,
+      "P4xM2": 1,
+      "P3xM2": 1,
+      "P6xM6": 1
     },
     "quota_progress": {
       "Q1-Protein": {
-        "current": 1,
+        "current": 3,
         "target": 6
       },
       "Q1-SingleCell": {
-        "current": 0,
+        "current": 4,
         "target": 6
       },
       "Q1-CancerPreclinical": {
-        "current": 0,
+        "current": 6,
         "target": 6
       },
       "Q1-ClinicalDrug": {
-        "current": 1,
+        "current": 3,
         "target": 6
       },
       "Q3-Matrix": {
-        "current": 0,
+        "current": 11,
         "target": 18
       },
       "Q4-Policy": {
-        "current": 1,
+        "current": 12,
         "target": 6
       },
       "Meta-ReviewBench": {
-        "current": 0,
+        "current": 3,
         "target": 4
       }
     },
