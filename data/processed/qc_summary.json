@@ -1,35 +1,35 @@
 {
-  "generated_at_utc": "2026-12-23T16:17:30.372429+00:00",
+  "generated_at_utc": "2026-12-23T16:49:19.572769+00:00",
   "prisma_funnel": {
     "raw_records_retrieved": 697,
     "dropped_missing_identifier": 9,
     "duplicates_merged": 23,
     "unique_candidates": 665,
     "tier2_broad_coverage": 175,
-    "tier1_human_anchored": 38
+    "tier1_human_anchored": 40
   },
   "tier1": {
-    "total_rows": 38,
+    "total_rows": 40,
     "source_type_counts": {
-      "peer_reviewed": 32,
-      "preprint": 4,
+      "peer_reviewed": 33,
+      "preprint": 5,
       "policy_document": 2
     },
     "verification_status_counts": {
-      "active": 34,
+      "active": 35,
       "corrected": 1,
-      "url_manual_check": 3
+      "url_manual_check": 4
     },
     "qc_status_counts": {
-      "anchor_verified": 38
+      "anchor_verified": 40
     },
     "module_counts": {
       "Q1-ClinicalDrug": 7,
       "Q1-Protein": 7,
-      "Q3-RawDatabases": 10,
+      "Q3-RawDatabases": 12,
       "Q4-Policy": 16,
-      "Q3-Matrix": 21,
-      "Q1-SingleCell": 4,
+      "Q3-Matrix": 23,
+      "Q1-SingleCell": 6,
       "Q1-CancerPreclinical": 6,
       "Q2-Quantification": 10,
       "Meta-ReviewBench": 5,
@@ -50,7 +50,7 @@
         "L1_natural_complexity": 1
       },
       "Q1-SingleCell": {
-        "mixed": 4
+        "mixed": 6
       },
       "Q1-CancerPreclinical": {
         "mixed": 1,
@@ -63,10 +63,10 @@
       "P3xM5": 6,
       "P3xM6": 7,
       "P4xM4": 6,
-      "P4xM5": 12,
+      "P4xM5": 14,
       "P4xM6": 9,
       "P5xM4": 6,
-      "P5xM5": 12,
+      "P5xM5": 14,
       "P5xM6": 8,
       "P3xM1": 3,
       "P3xM3": 1,
@@ -95,7 +95,7 @@
         "target": 6
       },
       "Q1-SingleCell": {
-        "current": 4,
+        "current": 6,
         "target": 6
       },
       "Q1-CancerPreclinical": {
@@ -107,7 +107,7 @@
         "target": 6
       },
       "Q3-Matrix": {
-        "current": 21,
+        "current": 23,
         "target": 18
       },
       "Q4-Policy": {

@@ -25,7 +25,8 @@ AI4Bio-Noise/
 │   └── taxonomy.json                 # 受控枚举词表（Q1 三层归因、6×6 矩阵坐标、证据与口径标签）
 ├── docs/
 │   ├── SOP.md                        # 检索、初筛、确定性核验、9 栏抽取与质控操作规程
-│   └── REPORT_OUTLINE.md             # 升级版结题报告蓝图（三层归因 + 紧致历史演化 + 4 张核心图）
+│   ├── REPORT_OUTLINE.md             # 升级版结题报告蓝图（三层归因 + 原创五步实证 + 5 张核心图）
+│   └── RESEARCH_MEMO.md              # 40 篇 Tier 1 全文精核定量总账与五步实证研究备忘录
 ├── data/
 │   ├── seeds/seed_papers.csv         # 种子文献登记表（入库前须逐篇回查最新原文版本与 DOI）
 │   ├── raw/                          # 原始检索导出与检索留痕日志
@@ -42,8 +43,14 @@ AI4Bio-Noise/
 │   ├── download_oa_pdfs.py           # 候选池 OA PDF 与 PMC OAI-PMH v1 全文断点续传拉取
 │   ├── fetch_elsevier_fulltext.py    # 官方 ScienceDirect TDM API 全文拉取（严格校验 <body> 节点，读 .env）
 │   ├── fetch_springer_nature.py      # 官方 Springer Nature OA/Meta API 全文与元数据拉取（读 .env）
+│   ├── fetch_tier1_gaps.py           # Tier 1 缺口文献官方 OA/TDM API 拉取（零 Cloudflare 交互）
+│   ├── analyze_retraction_watch.py   # Retraction Watch 全库（74,876 条）撤稿原因与滞后统计
+│   ├── audit_ghost_citations_and_sync_gap.py # Crossref→OpenAlex 同步率与去图像化变异审计
+│   ├── audit_citation_decay_v3_controlled.py # lag>=2 完整自然年控制混杂引用衰减与置换检验
+│   ├── audit_citing_venues_mechanism.py      # 1,981 篇撤稿后施引文献去向与 PubMed 逃逸机制审计
+│   ├── audit_citation_context_qualitative.py # 撤稿后活跃 OA 论文正文/对比表逐字引文语境审计
 │   ├── qc_audit.py                   # 强 Schema 校验、Tier 1 锚点检查、双路分歧率与 PRISMA 统计
-│   └── make_figures.py               # 从封库数据一键生成 4 张核心图表
+│   └── make_figures.py               # 从封库与实证数据一键生成 5 张核心图表
 ├── figures/                          # 自动导出的高分辨率图表
 └── report/
     └── final_report_template.md      # 中科大官方结题报告 Markdown 模板

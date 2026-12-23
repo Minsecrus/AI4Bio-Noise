@@ -1,0 +1,1394 @@
+{
+  "audit_date": "2026-12-24",
+  "retracted_bio_ai_targets_checked": 16,
+  "oa_citing_xml_attempted": 104,
+  "oa_citing_xml_fetched": 37,
+  "exact_in_text_citations_extracted": 36,
+  "match_mode_counts": {
+    "exact_doi": 29,
+    "exact_title_prefix": 7
+  },
+  "category_counts": {
+    "unwarned_background_mention": 20,
+    "unwarned_comparison_table_or_benchmark": 9,
+    "unwarned_substantive_method_or_metric": 7
+  },
+  "unwarned_total_count": 36,
+  "unwarned_total_pct": 100.0,
+  "unwarned_substantive_or_table_count": 16,
+  "unwarned_substantive_or_table_pct": 44.4,
+  "in_comparison_table_count": 9,
+  "ref_prints_retracted_label_count": 7,
+  "ref_prints_retracted_label_pct": 19.4,
+  "ref_prints_retracted_unwarned_count": 7,
+  "retraction_aware_count": 0,
+  "retraction_aware_pct": 0.0,
+  "top_audited_venues": [
+    [
+      "Scientific Reports",
+      12
+    ],
+    [
+      "Journal Of Big Data",
+      2
+    ],
+    [
+      "BioMedical Engineering OnLine",
+      2
+    ],
+    [
+      "Health Science Reports",
+      2
+    ],
+    [
+      "New Generation Computing",
+      1
+    ],
+    [
+      "Frontiers in Oncology",
+      1
+    ],
+    [
+      "Diagnostics",
+      1
+    ],
+    [
+      "BMC Medical Informatics and Decision Making",
+      1
+    ],
+    [
+      "Health Information Science and Systems",
+      1
+    ],
+    [
+      "BMC Medical Imaging",
+      1
+    ]
+  ],
+  "records": [
+    {
+      "retracted_doi": "10.1007/s12652-020-02181-x",
+      "retracted_title": "An optimal artificial neural network based big data application for heart disease diagnosis and",
+      "retracted_publisher": "Springer - Nature Publishing Group",
+      "retracted_year": 2022,
+      "citing_doi": "10.1038/s41598-024-71932-z",
+      "citing_year": 2024,
+      "years_after_retraction": 2,
+      "citing_venue": "Scientific Reports",
+      "citing_field": "Health Professions",
+      "citing_in_pubmed": true,
+      "citing_title": "Intelligent cardiovascular disease diagnosis using deep learning enhanced neural network with ant colony optimization",
+      "xml_source": "springer_oa_jats",
+      "match_mode": "exact_doi",
+      "matched_rids": [
+        "CR31"
+      ],
+      "matched_ref_text": "31.SelviRTMuthulakshmiI‘An optimal artificial neural networkbased big data application for heart disease diagnosis and classificationmodel’J. Ambient Intell. Humaniz. Comput.20211266129613910.1007/s12652-020-02181-x",
+      "ref_prints_retracted_label": false,
+      "in_table": false,
+      "retraction_cue_present": false,
+      "category": "unwarned_background_mention",
+      "contexts": [
+        {
+          "section": "Related works",
+          "in_table": false,
+          "table_caption": "",
+          "citing_sentence": "It operates in two phases: offline training using previous data and online cardiovascular risk prediction for new patients31.",
+          "text": "...d data points to increase model accuracy. The proposed OANN provides a feasible solution for continuous monitoring and risk assessment. It operates in two phases: offline training using previous data and online cardiovascular risk prediction for new patients31."
+        }
+      ],
+      "human_verified_category": "unwarned_background_mention"
+    },
+    {
+      "retracted_doi": "10.1007/s12652-020-02181-x",
+      "retracted_title": "An optimal artificial neural network based big data application for heart disease diagnosis and",
+      "retracted_publisher": "Springer - Nature Publishing Group",
+      "retracted_year": 2022,
+      "citing_doi": "10.1038/s41598-025-02924-w",
+      "citing_year": 2025,
+      "years_after_retraction": 3,
+      "citing_venue": "Scientific Reports",
+      "citing_field": "Health Professions",
+      "citing_in_pubmed": true,
+      "citing_title": "Deep convolutional fuzzy neural networks with stork optimization on chronic cardiovascular disease monitoring for pervas",
+      "xml_source": "pmc_jats(12125328)",
+      "match_mode": "exact_doi",
+      "matched_rids": [
+        "CR1"
+      ],
+      "matched_ref_text": "1.SelviRTMuthulakshmiIAn optimal artificial neural network based big data application for heart disease diagnosis and classification modelJ. Ambient Intell. Hum. Comput.20211266129613910.1007/s12652-020-02181-xSelvi, R. T. & Muthulakshmi, I. An optimal artific",
+      "ref_prints_retracted_label": false,
+      "in_table": false,
+      "retraction_cue_present": false,
+      "category": "unwarned_background_mention",
+      "contexts": [
+        {
+          "section": "Introduction",
+          "in_table": false,
+          "table_caption": "",
+          "citing_sentence": "The death of mortal lives can be connected primarily to a deficiency of initial disease diagnostics, and a preventive CVD risk prediction will significantly alleviate the disorder1.",
+          "text": "CVD is a significant disease that mainly affects the blood and heart vessels. The death of mortal lives can be connected primarily to a deficiency of initial disease diagnostics, and a preventive CVD risk prediction will significantly alleviate the disorder1. Generally, medical data can be accessible through digital health records collected from patients. This can provide data to support healthcare experts, identify mistakes or acute conditions, and make the medical experts subsequently aware. Related to cardiac system disease, CVD can be affected by numerous causes such as high blood pressure, lack of exercise, dia..."
+        }
+      ],
+      "human_verified_category": "unwarned_background_mention"
+    },
+    {
+      "retracted_doi": "10.1007/s12652-020-02181-x",
+      "retracted_title": "An optimal artificial neural network based big data application for heart disease diagnosis and",
+      "retracted_publisher": "Springer - Nature Publishing Group",
+      "retracted_year": 2022,
+      "citing_doi": "10.1007/s00354-023-00211-8",
+      "citing_year": 2023,
+      "years_after_retraction": 1,
+      "citing_venue": "New Generation Computing",
+      "citing_field": "Medicine",
+      "citing_in_pubmed": true,
+      "citing_title": "A Systematic Literature Review and Future Perspectives for Handling Big Data Analytics in COVID-19 Diagnosis",
+      "xml_source": "pmc_jats(10019802)",
+      "match_mode": "exact_doi",
+      "matched_rids": [
+        "CR63"
+      ],
+      "matched_ref_text": "63.Thanga SelviRMuthulakshmiIAn optimal artificial neural network based big data application for heart disease diagnosis and classification modelJ. Ambient. Intell. Humaniz. Comput.20211266129613910.1007/s12652-020-02181-x",
+      "ref_prints_retracted_label": false,
+      "in_table": true,
+      "retraction_cue_present": false,
+      "category": "unwarned_comparison_table_or_benchmark",
+      "contexts": [
+        {
+          "section": "Big Data Application for Heart Disease Diagnosis",
+          "in_table": false,
+          "table_caption": "",
+          "citing_sentence": "[63] offer a huge health implementation model based on optimum artificial neural network (OANN) for the diagnosis of heart disease, which is regarded as the worst disease in the entire globe.",
+          "text": "Thanga et al. [63] offer a huge health implementation model based on optimum artificial neural network (OANN) for the diagnosis of heart disease, which is regarded as the worst disease in the entire globe. The two main parts of the proposed OANN are the distance-based misclassified instance removal (DBMIR) approach and the teaching and learning-based optimization (TLBO) method fo..."
+        },
+        {
+          "section": "Diabetic Disease Identification with the Help of Big Data Analytics",
+          "in_table": true,
+          "table_caption": "Table 2 A healthcare application from the perspective of big data analytics",
+          "citing_sentence": "Thanga et al. [63], 2021 | Heart disease diagnosis under big data analytics | The ideal big data application for heart disease diagnostics uses artificial neural networks | The UCI repository's benchmark heart disease dataset | Computation time is high. Also, the performance measure is not well obtained due to the lack of feature selection model",
+          "text": "[Table 2 A healthcare application from the perspective of big data analytics] ROW: Thanga et al. [63], 2021 | Heart disease diagnosis under big data analytics | The ideal big data application for heart disease diagnostics uses artificial neural networks | The UCI repository's benchmark heart disease dataset | Computation time is high. Also, the performance measure is not well obtained due to the lack of feature selection model"
+        }
+      ],
+      "human_verified_category": "unwarned_comparison_table_or_benchmark"
+    },
+    {
+      "retracted_doi": "10.1007/s12652-020-02181-x",
+      "retracted_title": "An optimal artificial neural network based big data application for heart disease diagnosis and",
+      "retracted_publisher": "Springer - Nature Publishing Group",
+      "retracted_year": 2022,
+      "citing_doi": "10.1186/s40537-025-01243-1",
+      "citing_year": 2025,
+      "years_after_retraction": 3,
+      "citing_venue": "Journal Of Big Data",
+      "citing_field": "Health Professions",
+      "citing_in_pubmed": false,
+      "citing_title": "Towards precision in IoT-based healthcare systems: a hybrid optimized framework for big data classification",
+      "xml_source": "springer_oa_jats",
+      "match_mode": "exact_doi",
+      "matched_rids": [
+        "CR50"
+      ],
+      "matched_ref_text": "50.SelviRTMuthulakshmiIAn optimal artificial neural network based big data application for heart disease diagnosis and classification modelJ Ambient Intell Humaniz Comput20211266129613910.1007/s12652-020-02181-x",
+      "ref_prints_retracted_label": false,
+      "in_table": true,
+      "retraction_cue_present": false,
+      "category": "unwarned_comparison_table_or_benchmark",
+      "contexts": [
+        {
+          "section": "Comparative analysis",
+          "in_table": false,
+          "table_caption": "",
+          "citing_sentence": "The proposed approaches in big data classification outcomes in healthcare applications are compared to traditional methods such as WOA + BRNN [28], PSO-DNN [48], Adaptive E-Bat DBN [49], AHDCNN [50], and LSHGWOBRNN [51] in terms of different metrics.",
+          "text": "The proposed approaches in big data classification outcomes in healthcare applications are compared to traditional methods such as WOA + BRNN [28], PSO-DNN [48], Adaptive E-Bat DBN [49], AHDCNN [50], and LSHGWOBRNN [51] in terms of different metrics. This study created Receiver Operating Characteristic (ROC) curves for each of the (a) COVID-19, (b) Diabetes, (c) Cancer, (d) Heart disease and (e) Kidney disease are presented in Fig. 6a–e. AUC includes the level or degree of reparability, whereas ROC is a probability curve.Fig. 6AUC-ROC curve Comparitive Ana..."
+        },
+        {
+          "section": "Results and discussions",
+          "in_table": true,
+          "table_caption": "Table 2 Performance analysis of big data classification for COVID-19 diseases",
+          "citing_sentence": "AHDCNN [50] | 97 | 99.8 | 99.8 | 99.76 | 0.908 | 87 | 0.41 | 0.908 | 0.82 | 89",
+          "text": "[Table 2 Performance analysis of big data classification for COVID-19 diseases] ROW: AHDCNN [50] | 97 | 99.8 | 99.8 | 99.76 | 0.908 | 87 | 0.41 | 0.908 | 0.82 | 89"
+        },
+        {
+          "section": "Results and discussions",
+          "in_table": true,
+          "table_caption": "Table 3 Performance analysis of big data classification for heart diseases",
+          "citing_sentence": "AHDCNN [50] | 98.5 | 99.76 | 99.76 | 99.7 | 0.975 | 79 | 0.25 | 0.975 | 0.64 | 89.6",
+          "text": "[Table 3 Performance analysis of big data classification for heart diseases] ROW: AHDCNN [50] | 98.5 | 99.76 | 99.76 | 99.7 | 0.975 | 79 | 0.25 | 0.975 | 0.64 | 89.6"
+        },
+        {
+          "section": "Results and discussions",
+          "in_table": true,
+          "table_caption": "Table 4 Performance analysis of big data classification for kidney disease",
+          "citing_sentence": "AHDCNN [50] | 97.6 | 99.7 | 99.7 | 99.8 | 0.88 | 76 | 0.38 | 0.88 | 0.8 | 90",
+          "text": "[Table 4 Performance analysis of big data classification for kidney disease] ROW: AHDCNN [50] | 97.6 | 99.7 | 99.7 | 99.8 | 0.88 | 76 | 0.38 | 0.88 | 0.8 | 90"
+        },
+        {
+          "section": "Results and discussions",
+          "in_table": true,
+          "table_caption": "Table 5 Performance analysis of big data classification for cancer",
+          "citing_sentence": "AHDCNN [50] | 91 | 87.05 | 99.7 | 96 | 0.9 | 78.06 | 0.39 | 0.9 | 0.85 | 91.02",
+          "text": "[Table 5 Performance analysis of big data classification for cancer] ROW: AHDCNN [50] | 91 | 87.05 | 99.7 | 96 | 0.9 | 78.06 | 0.39 | 0.9 | 0.85 | 91.02"
+        }
+      ],
+      "human_verified_category": "unwarned_comparison_table_or_benchmark"
+    },
+    {
+      "retracted_doi": "10.1007/s00500-022-07163-z",
+      "retracted_title": "Brain tumor magnetic resonance image classification: a deep learning approach",
+      "retracted_publisher": "Springer - Nature Publishing Group",
+      "retracted_year": 2024,
+      "citing_doi": "10.1038/s41598-025-95803-3",
+      "citing_year": 2025,
+      "years_after_retraction": 1,
+      "citing_venue": "Scientific Reports",
+      "citing_field": "Computer Science",
+      "citing_in_pubmed": true,
+      "citing_title": "Automatic smart brain tumor classification and prediction system using deep learning",
+      "xml_source": "springer_oa_jats",
+      "match_mode": "exact_title_prefix",
+      "matched_rids": [
+        "CR47"
+      ],
+      "matched_ref_text": "47.Machiraju, Jaya Lakshmi, Rao, S Nagaraja. Brain tumor magnetic resonance image classification: A deep learning approach. (2021).",
+      "ref_prints_retracted_label": false,
+      "in_table": true,
+      "retraction_cue_present": false,
+      "category": "unwarned_comparison_table_or_benchmark",
+      "contexts": [
+        {
+          "section": "Related work",
+          "in_table": true,
+          "table_caption": "Table 1 Overview of existing techniques for brain tumor detection.",
+          "citing_sentence": "47 | Inception-v3 | 3,064 MRI Images | 89% | Utilized Inception-v3 CNN for brain tumor detection, addressing limitations of traditional feature extraction. | Less validation accuracy and limited to three types of tumors.",
+          "text": "[Table 1 Overview of existing techniques for brain tumor detection.] ROW: 47 | Inception-v3 | 3,064 MRI Images | 89% | Utilized Inception-v3 CNN for brain tumor detection, addressing limitations of traditional feature extraction. | Less validation accuracy and limited to three types of tumors."
+        }
+      ],
+      "human_verified_category": "unwarned_comparison_table_or_benchmark"
+    },
+    {
+      "retracted_doi": "10.1007/s00500-022-07163-z",
+      "retracted_title": "Brain tumor magnetic resonance image classification: a deep learning approach",
+      "retracted_publisher": "Springer - Nature Publishing Group",
+      "retracted_year": 2024,
+      "citing_doi": "10.3389/fonc.2025.1535478",
+      "citing_year": 2025,
+      "years_after_retraction": 1,
+      "citing_venue": "Frontiers in Oncology",
+      "citing_field": "Computer Science",
+      "citing_in_pubmed": true,
+      "citing_title": "Explainable AI in medical imaging: an interpretable and collaborative federated learning model for brain tumor classific",
+      "xml_source": "pmc_jats(11903279)",
+      "match_mode": "exact_doi",
+      "matched_rids": [
+        "B23"
+      ],
+      "matched_ref_text": "23LakshmiMJNagaraja RaoS. Brain tumor magnetic resonance image classification: A deep learning approach. Soft Computing. (2022) 26:6245–53. doi: 10.1007/s00500-022-07163-z",
+      "ref_prints_retracted_label": false,
+      "in_table": true,
+      "retraction_cue_present": false,
+      "category": "unwarned_comparison_table_or_benchmark",
+      "contexts": [
+        {
+          "section": "Discussion on experimental outcomes",
+          "in_table": true,
+          "table_caption": "Table 4 Performance comparison of the proposed scheme with the state-of-the art FL-based brain tumor classification model.",
+          "citing_sentence": "Lakshmi et al. (23) | Inception-V3 | 3064 MRI Images | 89%",
+          "text": "[Table 4 Performance comparison of the proposed scheme with the state-of-the art FL-based brain tumor classification model.] ROW: Lakshmi et al. (23) | Inception-V3 | 3064 MRI Images | 89%"
+        }
+      ],
+      "human_verified_category": "unwarned_comparison_table_or_benchmark"
+    },
+    {
+      "retracted_doi": "10.1007/s00500-022-07163-z",
+      "retracted_title": "Brain tumor magnetic resonance image classification: a deep learning approach",
+      "retracted_publisher": "Springer - Nature Publishing Group",
+      "retracted_year": 2024,
+      "citing_doi": "10.3390/diagnostics15050624",
+      "citing_year": 2025,
+      "years_after_retraction": 1,
+      "citing_venue": "Diagnostics",
+      "citing_field": "Computer Science",
+      "citing_in_pubmed": true,
+      "citing_title": "Learning Architecture for Brain Tumor Classification Based on Deep Convolutional Neural Network: Classic and ResNet50",
+      "xml_source": "pmc_jats(11898819)",
+      "match_mode": "exact_doi",
+      "matched_rids": [
+        "B22-diagnostics-15-00624"
+      ],
+      "matched_ref_text": "22.LakshmiM.J.RaoS.N.Brain tumor magnetic resonance image classification: A deep learning approachSoft Comput.2022266245625310.1007/s00500-022-07163-z",
+      "ref_prints_retracted_label": false,
+      "in_table": false,
+      "retraction_cue_present": false,
+      "category": "unwarned_substantive_method_or_metric",
+      "contexts": [
+        {
+          "section": "2. Related Work",
+          "in_table": false,
+          "table_caption": "",
+          "citing_sentence": "Lakshmi and Rao [22], the implementation of Deep CNN with the GoogleNet Inception v3 architecture on a dataset consisting of 3064 MRI images yielded an impressive accuracy rate of 89%.",
+          "text": "Lakshmi and Rao [22], the implementation of Deep CNN with the GoogleNet Inception v3 architecture on a dataset consisting of 3064 MRI images yielded an impressive accuracy rate of 89%. The utilization of the sophisticated Inception v3 model allowed effective feature extraction and representation, enabling the network to discern intricate patterns and variations within the MRI data...."
+        }
+      ],
+      "human_verified_category": "unwarned_substantive_method_or_metric"
+    },
+    {
+      "retracted_doi": "10.1007/s12652-019-01559-w",
+      "retracted_title": "Robust retinal blood vessel segmentation using convolutional neural network and support vector ",
+      "retracted_publisher": "Springer",
+      "retracted_year": 2022,
+      "citing_doi": "10.1186/s12911-024-02415-4",
+      "citing_year": 2024,
+      "years_after_retraction": 2,
+      "citing_venue": "BMC Medical Informatics and Decision Making",
+      "citing_field": "Medicine",
+      "citing_in_pubmed": true,
+      "citing_title": "Heart failure classification using deep learning to extract spatiotemporal features from ECG",
+      "xml_source": "springer_oa_jats",
+      "match_mode": "exact_doi",
+      "matched_rids": [
+        "CR7"
+      ],
+      "matched_ref_text": "7.BalasubramanianKAnanthamoorthyNPRobust retinal blood vessel segmentation using convolutional neural network and support vector machineJ Ambient Intell Humaniz Comput.20211233559356910.1007/s12652-019-01559-w",
+      "ref_prints_retracted_label": false,
+      "in_table": false,
+      "retraction_cue_present": false,
+      "category": "unwarned_background_mention",
+      "contexts": [
+        {
+          "section": "Introduction",
+          "in_table": false,
+          "table_caption": "",
+          "citing_sentence": "[7] used a method by combining convolutional neural network and support vector machine to segment retinal blood vessels.",
+          "text": "...ed diagnosis (CAD) algorithms [3] can be used to improve the accuracy of diagnosis. CAD uses machine learning [4] and deep learning methods to diagnose and analyze diseases from large-scale electronic medical data [5, 6]. For example, Balasubramanian et al. [7] used a method by combining convolutional neural network and support vector machine to segment retinal blood vessels. CAD can provide valuable reference results for medical personnel, reduce the workload of doctors, and help to reduce the occurrence of misdiagnosis to a certain extent."
+        }
+      ],
+      "human_verified_category": "unwarned_background_mention"
+    },
+    {
+      "retracted_doi": "10.1007/s12652-019-01559-w",
+      "retracted_title": "Robust retinal blood vessel segmentation using convolutional neural network and support vector ",
+      "retracted_publisher": "Springer",
+      "retracted_year": 2022,
+      "citing_doi": "10.1186/s12938-023-01106-x",
+      "citing_year": 2023,
+      "years_after_retraction": 1,
+      "citing_venue": "BioMedical Engineering OnLine",
+      "citing_field": "Health Professions",
+      "citing_in_pubmed": true,
+      "citing_title": "Machine learning-enhanced echocardiography for screening coronary artery disease",
+      "xml_source": "springer_oa_jats",
+      "match_mode": "exact_doi",
+      "matched_rids": [
+        "CR18"
+      ],
+      "matched_ref_text": "18.BalasubramanianKAnanthamoorthyNPRobust retinal blood vessel segmentation using convolutional neural network and support vector machineJ Ambient Intell Humaniz Comput2021123559356910.1007/s12652-019-01559-w",
+      "ref_prints_retracted_label": false,
+      "in_table": false,
+      "retraction_cue_present": false,
+      "category": "unwarned_background_mention",
+      "contexts": [
+        {
+          "section": "Introduction",
+          "in_table": false,
+          "table_caption": "",
+          "citing_sentence": "AI technology has been widely used to diagnose, treat, and manage different diseases [17, 18, 19, 20, 21, 22–23].",
+          "text": "...s, they are not perfect, because they lack the computational models that can combine these new methods to improve diagnostic performance in their clinical application. AI technology has been widely used to diagnose, treat, and manage different diseases [17, 18, 19, 20, 21, 22–23]. Therefore, it is necessary to develop novel diagnostic models for non-invasive tools using AI technology. Machine learning (ML) algorithm may solve the problem, demonstrating its influence on diagnostic decision-making [24, 25, 26, 27, 28, 29, 30–31]. Nevertheless, more investigations in this field are still needed to improve the combination..."
+        }
+      ],
+      "human_verified_category": "unwarned_background_mention"
+    },
+    {
+      "retracted_doi": "10.1007/s12652-019-01559-w",
+      "retracted_title": "Robust retinal blood vessel segmentation using convolutional neural network and support vector ",
+      "retracted_publisher": "Springer",
+      "retracted_year": 2022,
+      "citing_doi": "10.1007/s13755-023-00234-x",
+      "citing_year": 2023,
+      "years_after_retraction": 1,
+      "citing_venue": "Health Information Science and Systems",
+      "citing_field": "Neuroscience",
+      "citing_in_pubmed": true,
+      "citing_title": "A new diagnostic autism spectrum disorder (DASD) strategy using ensemble diagnosis methodology based on blood tests",
+      "xml_source": "springer_oa_jats",
+      "match_mode": "exact_title_prefix",
+      "matched_rids": [
+        "CR16"
+      ],
+      "matched_ref_text": "16.BalasubramanianKAnanthamoorthyNRETRACTED ARTICLE: Robust retinal blood vessel segmentation using convolutional neural network and support vector machineJ Ambient Intell Human Comput20211235593569",
+      "ref_prints_retracted_label": true,
+      "in_table": false,
+      "retraction_cue_present": false,
+      "category": "unwarned_background_mention",
+      "contexts": [
+        {
+          "section": "Introduction",
+          "in_table": false,
+          "table_caption": "",
+          "citing_sentence": "Nowadays, AI techniques are used in medical analysis systems because these techniques have the ability to accurately analyze data, automatically find predictive information from big data, as well as extract unknown data [9, 10, 11, 12, 13, 14, 15, 16, 17, 18–19].",
+          "text": "Nowadays, AI techniques are used in medical analysis systems because these techniques have the ability to accurately analyze data, automatically find predictive information from big data, as well as extract unknown data [9, 10, 11, 12, 13, 14, 15, 16, 17, 18–19]. In medical systems, AI can detect the hidden patterns of medical data and can also provide diagnosis [20, 21, 22, 23, 24, 25, 26, 27–28]. AI includes many methods that can perform many tasks to serve many medical purposes. AI applications in medical systems such as resource demand analysis, disease diagnosis, pre-processing of non-informative featur..."
+        }
+      ],
+      "human_verified_category": "unwarned_background_mention"
+    },
+    {
+      "retracted_doi": "10.1007/s12652-019-01559-w",
+      "retracted_title": "Robust retinal blood vessel segmentation using convolutional neural network and support vector ",
+      "retracted_publisher": "Springer",
+      "retracted_year": 2022,
+      "citing_doi": "10.1186/s12880-024-01465-4",
+      "citing_year": 2024,
+      "years_after_retraction": 2,
+      "citing_venue": "BMC Medical Imaging",
+      "citing_field": "Medicine",
+      "citing_in_pubmed": true,
+      "citing_title": "CT coronary fractional flow reserve based on artificial intelligence using different software: a repeatability study",
+      "xml_source": "springer_oa_jats",
+      "match_mode": "exact_doi",
+      "matched_rids": [
+        "CR20"
+      ],
+      "matched_ref_text": "20.BalasubramanianKAnanthamoorthyNPRobust retinal blood vessel segmentation using convolutional neural network and support vector machineJ Ambient Intell Humaniz Comput201910.1007/s12652-019-01559-w",
+      "ref_prints_retracted_label": false,
+      "in_table": false,
+      "retraction_cue_present": false,
+      "category": "unwarned_background_mention",
+      "contexts": [
+        {
+          "section": "Discussion",
+          "in_table": false,
+          "table_caption": "",
+          "citing_sentence": "Artificial intelligence (AI) and machine learning (ML) are widely used in various fields and improve robustness and generalization capability through varioustechniques [19, 20, 21, 22–23].",
+          "text": "Artificial intelligence (AI) and machine learning (ML) are widely used in various fields and improve robustness and generalization capability through varioustechniques [19, 20, 21, 22–23]. CT-FFR utilizes a multi-layer neural network framework to construct a coronary artery database based on the anatomical structure and hydrodynamics of the coronary artery tree. It has shown benefits in terms of processing speed and greatly enhanced work productivity. CT-FFR showed comparable diagnostic efficacy to invasive FFR. It greatly enhanced th..."
+        }
+      ],
+      "human_verified_category": "unwarned_background_mention"
+    },
+    {
+      "retracted_doi": "10.1007/s00521-018-3824-3",
+      "retracted_title": "Lung cancer prediction using higher-order recurrent neural network based on glowworm swarm opti",
+      "retracted_publisher": "Springer",
+      "retracted_year": 2022,
+      "citing_doi": "10.1038/s41598-024-53964-7",
+      "citing_year": 2024,
+      "years_after_retraction": 2,
+      "citing_venue": "Scientific Reports",
+      "citing_field": "Social Sciences",
+      "citing_in_pubmed": true,
+      "citing_title": "Physical education teaching mode assisted by artificial intelligence assistant under the guidance of high-order complex ",
+      "xml_source": "springer_oa_jats",
+      "match_mode": "exact_doi",
+      "matched_rids": [
+        "CR28"
+      ],
+      "matched_ref_text": "28.SelvanambiRNatarajanJKaruppiahMLung cancer prediction using higher-order recurrent neural network based on glowworm swarm optimizationNeural Comput. Appl.2020324373438610.1007/s00521-018-3824-3",
+      "ref_prints_retracted_label": false,
+      "in_table": false,
+      "retraction_cue_present": false,
+      "category": "unwarned_background_mention",
+      "contexts": [
+        {
+          "section": "Time series prediction framework based on high-order FCM",
+          "in_table": false,
+          "table_caption": "",
+          "citing_sentence": "Subsequently, the FCM’s training transforms into an optimization problem for the weight matrix28.",
+          "text": "...Fuzzy C-means clustering, also integral to the process of information granulation, typically facilitates the acquisition of core representations by concept nodes. Subsequently, the FCM’s training transforms into an optimization problem for the weight matrix28."
+        }
+      ],
+      "human_verified_category": "unwarned_background_mention"
+    },
+    {
+      "retracted_doi": "10.1007/s00521-018-3824-3",
+      "retracted_title": "Lung cancer prediction using higher-order recurrent neural network based on glowworm swarm opti",
+      "retracted_publisher": "Springer",
+      "retracted_year": 2022,
+      "citing_doi": "10.3390/cancers15143608",
+      "citing_year": 2023,
+      "years_after_retraction": 1,
+      "citing_venue": "Cancers",
+      "citing_field": "Computer Science",
+      "citing_in_pubmed": true,
+      "citing_title": "Deep Learning for Medical Image-Based Cancer Diagnosis",
+      "xml_source": "pmc_jats(10377683)",
+      "match_mode": "exact_doi",
+      "matched_rids": [
+        "B179-cancers-15-03608"
+      ],
+      "matched_ref_text": "179.SelvanambiR.NatarajanJ.KaruppiahM.IslamS.HassanM.M.FortinoG.Lung cancer prediction using higher-order recurrent neural network based on glowworm swarm optimizationNeural Comput. Appl.2020324373438610.1007/s00521-018-3824-3",
+      "ref_prints_retracted_label": false,
+      "in_table": false,
+      "retraction_cue_present": false,
+      "category": "unwarned_background_mention",
+      "contexts": [
+        {
+          "section": "3.1.5. Recurrent Neural Network",
+          "in_table": false,
+          "table_caption": "",
+          "citing_sentence": "In the field of medical images, an RNN is used to assist in cancer classification and assessment [174,175,176,177], prediction [178,179], and clinical data modeling [180].",
+          "text": "...n, and links cyclic units in a chain. RNN is suitable for dealing with timing-related issues such as video, voice, and text. In the field of medical images, an RNN is used to assist in cancer classification and assessment [174,175,176,177], prediction [178,179], and clinical data modeling [180]. In order to achieve better accuracy, RNNs are often combined with other networks (such as convolutional cyclic neural network [177,181], convolutional grid neural network [182], hybrid method of the recurrent neural network and graph neural network (RGNN) [183], and wavelet recurrent neural network [184]), or the internal stru..."
+        }
+      ],
+      "human_verified_category": "unwarned_background_mention"
+    },
+    {
+      "retracted_doi": "10.1007/s00521-018-3824-3",
+      "retracted_title": "Lung cancer prediction using higher-order recurrent neural network based on glowworm swarm opti",
+      "retracted_publisher": "Springer",
+      "retracted_year": 2022,
+      "citing_doi": "10.1177/15330338241301297",
+      "citing_year": 2024,
+      "years_after_retraction": 2,
+      "citing_venue": "Technology in Cancer Research & Treatment",
+      "citing_field": "Computer Science",
+      "citing_in_pubmed": true,
+      "citing_title": "A Hybrid 2D Gaussian Filter and Deep Learning Approach with Visualization of Class Activation for Automatic Lung and Col",
+      "xml_source": "pmc_jats(11618900)",
+      "match_mode": "exact_doi",
+      "matched_rids": [
+        "bibr12-15330338241301297"
+      ],
+      "matched_ref_text": "12SelvanambiRNatarajanJKaruppiahMIslamSHHassanMMFortinoG. Lung cancer prediction using higher-order recurrent neural network based on glowworm swarm optimization. Neural Comput. Appl.2020;32(9):4373-4386. doi: 10.1007/s00521-018-3824-3",
+      "ref_prints_retracted_label": false,
+      "in_table": true,
+      "retraction_cue_present": false,
+      "category": "unwarned_comparison_table_or_benchmark",
+      "contexts": [
+        {
+          "section": "Introduction",
+          "in_table": false,
+          "table_caption": "",
+          "citing_sentence": "12 Naeem et al have successfully detected colon cancer using genomic signal processing approach considering the cancer to be a genetic disease.",
+          "text": "...suggested a new work in order to diagnose and predict the lung cancer thanks to the Recurrent Neural Network (RNN) with Levenberg–Marquardt and the glowworm swarm optimization technique. Their experimental result has achieved classification accuracy of 98%. 12 Naeem et al have successfully detected colon cancer using genomic signal processing approach considering the cancer to be a genetic disease. In the proposed study, KNN and SVM have been used to classify the statistical features which had been obtained from DNA sequences. 13"
+        },
+        {
+          "section": "Results",
+          "in_table": false,
+          "table_caption": "",
+          "citing_sentence": "12 Naeem et al made use of genomic signal processing to colon cancer diagnosis from DNA sequences and got an accuracy rate of 95%.",
+          "text": "...e neural network is not efficient for a learning algorithm. Selvanambi suggested using recurrent neural network (RNN) based on glowworm swarm optimization to diagnose lung cancer from benchmark dataset and no information was given on colon cancer diagnosis. 12 Naeem et al made use of genomic signal processing to colon cancer diagnosis from DNA sequences and got an accuracy rate of 95%. 13 In this study, lung cancer diagnosis was not investigated. Masud et al used CNN network approach to classify lung and colon cancer histopathological images using 25 000 images and achieved an overall accuracy of 96.33%. 14 One of the..."
+        },
+        {
+          "section": "Results",
+          "in_table": true,
+          "table_caption": "Table 10. The Comparison of the Proposed Method with the Recent Studies in the Literature.",
+          "citing_sentence": "12 | RNN | Lung Cancer | UCI repositories | 32 | 98",
+          "text": "[Table 10. The Comparison of the Proposed Method with the Recent Studies in the Literature.] ROW: 12 | RNN | Lung Cancer | UCI repositories | 32 | 98"
+        }
+      ],
+      "human_verified_category": "unwarned_comparison_table_or_benchmark"
+    },
+    {
+      "retracted_doi": "10.1007/s00521-018-3824-3",
+      "retracted_title": "Lung cancer prediction using higher-order recurrent neural network based on glowworm swarm opti",
+      "retracted_publisher": "Springer",
+      "retracted_year": 2022,
+      "citing_doi": "10.3390/biomedicines11030679",
+      "citing_year": 2023,
+      "years_after_retraction": 1,
+      "citing_venue": "Biomedicines",
+      "citing_field": "Computer Science",
+      "citing_in_pubmed": true,
+      "citing_title": "Multi-Process Remora Enhanced Hyperparameters of Convolutional Neural Network for Lung Cancer Prediction",
+      "xml_source": "pmc_jats(10045623)",
+      "match_mode": "exact_doi",
+      "matched_rids": [
+        "B4-biomedicines-11-00679"
+      ],
+      "matched_ref_text": "4.SelvanambiR.NatarajanJ.KaruppiahM.IslamS.H.HassanM.M.FortinoG.Lung cancer prediction using high-er-order recurrent neural network based on glowworm swarm optimizationNeural Comput. Appl.2020324373438610.1007/s00521-018-3824-3",
+      "ref_prints_retracted_label": false,
+      "in_table": false,
+      "retraction_cue_present": false,
+      "category": "unwarned_background_mention",
+      "contexts": [
+        {
+          "section": "1. Introduction",
+          "in_table": false,
+          "table_caption": "",
+          "citing_sentence": "In Indonesia, this cancer can be hierarchical in the third position among the ubiquitous cancers for the main portion, initiated in the MIoT middles [3,4,5].",
+          "text": "...in films [1,2]. Lung cancer is a unity of its severe cancers which leads to 1.61 million deaths per year. In Indonesia, this cancer can be hierarchical in the third position among the ubiquitous cancers for the main portion, initiated in the MIoT middles [3,4,5]. The survival rate is higher if the cancer is identified in the initial phases. The primary identification of lung cancer is not an easy assignment. Mostly, 80% of the affected roles are detected efficiently only at the propelled phase or center of cancer [6,7,8]."
+        }
+      ],
+      "human_verified_category": "unwarned_background_mention"
+    },
+    {
+      "retracted_doi": "10.1007/s12652-020-02071-2",
+      "retracted_title": "Classification of lung cancer stages with machine learning over big data healthcare framework",
+      "retracted_publisher": "Springer",
+      "retracted_year": 2022,
+      "citing_doi": "10.1371/journal.pone.0298527",
+      "citing_year": 2024,
+      "years_after_retraction": 2,
+      "citing_venue": "PLoS ONE",
+      "citing_field": "Computer Science",
+      "citing_in_pubmed": true,
+      "citing_title": "MENet: A Mitscherlich function based ensemble of CNN models to classify lung cancer using CT scans",
+      "xml_source": "pmc_jats(10927148)",
+      "match_mode": "exact_doi",
+      "matched_rids": [
+        "pone.0298527.ref002"
+      ],
+      "matched_ref_text": "2SujithaR, SeenivasagamV. Classification of lung cancer stages with machine learning over big data healthcare framework. Journal of Ambient Intelligence and Humanized Computing. 2021;12:5639–5649. doi: 10.1007/s12652-020-02071-2",
+      "ref_prints_retracted_label": false,
+      "in_table": false,
+      "retraction_cue_present": false,
+      "category": "unwarned_background_mention",
+      "contexts": [
+        {
+          "section": "Introduction",
+          "in_table": false,
+          "table_caption": "",
+          "citing_sentence": "Recent years have seen the publication of several study papers discussing the application of machine learning methods such as [2–4] for early detection of lung cancer.",
+          "text": "...s. CAD systems can increase diagnostic precision and decrease the likelihood of human mistakes by automating the diagnosis process. Recent years have seen the publication of several study papers discussing the application of machine learning methods such as [2–4] for early detection of lung cancer. These techniques generally involve using a collection of the particular modalities of medical images to teach a machine learning algorithm and derive useful features that can be used for identifying the presence or absence of lung cancer, or the severity of the same. Over the last few decades, Convolutional Neural Networks..."
+        }
+      ],
+      "human_verified_category": "unwarned_background_mention"
+    },
+    {
+      "retracted_doi": "10.1007/s00521-019-04041-y",
+      "retracted_title": "Classification of stroke disease using machine learning algorithms",
+      "retracted_publisher": "Springer",
+      "retracted_year": 2024,
+      "citing_doi": "10.1186/s12938-025-01430-4",
+      "citing_year": 2025,
+      "years_after_retraction": 1,
+      "citing_venue": "BioMedical Engineering OnLine",
+      "citing_field": "Health Professions",
+      "citing_in_pubmed": true,
+      "citing_title": "A review of machine learning applications in heart health",
+      "xml_source": "springer_oa_jats",
+      "match_mode": "exact_doi",
+      "matched_rids": [
+        "CR23"
+      ],
+      "matched_ref_text": "23.GovindarajanPSoundarapandianRKGandomiAPatanRJayaramanPManikandanRClassification of stroke disease using machine learning algorithmsNeural Comput Appl201910.1007/s00521-019-04041-y",
+      "ref_prints_retracted_label": false,
+      "in_table": false,
+      "retraction_cue_present": false,
+      "category": "unwarned_background_mention",
+      "contexts": [
+        {
+          "section": "Classification of stroke disease using machine learning algorithms (2019)",
+          "in_table": false,
+          "table_caption": "",
+          "citing_sentence": "[23] was to classify the type of stroke a patient is having using machine learning.",
+          "text": "The objective of the experiment conducted by Govindarajan et al. [23] was to classify the type of stroke a patient is having using machine learning. The researchers used data mining techniques, such as base-form generator and novel stemmer, to extract patient data from the case sheets. The case sheets from Sugam Multispeciality Hospital, India, included patients between the ages of 35 and 90, with a total of 22 different stroke c..."
+        },
+        {
+          "section": "Discussion",
+          "in_table": false,
+          "table_caption": "",
+          "citing_sentence": "[23] used natural language processing paired with case sheets to extract information to use as input for models, such as Neural Networks.",
+          "text": "Govindarajan et al. [23] used natural language processing paired with case sheets to extract information to use as input for models, such as Neural Networks. This idea could make it much easier for researchers to gather data in the future, though future studies may extend this work by incorporating different types of NLP methods. Tozlu et al. [58] used data from patients in therapy for..."
+        }
+      ],
+      "human_verified_category": "unwarned_background_mention"
+    },
+    {
+      "retracted_doi": "10.1007/s00521-019-04041-y",
+      "retracted_title": "Classification of stroke disease using machine learning algorithms",
+      "retracted_publisher": "Springer",
+      "retracted_year": 2024,
+      "citing_doi": "10.3389/fneur.2025.1668420",
+      "citing_year": 2025,
+      "years_after_retraction": 1,
+      "citing_venue": "Frontiers in Neurology",
+      "citing_field": "Health Professions",
+      "citing_in_pubmed": true,
+      "citing_title": "Evaluating machine learning models for stroke prediction based on clinical variables",
+      "xml_source": "pmc_jats(12463612)",
+      "match_mode": "exact_doi",
+      "matched_rids": [
+        "ref144"
+      ],
+      "matched_ref_text": "144.GovindarajanPSoundarapandianRKGandomiAHPatanRJayaramanPManikandanR. Retracted article: classification of stroke disease using machine learning algorithms. Neural Comput & Applic. (2020) 32:817–28. doi: 10.1007/s00521-019-04041-y",
+      "ref_prints_retracted_label": true,
+      "in_table": false,
+      "retraction_cue_present": false,
+      "category": "unwarned_substantive_method_or_metric",
+      "contexts": [
+        {
+          "section": "Recent contributions",
+          "in_table": false,
+          "table_caption": "",
+          "citing_sentence": "In (144), data from Sugam Multispecialty Hospital, India, showed that ensemble methods and support vector machines provided 91% accuracy, while artificial neural networks trained with stochastic gradient descent exceeded 95%.",
+          "text": "...nd that a boosting model with decision trees achieved the highest recall (99.94%), and Random Forest delivered the best precision (97.33%). The widely used Kaggle stroke dataset was employed in (138) who achieved 82% accuracy using various classifiers. In (144), data from Sugam Multispecialty Hospital, India, showed that ensemble methods and support vector machines provided 91% accuracy, while artificial neural networks trained with stochastic gradient descent exceeded 95%. An EHR-based analysis in Nwosu et al. (145) evaluated neural networks, decision trees, and Random Forests, with accuracies of 75.02, 74.31, and 74..."
+        }
+      ],
+      "human_verified_category": "unwarned_substantive_method_or_metric"
+    },
+    {
+      "retracted_doi": "10.1007/s00521-019-04041-y",
+      "retracted_title": "Classification of stroke disease using machine learning algorithms",
+      "retracted_publisher": "Springer",
+      "retracted_year": 2024,
+      "citing_doi": "10.1002/hsr2.70799",
+      "citing_year": 2025,
+      "years_after_retraction": 1,
+      "citing_venue": "Health Science Reports",
+      "citing_field": "Health Professions",
+      "citing_in_pubmed": true,
+      "citing_title": "Optimizing Stroke Risk Prediction: A Primary Dataset‐Driven Ensemble Classifier With Explainable Artificial Intelligence",
+      "xml_source": "pmc_jats(12052519)",
+      "match_mode": "exact_title_prefix",
+      "matched_rids": [
+        "hsr270799-bib-0035"
+      ],
+      "matched_ref_text": "35P.Govindarajan, R. K.Soundarapandian, A. H.Gandomi, R.Patan, P.Jayaraman, and R.Manikandan, “Retracted Article: Classification of Stroke Disease Using Machine Learning Algorithms,” Neural Computing and Applications32, no. 3 (2020): 817–828.",
+      "ref_prints_retracted_label": true,
+      "in_table": true,
+      "retraction_cue_present": false,
+      "category": "unwarned_comparison_table_or_benchmark",
+      "contexts": [
+        {
+          "section": "Discussions",
+          "in_table": true,
+          "table_caption": "Table 7 Comparison between existing research with our proposed study.",
+          "citing_sentence": "[35] | ANN | × | × | × | 95.3 | ×",
+          "text": "[Table 7 Comparison between existing research with our proposed study.] ROW: [35] | ANN | × | × | × | 95.3 | ×"
+        }
+      ],
+      "human_verified_category": "unwarned_comparison_table_or_benchmark"
+    },
+    {
+      "retracted_doi": "10.1007/s00521-019-04041-y",
+      "retracted_title": "Classification of stroke disease using machine learning algorithms",
+      "retracted_publisher": "Springer",
+      "retracted_year": 2024,
+      "citing_doi": "10.1002/hsr2.71419",
+      "citing_year": 2025,
+      "years_after_retraction": 1,
+      "citing_venue": "Health Science Reports",
+      "citing_field": "Health Professions",
+      "citing_in_pubmed": true,
+      "citing_title": "Prediction and Classification the Risk of Stroke Patients Using Machine Learning Techniques: A Retrospective Cross‐Secti",
+      "xml_source": "pmc_jats(12559919)",
+      "match_mode": "exact_title_prefix",
+      "matched_rids": [
+        "hsr271419-bib-0022"
+      ],
+      "matched_ref_text": "22P.Govindarajan, R. K.Soundarapandian, A. H.Gandomi, et al. Classification of Stroke Disease Using Machine Learning Algorithms. 2020;32:817–828.",
+      "ref_prints_retracted_label": false,
+      "in_table": false,
+      "retraction_cue_present": false,
+      "category": "unwarned_background_mention",
+      "contexts": [
+        {
+          "section": "Introduction",
+          "in_table": false,
+          "table_caption": "",
+          "citing_sentence": "One way to reduce the cost of bed occupancy and identify individuals at risk is to develop a classification system, a crucial aspect of clinical medicine that aids in diagnosing and treating high‐risk patients [22].",
+          "text": "...lower the incidence of this disease [20, 21]. One way to reduce the cost of bed occupancy and identify individuals at risk is to develop a classification system, a crucial aspect of clinical medicine that aids in diagnosing and treating high‐risk patients [22]. In the last 15 years, several classification schemes have been proposed to assess stroke risk, but they have shown limited predictive value [23]. Peeters et al. stress the importance of having risk classification models [24]. However, current risk prediction models face several limitations. First, stroke is a multifactorial disease with complex interactions be..."
+        },
+        {
+          "section": "Discussion",
+          "in_table": false,
+          "table_caption": "",
+          "citing_sentence": "Govindarajan et al., In a study aimed at providing a stroke predictive model using machine learning classification methods, using three decision tree, Naive Bayes, and Neural Network algorithms, reported that the Neural Network algorithm performed the best performance [22].",
+          "text": "...et al., In a study aimed at providing a stroke predictive model using machine learning classification methods, using three decision tree, Naive Bayes, and Neural Network algorithms, reported that the Neural Network algorithm performed the best performance [22]. In this regard, the study by Amini et al. with the aim of predicting and controlling of stroke by machine learning techniques, using two decision‐tree C4.5 and K nearest neighbor, reported that C4.5 Decision Tree algorithm with 95.42 percent accuracy was slightly better than the K‐Neighbor algorithm with an accuracy of 94.18%, which is consistent with our stud..."
+        }
+      ],
+      "human_verified_category": "unwarned_background_mention"
+    },
+    {
+      "retracted_doi": "10.1155/2022/9809932",
+      "retracted_title": "Empirical Method for Thyroid Disease Classification Using a Machine Learning Approach",
+      "retracted_publisher": "Wiley",
+      "retracted_year": 2024,
+      "citing_doi": "10.1038/s41598-025-93718-7",
+      "citing_year": 2025,
+      "years_after_retraction": 1,
+      "citing_venue": "Scientific Reports",
+      "citing_field": "Computer Science",
+      "citing_in_pubmed": true,
+      "citing_title": "Artificial intelligence based classification and prediction of medical imaging using a novel framework of inverted and s",
+      "xml_source": "springer_oa_jats",
+      "match_mode": "exact_doi",
+      "matched_rids": [
+        "CR4"
+      ],
+      "matched_ref_text": "4.AlyasTHamidMAlissaKFaizTTabassumNAhmadAEmpirical method for thyroid disease classification using a machine learning approachBioMed Res. Int.20222022980993235711517919762910.1155/2022/9809932",
+      "ref_prints_retracted_label": false,
+      "in_table": false,
+      "retraction_cue_present": false,
+      "category": "unwarned_background_mention",
+      "contexts": [
+        {
+          "section": "Introduction",
+          "in_table": false,
+          "table_caption": "",
+          "citing_sentence": "The field of study in medical image processing that is becoming more popular every day is deep learning (DL)4.",
+          "text": "...ondition for understanding computer vision-related medical image analysis is knowledge about deep learning techniques and artificial neural networks3. The field of study in medical image processing that is becoming more popular every day is deep learning (DL)4. DL is used extensively in medical imaging to determine the presence or absence of disease and classify the disease stage and type5."
+        }
+      ],
+      "human_verified_category": "unwarned_background_mention"
+    },
+    {
+      "retracted_doi": "10.1155/2022/9809932",
+      "retracted_title": "Empirical Method for Thyroid Disease Classification Using a Machine Learning Approach",
+      "retracted_publisher": "Wiley",
+      "retracted_year": 2024,
+      "citing_doi": "10.1038/s41598-025-93226-8",
+      "citing_year": 2025,
+      "years_after_retraction": 1,
+      "citing_venue": "Scientific Reports",
+      "citing_field": "Medicine",
+      "citing_in_pubmed": true,
+      "citing_title": "ELTIRADS framework for thyroid nodule classification integrating elastography, TIRADS, and radiomics with interpretable ",
+      "xml_source": "springer_oa_jats",
+      "match_mode": "exact_doi",
+      "matched_rids": [
+        "CR26"
+      ],
+      "matched_ref_text": "26.AlyasTHamidMAlissaKFaizTTabassumNAhmadAEmpirical Method for Thyroid Disease Classification Using a Machine Learning ApproachBioMed Research International20222022980993210.1155/2022/9809932357115179197629",
+      "ref_prints_retracted_label": false,
+      "in_table": false,
+      "retraction_cue_present": false,
+      "category": "unwarned_substantive_method_or_metric",
+      "contexts": [
+        {
+          "section": "Introduction",
+          "in_table": false,
+          "table_caption": "",
+          "citing_sentence": "A comparative analysis of various ML algorithms for thyroid disease classification found that the random forest algorithm yielded the highest accuracy and specificity26.",
+          "text": "...ticularly random forest algorithms, outperformed human judgment in predicting malignancy25. A comparative analysis of various ML algorithms for thyroid disease classification found that the random forest algorithm yielded the highest accuracy and specificity26. Zhang et al. proposed reducing subjectivity in thyroid nodule diagnosis by extracting geometric and morphological features from an ultrasound thyroid nodule image database using ML27. Another study developed a ML-based diagnostic model for thyroid nodules, showing that a random forest algorithm outperformed radiologists’ diagnoses based on both conventional ult..."
+        }
+      ],
+      "human_verified_category": "unwarned_substantive_method_or_metric"
+    },
+    {
+      "retracted_doi": "10.1155/2022/9809932",
+      "retracted_title": "Empirical Method for Thyroid Disease Classification Using a Machine Learning Approach",
+      "retracted_publisher": "Wiley",
+      "retracted_year": 2024,
+      "citing_doi": "10.1038/s41598-026-65386-8",
+      "citing_year": 2026,
+      "years_after_retraction": 2,
+      "citing_venue": "Scientific Reports",
+      "citing_field": "Computer Science",
+      "citing_in_pubmed": false,
+      "citing_title": "EvoX-Boost: a hybrid evolutionary GPU-XGBoost framework for multiclass thyroid disease classification",
+      "xml_source": "springer_oa_jats",
+      "match_mode": "exact_doi",
+      "matched_rids": [
+        "CR7"
+      ],
+      "matched_ref_text": "7.Alyas, T. et al. Empirical method for thyroid disease classification. BioMed Res. Int. 2022, https://doi.org/10.1155/2022/9809932 (2022).",
+      "ref_prints_retracted_label": false,
+      "in_table": false,
+      "retraction_cue_present": false,
+      "category": "unwarned_background_mention",
+      "contexts": [
+        {
+          "section": "Introduction",
+          "in_table": false,
+          "table_caption": "",
+          "citing_sentence": "Considering that machine learning (ML) can describe complex, multivariate patterns, it has been leveraged as a very effective tool for thyroid disease prediction7,8.",
+          "text": "...ata but also turning thyroid diagnosis into an EMR-like, high dimensional analysis problem4, 5–6. Considering that machine learning (ML) can describe complex, multivariate patterns, it has been leveraged as a very effective tool for thyroid disease prediction7,8. Recent studies further demonstrate its effectiveness across diverse clinical settings9, 10, 11–12. Because of their power to handle various data types, missing values, and nonlinear interactions that are typical of medical data, treeboosting models, especially XGBoost, have been proven very effective in medical classification tasks13, 14–15. How hyperparamete..."
+        },
+        {
+          "section": "Related work",
+          "in_table": false,
+          "table_caption": "",
+          "citing_sentence": "Rule-based models, as are traditional machine learning classifiers such as Decision Trees, Naïve Bayes, KNN, and SVM were applied in Earlier research mainly based on some of the studies by Alyas et al.7, Jha et al.32, and Chaganti et al.8, along with the earlier studies33,34.",
+          "text": "...ethodologies, healthcare analytics, and computing powers. Rule-based models, as are traditional machine learning classifiers such as Decision Trees, Naïve Bayes, KNN, and SVM were applied in Earlier research mainly based on some of the studies by Alyas et al.7, Jha et al.32, and Chaganti et al.8, along with the earlier studies33,34. These models showed good performance on small and clear datasets but they have difficulty to be applied on real-world data of thyroid diseases with diverse kinds of features, missing attributes, imbalanced classes, and non-linear relations among biomedical features. Additionally, their rig..."
+        }
+      ],
+      "human_verified_category": "unwarned_background_mention"
+    },
+    {
+      "retracted_doi": "10.1155/2022/9809932",
+      "retracted_title": "Empirical Method for Thyroid Disease Classification Using a Machine Learning Approach",
+      "retracted_publisher": "Wiley",
+      "retracted_year": 2024,
+      "citing_doi": "10.1186/s40537-025-01178-7",
+      "citing_year": 2025,
+      "years_after_retraction": 1,
+      "citing_venue": "Journal Of Big Data",
+      "citing_field": "Energy",
+      "citing_in_pubmed": false,
+      "citing_title": "Comprehensive review of artificial intelligence applications in renewable energy systems: current implementations and em",
+      "xml_source": "springer_oa_jats",
+      "match_mode": "exact_doi",
+      "matched_rids": [
+        "CR201",
+        "CR204"
+      ],
+      "matched_ref_text": "201.AlyasTHamidMAlissaKFaizTTabassumNAhmadAEmpirical method for thyroid disease classification using a machine learning approachBiomed Res Int20222022980993210.1155/2022/9809932",
+      "ref_prints_retracted_label": false,
+      "in_table": false,
+      "retraction_cue_present": false,
+      "category": "unwarned_background_mention",
+      "contexts": [
+        {
+          "section": "Evolution of AI in energy systems",
+          "in_table": false,
+          "table_caption": "",
+          "citing_sentence": "Initially, energy systems relied on traditional methods of control and optimization, which were largely rule-based and often lacked the flexibility needed to handle the growing complexities of modern energy grids [201]. At the same time, expert systems were deployed to assist in fault diagnosis [203] and decision-making processes related to energy management [204].",
+          "text": "...ed for sustainable energy solutions [200]. Initially, energy systems relied on traditional methods of control and optimization, which were largely rule-based and often lacked the flexibility needed to handle the growing complexities of modern energy grids [201]. However, as the demand for more efficient, sustainable, and reliable energy sources has increased, AI has emerged as a transformative tool, enabling the energy sector to address these challenges. The application of AI in energy systems began in the 1980s and 1990s, primarily in the form of expert systems and neural networks. These early AI technologies were us..."
+        }
+      ],
+      "human_verified_category": "unwarned_background_mention"
+    },
+    {
+      "retracted_doi": "10.1007/s10617-018-9205-4",
+      "retracted_title": "A novel Gini index decision tree data mining method with neural network classifiers for predict",
+      "retracted_publisher": "Springer",
+      "retracted_year": 2022,
+      "citing_doi": "10.1007/s11069-025-07185-4",
+      "citing_year": 2025,
+      "years_after_retraction": 3,
+      "citing_venue": "Natural Hazards",
+      "citing_field": "Engineering",
+      "citing_in_pubmed": false,
+      "citing_title": "Assessment of the seismic vulnerability in an urban area with the integration of machine learning methods and GIS",
+      "xml_source": "springer_oa_jats",
+      "match_mode": "exact_doi",
+      "matched_rids": [
+        "CR69"
+      ],
+      "matched_ref_text": "MathanKKumarPMPanchatcharamPManogaranGVaradharajanRRETRACTED ARTICLE: a novel Gini index decision tree data mining method with neural network classifiers for prediction of heart diseaseDes Autom Embed Syst20182222524210.1007/s10617-018-9205-4",
+      "ref_prints_retracted_label": true,
+      "in_table": false,
+      "retraction_cue_present": false,
+      "category": "unwarned_background_mention",
+      "contexts": [
+        {
+          "section": "Decision trees",
+          "in_table": false,
+          "table_caption": "",
+          "citing_sentence": "69; Tayefi et al.",
+          "text": "...d decisions starting from the root node (Correa Bahnsen et al. 24; Hehn et al. 44; Kamiński et al. 56). The decision tree can be used to identify important features in the dataset. Thus, it creates new features for data mining (Chen et al. 21; Mathan et al. 69; Tayefi et al. 97)."
+        }
+      ],
+      "human_verified_category": "unwarned_background_mention"
+    },
+    {
+      "retracted_doi": "10.1007/s10617-018-9205-4",
+      "retracted_title": "A novel Gini index decision tree data mining method with neural network classifiers for predict",
+      "retracted_publisher": "Springer",
+      "retracted_year": 2022,
+      "citing_doi": "10.1186/s13677-023-00482-y",
+      "citing_year": 2023,
+      "years_after_retraction": 1,
+      "citing_venue": "Journal of Cloud Computing Advances Systems and Applications",
+      "citing_field": "Computer Science",
+      "citing_in_pubmed": false,
+      "citing_title": "Hyperparameter optimization method based on dynamic Bayesian with sliding balance mechanism in neural network for cloud ",
+      "xml_source": "springer_oa_jats",
+      "match_mode": "exact_doi",
+      "matched_rids": [
+        "CR26"
+      ],
+      "matched_ref_text": "26.MathanKKumarPMPanchatcharamPA novel gini index decision tree data mining method with neural network classifiers for prediction of heart diseaseDes Autom Embed Syst201822322524210.1007/s10617-018-9205-4",
+      "ref_prints_retracted_label": false,
+      "in_table": false,
+      "retraction_cue_present": false,
+      "category": "unwarned_background_mention",
+      "contexts": [
+        {
+          "section": "Random forest surrogate model",
+          "in_table": false,
+          "table_caption": "",
+          "citing_sentence": "A random forest consists of multiple CART decision trees [26], each of which is a tree-like weak classifier based on supervised learning.",
+          "text": "Random forest is a branch of the decision forest algorithm [25], which has the advantages of concise form and less prone to over-fitting. A random forest consists of multiple CART decision trees [26], each of which is a tree-like weak classifier based on supervised learning. The data to be classified enters from the root node, traverses different child nodes according to the division rules, and ends at the leaf node with an output of category or prediction value."
+        }
+      ],
+      "human_verified_category": "unwarned_background_mention"
+    },
+    {
+      "retracted_doi": "10.1155/2022/1755460",
+      "retracted_title": "Lung Cancer Classification and Prediction Using Machine Learning and Image Processing",
+      "retracted_publisher": "Hindawi",
+      "retracted_year": 2024,
+      "citing_doi": "10.1038/s41598-025-07322-w",
+      "citing_year": 2025,
+      "years_after_retraction": 1,
+      "citing_venue": "Scientific Reports",
+      "citing_field": "Computer Science",
+      "citing_in_pubmed": true,
+      "citing_title": "Enriched lung cancer classification approach using an optimized hybrid deep learning approach",
+      "xml_source": "springer_oa_jats",
+      "match_mode": "exact_doi",
+      "matched_rids": [
+        "CR28"
+      ],
+      "matched_ref_text": "28.NageswaranS[Retracted] lung cancer classification and prediction using machine learning and image processingBiomed. Res. Int.202220221175546010.1155/2022/1755460360464549424001",
+      "ref_prints_retracted_label": true,
+      "in_table": false,
+      "retraction_cue_present": false,
+      "category": "unwarned_background_mention",
+      "contexts": [
+        {
+          "section": "Related works",
+          "in_table": false,
+          "table_caption": "",
+          "citing_sentence": "Nageswaran et al.28 proposed a hybrid approach using image processing to extract features and machine learning to classify in lung cancer prediction.",
+          "text": "Nageswaran et al.28 proposed a hybrid approach using image processing to extract features and machine learning to classify in lung cancer prediction. Although the authors initially published 92.8% accuracy and 90.5% recall, the article was subsequently retracted on data integrity concerns, making the presented performance measures unsuitable for scientific purposes."
+        }
+      ],
+      "human_verified_category": "retraction_aware_or_critical",
+      "human_audit_note": "Retraction warning appears in Sentence 2 of the extracted paragraph (explicitly calls metrics unsuitable due to data integrity retraction)."
+    },
+    {
+      "retracted_doi": "10.1155/2022/1755460",
+      "retracted_title": "Lung Cancer Classification and Prediction Using Machine Learning and Image Processing",
+      "retracted_publisher": "Hindawi",
+      "retracted_year": 2024,
+      "citing_doi": "10.1038/s41598-026-72821-3",
+      "citing_year": 2026,
+      "years_after_retraction": 2,
+      "citing_venue": "Scientific Reports",
+      "citing_field": "Computer Science",
+      "citing_in_pubmed": false,
+      "citing_title": "ICNN-Bi-LSTM framework for lung cancer classification in CT imaging with statistical and texture pattern extractors",
+      "xml_source": "springer_oa_jats",
+      "match_mode": "exact_doi",
+      "matched_rids": [
+        "CR41"
+      ],
+      "matched_ref_text": "41.NageswaranSArunkumarGBishtAKMewadaSKumarJSJawarnehMAsensoE[Retracted] lung cancer classification and prediction using machine learning and image processingBiomed. Res. Int.202220221175546010.1155/2022/1755460360464549424001",
+      "ref_prints_retracted_label": true,
+      "in_table": true,
+      "retraction_cue_present": false,
+      "category": "unwarned_comparison_table_or_benchmark",
+      "contexts": [
+        {
+          "section": "Simulation procedure",
+          "in_table": false,
+          "table_caption": "",
+          "citing_sentence": "The performance of the proposed LCC using improved CNN and Bi-LSTM was proven over existing methods like Bi-LSTM, CNN, DMO, DCNN, DBN, SVM + NN40 and K-means41, Hybrid AI32, and C-Swin33.",
+          "text": "...tation and the corresponding performance metrics were computed under the same experimental settings. The performance of the proposed LCC using improved CNN and Bi-LSTM was proven over existing methods like Bi-LSTM, CNN, DMO, DCNN, DBN, SVM + NN40 and K-means41, Hybrid AI32, and C-Swin33. Moreover, an ablation study was done to depict the efficacy of the adopted improvisations."
+        },
+        {
+          "section": "Performance analysis",
+          "in_table": false,
+          "table_caption": "",
+          "citing_sentence": "The performance of the developed HC (Imp CNN + Bi-LSTM) model is compared with Bi-LSTM, CNN, DMO, DCNN, DBN, SVM + NN40, K-means41, Hybrid AI32, and C-Swin33 using different performance measures, as shown in Figs.",
+          "text": "The performance of the developed HC (Imp CNN + Bi-LSTM) model is compared with Bi-LSTM, CNN, DMO, DCNN, DBN, SVM + NN40, K-means41, Hybrid AI32, and C-Swin33 using different performance measures, as shown in Figs. 5, 6, and 7. From Fig. 5, the proposed Imp CNN + Bi-LSTM achieves higher precision, accuracy, sensitivity, and specificity across the evaluated training data percentages than the existing methods. The Hybrid AI model32, which combines handcrafted GLCM and SIFT features with deep f..."
+        },
+        {
+          "section": "Statistical significance analysis",
+          "in_table": true,
+          "table_caption": "Table 11 Statistical significance analysis of HC (Imp CNN + Bi-LSTM) compared with existing models using paired T-test, Wilcoxon signed-rank test, and Friedman test.",
+          "citing_sentence": "SVM + NN41 | 0.031 | 0.030 | 0.030",
+          "text": "[Table 11 Statistical significance analysis of HC (Imp CNN + Bi-LSTM) compared with existing models using paired T-test, Wilcoxon signed-rank test, and Friedman test.] ROW: SVM + NN41 | 0.031 | 0.030 | 0.030"
+        }
+      ],
+      "human_verified_category": "unwarned_comparison_table_or_benchmark"
+    },
+    {
+      "retracted_doi": "10.1155/2022/1755460",
+      "retracted_title": "Lung Cancer Classification and Prediction Using Machine Learning and Image Processing",
+      "retracted_publisher": "Hindawi",
+      "retracted_year": 2024,
+      "citing_doi": "10.2174/0115734056348824241224100809",
+      "citing_year": 2025,
+      "years_after_retraction": 1,
+      "citing_venue": "Current Medical Imaging Formerly Current Medical Imaging Reviews",
+      "citing_field": "Computer Science",
+      "citing_in_pubmed": true,
+      "citing_title": "SVMVGGNet-16: A Novel Machine and Deep Learning Based Approaches for Lung Cancer Detection using Combined SVM and VGGNet",
+      "xml_source": "pmc_jats(12813548)",
+      "match_mode": "exact_doi",
+      "matched_rids": [
+        "r77"
+      ],
+      "matched_ref_text": "77NageswaranS.ArunkumarG.BishtA.K.MewadaS.KumarJ.N.V.R.S.JawarnehM.AsensoE.Lung cancer classification and prediction using machine learning and image processing.BioMed Res. Int.202220221810.1155/2022/175546036046454PMC9424001",
+      "ref_prints_retracted_label": false,
+      "in_table": false,
+      "retraction_cue_present": false,
+      "category": "unwarned_substantive_method_or_metric",
+      "contexts": [
+        {
+          "section": "Extraction of Geometric Parameters",
+          "in_table": false,
+          "table_caption": "",
+          "citing_sentence": "The area of segmented tumor regions is determined following the same procedure [77], which provides insights into tumor size. The perimeter of tumor regions is quantified to characterize their shape [77]. The eccentricity is computed to ascertain the elongation of tumors [77]. The compactness of the gauge tumor is also calculated following the same procedure [77], indicating proximity to a circular form. The circularity of the tumor was evaluated for geometric classification [77].",
+          "text": "The area of segmented tumor regions is determined following the same procedure [77], which provides insights into tumor size. The perimeter of tumor regions is quantified to characterize their shape [77]. The eccentricity is computed to ascertain the elongation of tumors [77]. The compactness of the gauge tumor is also calculated following the same procedure [77], indicating proximity to a circular..."
+        }
+      ],
+      "human_verified_category": "unwarned_substantive_method_or_metric"
+    },
+    {
+      "retracted_doi": "10.1155/2021/6141470",
+      "retracted_title": "Comparative Analysis for Prediction of Kidney Disease Using Intelligent Machine Learning Method",
+      "retracted_publisher": "Hindawi",
+      "retracted_year": 2023,
+      "citing_doi": "10.1016/j.jpi.2024.100371",
+      "citing_year": 2024,
+      "years_after_retraction": 1,
+      "citing_venue": "Journal of Pathology Informatics",
+      "citing_field": "Health Professions",
+      "citing_in_pubmed": true,
+      "citing_title": "ML-CKDP: Machine learning-based chronic kidney disease prediction with smart web application",
+      "xml_source": "pmc_jats(10950726)",
+      "match_mode": "exact_doi",
+      "matched_rids": [
+        "bb0010",
+        "bb0015"
+      ],
+      "matched_ref_text": "2IfrazG.M.Comparative analysis for prediction of kidney disease using intelligent machine learning methodsComputat Math Methods Med2021202111010.1155/2021/6141470PMC866450834899968",
+      "ref_prints_retracted_label": false,
+      "in_table": false,
+      "retraction_cue_present": false,
+      "category": "unwarned_substantive_method_or_metric",
+      "contexts": [
+        {
+          "section": "Introduction",
+          "in_table": false,
+          "table_caption": "",
+          "citing_sentence": "An alarming escalation in CKD-related deaths was highlighted by a comprehensive report covering the years 1990–2013, which documented a 90% increase in fatalities, thus ranking CKD as the 13th leading cause of death globally.1 This trend was further underscored by the Global Burden of Disease Study in 2010, which saw CKD rise from the 27th to the 18th position in terms of mortality.2 The global burden of CKD is staggering, with over 500 million individuals affected, and the disease exerts a disproportionate impact on developing regions, particu",
+          "text": "...umented a 90% increase in fatalities, thus ranking CKD as the 13th leading cause of death globally.1 This trend was further underscored by the Global Burden of Disease Study in 2010, which saw CKD rise from the 27th to the 18th position in terms of mortality.2 The global burden of CKD is staggering, with over 500 million individuals affected, and the disease exerts a disproportionate impact on developing regions, particularly South Asia and sub-Saharan Africa. Indeed, low- and middle-income countries are disproportionately affected, accounting for 387.5 million cases in contrast to the 110 million reported in high-inc..."
+        }
+      ],
+      "human_verified_category": "unwarned_background_mention",
+      "human_audit_note": "Numeric 90% figure in extracted context belongs to adjacent ref [1], not retracted ref [2]; conservatively reclassified as background mention."
+    },
+    {
+      "retracted_doi": "10.1155/2021/6141470",
+      "retracted_title": "Comparative Analysis for Prediction of Kidney Disease Using Intelligent Machine Learning Method",
+      "retracted_publisher": "Hindawi",
+      "retracted_year": 2023,
+      "citing_doi": "10.1080/0886022x.2024.2435483",
+      "citing_year": 2024,
+      "years_after_retraction": 1,
+      "citing_venue": "Renal Failure",
+      "citing_field": "Medicine",
+      "citing_in_pubmed": true,
+      "citing_title": "Artificial intelligence in predicting chronic kidney disease prognosis. A systematic review and meta-analysis",
+      "xml_source": "pmc_jats(11636155)",
+      "match_mode": "exact_doi",
+      "matched_rids": [
+        "CIT0068"
+      ],
+      "matched_ref_text": "68IfrazGM, RashidMH, TazinT, et al.Comparative analysis for prediction of kidney disease using intelligent machine learning methods. Comput Math Methods Med. 2021;2021(1):6141470. doi: 10.1155/2021/6141470.34899968PMC8664508",
+      "ref_prints_retracted_label": false,
+      "in_table": false,
+      "retraction_cue_present": false,
+      "category": "unwarned_substantive_method_or_metric",
+      "contexts": [
+        {
+          "section": "Discussion",
+          "in_table": false,
+          "table_caption": "",
+          "citing_sentence": "Likewise, the LR model was found to be the most accurate with a 97% accuracy compared to AI-based models like DT and KNN [68].",
+          "text": "...arkable R-score (coefficient of determination) of 0.95. However, the SVM-AI based prediction model yielded slightly lower results [67]. Likewise, the LR model was found to be the most accurate with a 97% accuracy compared to AI-based models like DT and KNN [68]. Meanwhile, the technical superiority of AI-based CKD prediction models is very well established, and most of the models performed well in validation [69,70]. Furthermore, predictors and risk factors also play a very important role in the prediction of CKD progression. In the present study (Table 1), different types of predictors, including demographic characte..."
+        }
+      ],
+      "human_verified_category": "unwarned_substantive_method_or_metric"
+    },
+    {
+      "retracted_doi": "10.1155/2021/6141470",
+      "retracted_title": "Comparative Analysis for Prediction of Kidney Disease Using Intelligent Machine Learning Method",
+      "retracted_publisher": "Hindawi",
+      "retracted_year": 2023,
+      "citing_doi": "10.2196/54710",
+      "citing_year": 2024,
+      "years_after_retraction": 1,
+      "citing_venue": "Journal of Medical Internet Research",
+      "citing_field": "Medicine",
+      "citing_in_pubmed": true,
+      "citing_title": "Implications of Big Data Analytics, AI, Machine Learning, and Deep Learning in the Health Care System of Bangladesh: Sco",
+      "xml_source": "pmc_jats(11555453)",
+      "match_mode": "exact_doi",
+      "matched_rids": [
+        "ref52"
+      ],
+      "matched_ref_text": "52IfrazGMRashidMHTazinTBourouisSKhanMMComparative analysis for prediction of kidney disease using intelligent machine learning methodsComput Math Methods Med2021123202161414701010.1155/2021/61414703489996834899968PMC8664508",
+      "ref_prints_retracted_label": false,
+      "in_table": true,
+      "retraction_cue_present": false,
+      "category": "unwarned_comparison_table_or_benchmark",
+      "contexts": [
+        {
+          "section": "Key Study Characteristics and Thematic Domains",
+          "in_table": true,
+          "table_caption": "Table 2 Summary of the selected studies.",
+          "citing_sentence": "Ifraz et al [52], 2021 | NCDs (CKDah) | To provide a methodology for predicting CKD status using clinical data | The LR model performs better than other models to predict CKD with an accuracy of 97%.",
+          "text": "[Table 2 Summary of the selected studies.] ROW: Ifraz et al [52], 2021 | NCDs (CKDah) | To provide a methodology for predicting CKD status using clinical data | The LR model performs better than other models to predict CKD with an accuracy of 97%."
+        }
+      ],
+      "human_verified_category": "unwarned_comparison_table_or_benchmark"
+    },
+    {
+      "retracted_doi": "10.1155/2021/6141470",
+      "retracted_title": "Comparative Analysis for Prediction of Kidney Disease Using Intelligent Machine Learning Method",
+      "retracted_publisher": "Hindawi",
+      "retracted_year": 2023,
+      "citing_doi": "10.1159/000546397",
+      "citing_year": 2025,
+      "years_after_retraction": 2,
+      "citing_venue": "Kidney Diseases",
+      "citing_field": "Medicine",
+      "citing_in_pubmed": true,
+      "citing_title": "Artificial Intelligence Models in Diagnosis and Treatment of Kidney Diseases: Current Status and Prospects",
+      "xml_source": "pmc_jats(12266707)",
+      "match_mode": "exact_doi",
+      "matched_rids": [
+        "B91"
+      ],
+      "matched_ref_text": "91.IfrazGM, RashidMH, TazinT, BourouisS, KhanMM. Comparative analysis for prediction of kidney disease using intelligent machine learning methods. Comput Math Methods Med. 2021;2021:6141470.3489996810.1155/2021/6141470PMC8664508",
+      "ref_prints_retracted_label": false,
+      "in_table": false,
+      "retraction_cue_present": false,
+      "category": "unwarned_substantive_method_or_metric",
+      "contexts": [
+        {
+          "section": "Linear Regression and LR",
+          "in_table": false,
+          "table_caption": "",
+          "citing_sentence": "In another prediction project for early CKD, LR, with 97% accuracy, outperformed DT (96%) and k-NN (71%), which are also simple models, demonstrating reliable performance on a more featured dataset [91].",
+          "text": "...ike prior AKI history and specific drug combinations [90]. In another prediction project for early CKD, LR, with 97% accuracy, outperformed DT (96%) and k-NN (71%), which are also simple models, demonstrating reliable performance on a more featured dataset [91]."
+        }
+      ],
+      "human_verified_category": "unwarned_substantive_method_or_metric"
+    },
+    {
+      "retracted_doi": "10.1155/2021/6260022",
+      "retracted_title": "Heart Disease Prediction Based on the Embedded Feature Selection Method and Deep Neural Network",
+      "retracted_publisher": "Hindawi",
+      "retracted_year": 2023,
+      "citing_doi": "10.1038/s41598-024-56931-4",
+      "citing_year": 2024,
+      "years_after_retraction": 1,
+      "citing_venue": "Scientific Reports",
+      "citing_field": "Health Professions",
+      "citing_in_pubmed": true,
+      "citing_title": "AttGRU-HMSI: enhancing heart disease diagnosis using hybrid deep learning approach",
+      "xml_source": "springer_oa_jats",
+      "match_mode": "exact_title_prefix",
+      "matched_rids": [
+        "CR17"
+      ],
+      "matched_ref_text": "17.ZhangDChenYChenYYeSCaiWJiangJXuYZhengGChenMHeart disease prediction based on the embedded feature selection method and deep neural networkJ. Healthc. Eng.2021202119",
+      "ref_prints_retracted_label": false,
+      "in_table": false,
+      "retraction_cue_present": false,
+      "category": "unwarned_background_mention",
+      "contexts": [
+        {
+          "section": "Related literature",
+          "in_table": false,
+          "table_caption": "",
+          "citing_sentence": "The deep neural network (DNN) and embedded FS-based cardiac disease diagnosis system was created by Zhang et al.17 and was trained on a Kaggle dataset to enable rapid and accurate performance.",
+          "text": "...Support Vector Machine (SVM). The dataset was cleaned during preprocessing, and SVM and attribute selection were used to classify heart disease. The deep neural network (DNN) and embedded FS-based cardiac disease diagnosis system was created by Zhang et al.17 and was trained on a Kaggle dataset to enable rapid and accurate performance. A DL classifier and the Linear SVC (LSVC) algorithm are combined in the prediction process. This enhanced FS can concentrate on characteristics with non-zero values for precise binary classification. The gradient vanishing issue was eliminated, and the initialization of weights was don..."
+        }
+      ],
+      "human_verified_category": "unwarned_background_mention"
+    },
+    {
+      "retracted_doi": "10.1155/2021/6260022",
+      "retracted_title": "Heart Disease Prediction Based on the Embedded Feature Selection Method and Deep Neural Network",
+      "retracted_publisher": "Hindawi",
+      "retracted_year": 2023,
+      "citing_doi": "10.1038/s41598-025-97224-8",
+      "citing_year": 2025,
+      "years_after_retraction": 2,
+      "citing_venue": "Scientific Reports",
+      "citing_field": "Computer Science",
+      "citing_in_pubmed": true,
+      "citing_title": "Grey wolf optimizer with self-repulsion strategy for feature selection",
+      "xml_source": "springer_oa_jats",
+      "match_mode": "exact_title_prefix",
+      "matched_rids": [
+        "CR11"
+      ],
+      "matched_ref_text": "11.ZhangDChenYChenYYeSCaiWJiangJXuYZhengGChenM[retracted] heart disease prediction based on the embedded feature selection method and deep neural networkJ. Healthc. Eng.2021202116260022346309918494559",
+      "ref_prints_retracted_label": true,
+      "in_table": false,
+      "retraction_cue_present": false,
+      "category": "unwarned_background_mention",
+      "contexts": [
+        {
+          "section": "Introduction",
+          "in_table": false,
+          "table_caption": "",
+          "citing_sentence": "Embedded method integrates the feature selection process with the training process of the learning algorithm, constrains the complexity of the model through regularization or other ways, and automatically selects the features with better predictive ability for the target variables11.",
+          "text": "...tes the feature selection process with the training process of the learning algorithm, constrains the complexity of the model through regularization or other ways, and automatically selects the features with better predictive ability for the target variables11."
+        }
+      ],
+      "human_verified_category": "unwarned_background_mention"
+    },
+    {
+      "retracted_doi": "10.1155/2021/6260022",
+      "retracted_title": "Heart Disease Prediction Based on the Embedded Feature Selection Method and Deep Neural Network",
+      "retracted_publisher": "Hindawi",
+      "retracted_year": 2023,
+      "citing_doi": "10.1038/s41598-024-54990-1",
+      "citing_year": 2024,
+      "years_after_retraction": 1,
+      "citing_venue": "Scientific Reports",
+      "citing_field": "Health Professions",
+      "citing_in_pubmed": true,
+      "citing_title": "Empirical exploration of whale optimisation algorithm for heart disease prediction",
+      "xml_source": "springer_oa_jats",
+      "match_mode": "exact_title_prefix",
+      "matched_rids": [
+        "CR23"
+      ],
+      "matched_ref_text": "23.ZhangDChenYChenYYeSCaiWJiangJXuYZhengGChenMHeart disease prediction based on the embedded feature selection method and deep neural networkHindawi2021202119",
+      "ref_prints_retracted_label": false,
+      "in_table": true,
+      "retraction_cue_present": false,
+      "category": "unwarned_comparison_table_or_benchmark",
+      "contexts": [
+        {
+          "section": "Wrapper based feature selection methods",
+          "in_table": false,
+          "table_caption": "",
+          "citing_sentence": "Evaluating different feature subsets requires retraining and testing23 compared to the filter feature selection algorithms. Although wrapper methods perform better than filter methods, they are computationally expensive23.",
+          "text": "To resolve some of the shortcomings of filter-based methods, the wrapper methods use classifiers and consider feature interdependence, increasing computational time22. Evaluating different feature subsets requires retraining and testing23 compared to the filter feature selection algorithms. El-Sayed employed the Genetic Algorithm (GA) wrapper method on the Cleveland heart disease dataset, obtaining 89.07% and 67.22% for binary and multiclass, respectively. First, GA was used to reduce the attributes from the dataset, and Linear Discriminant Analysis (LDA) was used for classification. MultiLDA and..."
+        },
+        {
+          "section": "Embedded based feature selection methods",
+          "in_table": false,
+          "table_caption": "",
+          "citing_sentence": "In a related study, Zhang et al.23 proposed the LinearSVC algorithm, an embedded method with a Deep Neural Network using the Cleveland UCI dataset.",
+          "text": "...re selection method by Ghosh et al.28 by using the the Cleveland, Long Beach VA, Switzerland, Hungarian and Statlog datasets. The study achieved the best accuracy of 99.05% with LASSO and the Random Forest Bagging classifier. In a related study, Zhang et al.23 proposed the LinearSVC algorithm, an embedded method with a Deep Neural Network using the Cleveland UCI dataset. The work resulted in an accuracy of 98.56%. The study confirms the advantage of embedded methods of feature selection over the former techniques. The embedded feature approach mitigates the shortcomings of the filter and wrapper methods by engaging wi..."
+        },
+        {
+          "section": "Comparative studies",
+          "in_table": true,
+          "table_caption": "Table 10 Comparative studies with recent works.",
+          "citing_sentence": "20 | Zhang et al.23 | 12 | Cleveland UCI | Embedded (LinearSVC Algorithm) | Accuracy: 98.56%, Precision: 97.84%, Recall: 99.35% Specificity: N/A, F1: N/A",
+          "text": "[Table 10 Comparative studies with recent works.] ROW: 20 | Zhang et al.23 | 12 | Cleveland UCI | Embedded (LinearSVC Algorithm) | Accuracy: 98.56%, Precision: 97.84%, Recall: 99.35% Specificity: N/A, F1: N/A"
+        }
+      ],
+      "human_verified_category": "unwarned_comparison_table_or_benchmark"
+    }
+  ],
+  "human_verified_audit": {
+    "audited_n": 36,
+    "pubmed_indexed_in_sample_count": 30,
+    "pubmed_indexed_in_sample_pct": 83.3,
+    "manual_adjustments_from_regex_triage": 2,
+    "manual_adjustment_details": {
+      "10.1038/s41598-025-07322-w": {
+        "new_category": "retraction_aware_or_critical",
+        "reason": "Retraction warning appears in Sentence 2 of the extracted paragraph (explicitly calls metrics unsuitable due to data integrity retraction)."
+      },
+      "10.1016/j.jpi.2024.100371": {
+        "new_category": "unwarned_background_mention",
+        "reason": "Numeric 90% figure in extracted context belongs to adjacent ref [1], not retracted ref [2]; conservatively reclassified as background mention."
+      }
+    },
+    "category_counts": {
+      "retraction_aware_or_critical": 1,
+      "unwarned_comparison_table_or_benchmark": 9,
+      "unwarned_substantive_method_or_metric": 6,
+      "unwarned_background_mention": 20
+    },
+    "unwarned_total_count": 35,
+    "unwarned_total_pct": 97.2,
+    "unwarned_substantive_or_table_count": 15,
+    "unwarned_substantive_or_table_pct": 41.7,
+    "in_comparison_table_count": 9,
+    "in_comparison_table_pct": 25.0,
+    "retraction_aware_count": 1,
+    "retraction_aware_pct": 2.8,
+    "ref_prints_retracted_label_count": 7,
+    "ref_prints_retracted_label_pct": 19.4,
+    "ref_prints_retracted_still_unwarned_count": 6,
+    "ref_prints_retracted_still_unwarned_pct_of_labeled": 85.7
+  }
+}

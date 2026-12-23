@@ -381,15 +381,15 @@ def plot_fig5_empirical_anatomy(
     ax.set_title("C. 机制实证：88% 生物AI施引逃离 PubMed", fontsize=10.5, fontweight="bold")
     ax.legend(frameon=False, fontsize=7.8, loc="upper right")
     ax.text(
-        2.35, 62,
-        "Crossref→OpenAlex 同步率=100%\n(696/696) · 非回音室(自身撤稿≤1.2%)\nCS施引差 p = 0.0001",
-        ha="center", va="center", fontsize=7.5,
-        bbox={"boxstyle": "round,pad=0.3", "facecolor": "#EFF6FF", "edgecolor": "#2563EB"},
+        2.35, 58,
+        "Crossref→OpenAlex 同步=100%(696/696)\n非回音室(施引自身撤稿≤1.2%)\n正文语境人工精核(n=36): 97.2%无警告\n41.7%入对比表/背书 · 6/7印[Retracted]仍照引",
+        ha="center", va="center", fontsize=7.2,
+        bbox={"boxstyle": "round,pad=0.32", "facecolor": "#EFF6FF", "edgecolor": "#2563EB"},
     )
     ax.spines["top"].set_visible(False)
     ax.spines["right"].set_visible(False)
 
-    fig.suptitle("原创实证审计：74,876 条 Retraction Watch 记录 + 1,167 篇衰减追踪 + 1,981 篇施引机制解剖", fontsize=12.5, fontweight="bold", y=0.99)
+    fig.suptitle("原创实证审计：74,876 条撤稿记录 + 1,167 篇衰减追踪 + 1,981 篇施引机制 + 36 篇正文语境精核", fontsize=12.2, fontweight="bold", y=0.99)
     fig.tight_layout(rect=[0, 0, 1, 0.95])
     fig.savefig(out_path, dpi=300)
     plt.close(fig)
