@@ -1,0 +1,114 @@
+{
+  "executed_at_utc": "2026-12-23T11:49:19.967013+00:00",
+  "window": {
+    "from_date": "2021-01-01",
+    "to_date": "2027-03-31"
+  },
+  "per_source_limit": 40,
+  "runs": [
+    {
+      "group": "Q1",
+      "source": "openalex",
+      "include_pulled": false,
+      "upstream_total_hits": 2673598,
+      "fetched": 40,
+      "status": "ok"
+    },
+    {
+      "group": "Q1",
+      "source": "europe_pmc",
+      "include_pulled": null,
+      "upstream_total_hits": 21623,
+      "fetched": 40,
+      "status": "ok"
+    },
+    {
+      "group": "Q1",
+      "source": "arxiv",
+      "include_pulled": null,
+      "upstream_total_hits": 26,
+      "fetched": 24,
+      "status": "ok"
+    },
+    {
+      "group": "Q2",
+      "source": "openalex",
+      "include_pulled": true,
+      "upstream_total_hits": 5208531,
+      "fetched": 40,
+      "status": "ok"
+    },
+    {
+      "group": "Q2",
+      "source": "europe_pmc",
+      "include_pulled": null,
+      "upstream_total_hits": 90030,
+      "fetched": 40,
+      "status": "ok"
+    },
+    {
+      "group": "Q2",
+      "source": "arxiv",
+      "include_pulled": null,
+      "upstream_total_hits": 109,
+      "fetched": 32,
+      "status": "ok"
+    },
+    {
+      "group": "Q3",
+      "source": "openalex",
+      "include_pulled": false,
+      "upstream_total_hits": 840118,
+      "fetched": 40,
+      "status": "ok"
+    },
+    {
+      "group": "Q3",
+      "source": "europe_pmc",
+      "include_pulled": null,
+      "upstream_total_hits": 27156,
+      "fetched": 40,
+      "status": "ok"
+    },
+    {
+      "group": "Q3",
+      "source": "arxiv",
+      "include_pulled": null,
+      "upstream_total_hits": 434,
+      "fetched": 36,
+      "status": "ok"
+    },
+    {
+      "group": "Q4",
+      "source": "openalex",
+      "include_pulled": true,
+      "upstream_total_hits": 1910660,
+      "fetched": 40,
+      "status": "ok"
+    },
+    {
+      "group": "Q4",
+      "source": "europe_pmc",
+      "include_pulled": null,
+      "upstream_total_hits": 47603,
+      "fetched": 40,
+      "status": "ok"
+    },
+    {
+      "group": "Q4",
+      "source": "arxiv",
+      "include_pulled": null,
+      "upstream_total_hits": 53,
+      "fetched": 40,
+      "status": "ok"
+    }
+  ],
+  "summary": {
+    "raw_api_records": 452,
+    "seed_records_merged": 12,
+    "raw_total_before_dedup": 464,
+    "dropped_missing_doi_and_url": 12,
+    "duplicates_merged": 14,
+    "unique_candidates": 438
+  }
+}

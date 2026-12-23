@@ -1,0 +1,3839 @@
+{
+  "started_at_utc": "2026-12-23T12:25:38.381563+00:00",
+  "updated_at_utc": "2026-12-23T12:27:14.115744+00:00",
+  "total_targets": 382,
+  "processed": 382,
+  "status_counts": {
+    "skipped_exists": 279,
+    "not_pdf": 9,
+    "downloaded_pmc_fulltext": 63,
+    "http_429": 3,
+    "http_403": 13,
+    "downloaded": 11,
+    "http_400": 2,
+    "http_503": 1,
+    "error": 1
+  },
+  "records": [
+    {
+      "candidate_id": "C0001",
+      "doi": "10.1016/j.sbi.2022.102526",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7614146/pdf/EMS159591.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0001_2023_PMC7614146.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "86606B XML / 33 paras"
+    },
+    {
+      "candidate_id": "C0004",
+      "doi": "10.1038/s42003-021-02586-0",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.nature.com",
+      "target_url": "https://www.nature.com/articles/s42003-021-02586-0.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0004_2021.pdf",
+      "status": "skipped_exists",
+      "detail": "1695680 bytes"
+    },
+    {
+      "candidate_id": "C0005",
+      "doi": "10.1016/j.engappai.2026.115976",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "https://arxiv.org/pdf/2505.20098",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0005_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "1043600 bytes"
+    },
+    {
+      "candidate_id": "C0006",
+      "doi": "10.21203/rs.3.rs-10446347/v1",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "www.researchsquare.com",
+      "target_url": "https://www.researchsquare.com/article/rs-10446347/latest.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0006_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "2607203 bytes"
+    },
+    {
+      "candidate_id": "C0007",
+      "doi": "10.3389/fimmu.2021.590742",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.frontiersin.org",
+      "target_url": "https://www.frontiersin.org/articles/10.3389/fimmu.2021.590742/pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0007_2021.pdf",
+      "status": "skipped_exists",
+      "detail": "686060 bytes"
+    },
+    {
+      "candidate_id": "C0008",
+      "doi": "10.3390/ph19060916",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.mdpi.com",
+      "target_url": "https://www.mdpi.com/1424-8247/19/6/916/pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0008_2026.pdf",
+      "status": "not_pdf",
+      "detail": "Content-Type=text/html size=1848"
+    },
+    {
+      "candidate_id": "C0009",
+      "doi": "10.1016/j.ibmed.2025.100316",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "researchonline.lshtm.ac.uk",
+      "target_url": "https://researchonline.lshtm.ac.uk/id/eprint/4681659/1/Othman-etal-2025-Artificial-intelligence-for-natural.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0009_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "2034720 bytes"
+    },
+    {
+      "candidate_id": "C0010",
+      "doi": "10.1038/s41392-024-02036-3",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.nature.com",
+      "target_url": "https://www.nature.com/articles/s41392-024-02036-3.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0010_2024.pdf",
+      "status": "skipped_exists",
+      "detail": "7656966 bytes"
+    },
+    {
+      "candidate_id": "C0011",
+      "doi": "10.1021/acschembio.4c00152",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.biorxiv.org",
+      "target_url": "https://www.biorxiv.org/content/biorxiv/early/2024/02/22/2024.02.19.581012.full.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0011_2024.pdf",
+      "status": "skipped_exists",
+      "detail": "1806678 bytes"
+    },
+    {
+      "candidate_id": "C0012",
+      "doi": "10.1016/j.crtox.2024.100197",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12020925/pdf/main.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0012_2024_PMC12020925.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "235895B XML / 129 paras"
+    },
+    {
+      "candidate_id": "C0014",
+      "doi": "10.1038/s41392-024-02004-x",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11539257/pdf/41392_2024_Article_2004.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0014_2024_PMC11539257.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "1093542B XML / 420 paras"
+    },
+    {
+      "candidate_id": "C0017",
+      "doi": "10.3390/cells15030304",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.mdpi.com",
+      "target_url": "https://www.mdpi.com/2073-4409/15/3/304/pdf?version=1770307438",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0017_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "1524313 bytes"
+    },
+    {
+      "candidate_id": "C0018",
+      "doi": "10.1101/2025.01.08.631967",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.biorxiv.org",
+      "target_url": "https://www.biorxiv.org/content/biorxiv/early/2025/01/11/2025.01.08.631967.full.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0018_2025.pdf",
+      "status": "downloaded",
+      "detail": "3679485 bytes (application/pdf)"
+    },
+    {
+      "candidate_id": "C0021",
+      "doi": "10.7150/thno.87266",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "www.thno.org",
+      "target_url": "https://www.thno.org/v13p4526.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0021_2023.pdf",
+      "status": "skipped_exists",
+      "detail": "13564071 bytes"
+    },
+    {
+      "candidate_id": "C0022",
+      "doi": "10.1093/bioinformatics/btae012",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.biorxiv.org",
+      "target_url": "https://www.biorxiv.org/content/biorxiv/early/2022/02/09/2022.02.07.479382.full.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0022_2024.pdf",
+      "status": "skipped_exists",
+      "detail": "4079421 bytes"
+    },
+    {
+      "candidate_id": "C0023",
+      "doi": "10.1186/s40538-024-00632-7",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "chembioagro.springeropen.com",
+      "target_url": "https://chembioagro.springeropen.com/counter/pdf/10.1186/s40538-024-00632-7",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0023_2024.pdf",
+      "status": "skipped_exists",
+      "detail": "4488217 bytes"
+    },
+    {
+      "candidate_id": "C0024",
+      "doi": "10.3390/biom14030339",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.mdpi.com",
+      "target_url": "https://www.mdpi.com/2218-273X/14/3/339/pdf?version=1710244599",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0024_2024.pdf",
+      "status": "skipped_exists",
+      "detail": "2339946 bytes"
+    },
+    {
+      "candidate_id": "C0025",
+      "doi": "10.1039/d1sc04471k",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8827052/pdf/",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0025_2022_PMC8827052.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "446492B XML / 51 paras"
+    },
+    {
+      "candidate_id": "C0027",
+      "doi": "10.3390/ph18060788",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.mdpi.com",
+      "target_url": "https://www.mdpi.com/1424-8247/18/6/788/pdf?version=1748157447",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0027_2025.pdf",
+      "status": "not_pdf",
+      "detail": "Content-Type=text/html size=1848"
+    },
+    {
+      "candidate_id": "C0028",
+      "doi": "10.3390/ijms27136067",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.mdpi.com",
+      "target_url": "https://www.mdpi.com/1422-0067/27/13/6067/pdf?version=1783349710",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0028_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "3235781 bytes"
+    },
+    {
+      "candidate_id": "C0029",
+      "doi": "10.1093/bib/bbae076",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.biorxiv.org",
+      "target_url": "https://www.biorxiv.org/content/biorxiv/early/2023/01/20/2023.01.18.524543.full.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0029_2024.pdf",
+      "status": "skipped_exists",
+      "detail": "2260633 bytes"
+    },
+    {
+      "candidate_id": "C0030",
+      "doi": "10.1016/j.mocell.2025.100301",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12775948/pdf/",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0030_2025_PMC12775948.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "43454B XML / 20 paras"
+    },
+    {
+      "candidate_id": "C0033",
+      "doi": "10.3390/biom15030423",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11940138/pdf/",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0033_2025_PMC11940138.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "197510B XML / 44 paras"
+    },
+    {
+      "candidate_id": "C0034",
+      "doi": "10.1038/s41597-024-03997-4",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.nature.com",
+      "target_url": "https://www.nature.com/articles/s41597-024-03997-4.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0034_2024.pdf",
+      "status": "skipped_exists",
+      "detail": "4801540 bytes"
+    },
+    {
+      "candidate_id": "C0035",
+      "doi": "10.1038/s44320-024-00019-8",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.biorxiv.org",
+      "target_url": "https://www.biorxiv.org/content/biorxiv/early/2023/06/14/2023.06.14.544560.full.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0035_2024.pdf",
+      "status": "http_429",
+      "detail": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "candidate_id": "C0036",
+      "doi": "10.1016/j.apsb.2023.07.016",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10638514/pdf/main.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0036_2023_PMC10638514.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "253590B XML / 59 paras"
+    },
+    {
+      "candidate_id": "C0037",
+      "doi": "10.3390/cancers17040571",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.mdpi.com",
+      "target_url": "https://www.mdpi.com/2072-6694/17/4/571/pdf?version=1739356981",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0037_2025.pdf",
+      "status": "not_pdf",
+      "detail": "Content-Type=text/html size=1848"
+    },
+    {
+      "candidate_id": "C0038",
+      "doi": "10.1111/cts.13381",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "repository.arizona.edu",
+      "target_url": "https://repository.arizona.edu/bitstreams/6d3fa183-edab-4224-9a4a-62d95c820605/download",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0038_2022.pdf",
+      "status": "http_403",
+      "detail": "HTTP Error 403: Forbidden"
+    },
+    {
+      "candidate_id": "C0041",
+      "doi": "10.64898/2026.10.30.763081",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.biorxiv.org",
+      "target_url": "https://www.biorxiv.org/content/biorxiv/early/2026/11/01/2026.10.30.763081.full.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0041_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "2535446 bytes"
+    },
+    {
+      "candidate_id": "C0042",
+      "doi": "10.64898/2026.12.18.775253",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.biorxiv.org",
+      "target_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/21/2026.12.18.775253.full.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0042_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "151420 bytes"
+    },
+    {
+      "candidate_id": "C0043",
+      "doi": "10.64898/2026.12.06.771465",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.biorxiv.org",
+      "target_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/07/2026.12.06.771465.full.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0043_2026.pdf",
+      "status": "http_429",
+      "detail": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "candidate_id": "C0044",
+      "doi": "10.64898/2026.10.05.756906",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.biorxiv.org",
+      "target_url": "https://www.biorxiv.org/content/biorxiv/early/2026/10/13/2026.10.05.756906.full.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0044_2026.pdf",
+      "status": "downloaded",
+      "detail": "3522594 bytes (application/pdf)"
+    },
+    {
+      "candidate_id": "C0045",
+      "doi": "10.1093/bioinformatics/btag747",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13693364/pdf/btag747.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0045_2026_PMC13693364.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "117594B XML / 56 paras"
+    },
+    {
+      "candidate_id": "C0046",
+      "doi": "10.64898/2026.11.12.766125",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.biorxiv.org",
+      "target_url": "https://www.biorxiv.org/content/biorxiv/early/2026/11/13/2026.11.12.766125.full.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0046_2026.pdf",
+      "status": "downloaded",
+      "detail": "1576658 bytes (application/pdf)"
+    },
+    {
+      "candidate_id": "C0047",
+      "doi": "10.2147/dddt.s655569",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "www.dovepress.com",
+      "target_url": "https://www.dovepress.com/article/download/123486",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0047_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "716271 bytes"
+    },
+    {
+      "candidate_id": "C0049",
+      "doi": "10.3390/biology15141137",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.mdpi.com",
+      "target_url": "https://www.mdpi.com/2079-7737/15/14/1137/pdf?version=1783916463",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0049_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "162657 bytes"
+    },
+    {
+      "candidate_id": "C0050",
+      "doi": "10.3389/fbinf.2026.2001675",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.frontiersin.org",
+      "target_url": "https://www.frontiersin.org/journals/bioinformatics/articles/10.3389/fbinf.2026.2001675/pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0050_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "1464920 bytes"
+    },
+    {
+      "candidate_id": "C0051",
+      "doi": "10.1038/s41467-026-73885-5",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.nature.com",
+      "target_url": "https://www.nature.com/articles/s41467-026-73885-5_reference.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0051_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "3903790 bytes"
+    },
+    {
+      "candidate_id": "C0053",
+      "doi": "10.3390/genes17070816",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.mdpi.com",
+      "target_url": "https://www.mdpi.com/2073-4425/17/7/816/pdf?version=1784284983",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0053_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "1441691 bytes"
+    },
+    {
+      "candidate_id": "C0054",
+      "doi": "10.1016/j.cbpa.2026.102703",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13816474/pdf/nihms-2178278.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0054_2026_PMC13816474.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "158554B XML / 54 paras"
+    },
+    {
+      "candidate_id": "C0055",
+      "doi": "10.3390/cimb48050532",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.mdpi.com",
+      "target_url": "https://www.mdpi.com/1467-3045/48/5/532/pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0055_2026.pdf",
+      "status": "not_pdf",
+      "detail": "Content-Type=text/html size=1848"
+    },
+    {
+      "candidate_id": "C0056",
+      "doi": "10.1093/bib/bbag482",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.biorxiv.org",
+      "target_url": "https://www.biorxiv.org/content/biorxiv/early/2025/11/24/2025.11.21.689783.full.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0056_2026.pdf",
+      "status": "http_429",
+      "detail": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "candidate_id": "C0058",
+      "doi": "10.1371/journal.pone.0359583",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "journals.plos.org",
+      "target_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0359583&type=printable",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0058_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "3050956 bytes"
+    },
+    {
+      "candidate_id": "C0060",
+      "doi": "10.1002/cam4.72193",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13481714/pdf/",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0060_2026_PMC13481714.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "291819B XML / 43 paras"
+    },
+    {
+      "candidate_id": "C0062",
+      "doi": "10.1093/abt/tbag053",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13783786/pdf/tbag053.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0062_2026_PMC13783786.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "142024B XML / 79 paras"
+    },
+    {
+      "candidate_id": "C0063",
+      "doi": "10.1371/journal.pone.0363655",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "journals.plos.org",
+      "target_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0363655&type=printable",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0063_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "1460878 bytes"
+    },
+    {
+      "candidate_id": "C0064",
+      "doi": "10.34133/csbj.0200",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13505572/pdf/",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0064_2026_PMC13505572.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "224291B XML / 101 paras"
+    },
+    {
+      "candidate_id": "C0065",
+      "doi": "10.1002/cns.71279",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13817284/pdf/CNS-32-e71279.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0065_2026_PMC13817284.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "120995B XML / 85 paras"
+    },
+    {
+      "candidate_id": "C0066",
+      "doi": "10.3390/ijms27083412",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13116841/pdf/",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0066_2026_PMC13116841.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "232860B XML / 99 paras"
+    },
+    {
+      "candidate_id": "C0067",
+      "doi": "10.1093/bioinformatics/btag727",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13661255/pdf/btag727.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0067_2026_PMC13661255.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "154756B XML / 75 paras"
+    },
+    {
+      "candidate_id": "C0068",
+      "doi": "10.1016/j.drudis.2025.104567",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13061093/pdf/nihms-2132746.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0068_2026_PMC13061093.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "30951B XML / 23 paras"
+    },
+    {
+      "candidate_id": "C0069",
+      "doi": "10.1002/cmdc.70564",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13735986/pdf/CMDC-21-e70564.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0069_2026_PMC13735986.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "99045B XML / 24 paras"
+    },
+    {
+      "candidate_id": "C0070",
+      "doi": "10.3389/fgene.2026.1875740",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.frontiersin.org",
+      "target_url": "https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2026.1875740/pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0070_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "7999145 bytes"
+    },
+    {
+      "candidate_id": "C0071",
+      "doi": "10.1049/syb2.70066",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13102167/pdf/",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0071_2026_PMC13102167.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "256357B XML / 250 paras"
+    },
+    {
+      "candidate_id": "C0072",
+      "doi": "10.1002/fsn3.72503",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13685524/pdf/FSN3-14-e72503.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0072_2026_PMC13685524.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "146656B XML / 66 paras"
+    },
+    {
+      "candidate_id": "C0073",
+      "doi": "10.1007/s12035-026-06169-0",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "link.springer.com",
+      "target_url": "https://link.springer.com/content/pdf/10.1007/s12035-026-06169-0.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0073_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "4902708 bytes"
+    },
+    {
+      "candidate_id": "C0075",
+      "doi": "10.1371/journal.pcbi.1014963",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "journals.plos.org",
+      "target_url": "https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1014963&type=printable",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0075_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "4025961 bytes"
+    },
+    {
+      "candidate_id": "C0076",
+      "doi": "10.1093/bioadv/vbag348",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13838322/pdf/vbag348.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0076_2026_PMC13838322.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "68002B XML / 46 paras"
+    },
+    {
+      "candidate_id": "C0077",
+      "doi": "10.1186/s13321-026-01251-0",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13625499/pdf/13321_2026_Article_1251.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0077_2026_PMC13625499.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "145726B XML / 103 paras"
+    },
+    {
+      "candidate_id": "C0078",
+      "doi": "10.3390/ijms27136034",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.mdpi.com",
+      "target_url": "https://www.mdpi.com/1422-0067/27/13/6034/pdf?version=1783245784",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0078_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "10450604 bytes"
+    },
+    {
+      "candidate_id": "C0079",
+      "doi": "10.1186/s13321-025-01108-y",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2501.05457v2",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0079_2024.pdf",
+      "status": "skipped_exists",
+      "detail": "4530921 bytes"
+    },
+    {
+      "candidate_id": "C0080",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2407.05150v4",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0080_2024.pdf",
+      "status": "skipped_exists",
+      "detail": "592345 bytes"
+    },
+    {
+      "candidate_id": "C0081",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2503.17368v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0081_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "4334257 bytes"
+    },
+    {
+      "candidate_id": "C0082",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2609.16510v2",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0082_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "2185200 bytes"
+    },
+    {
+      "candidate_id": "C0083",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2609.35106v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0083_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "1388135 bytes"
+    },
+    {
+      "candidate_id": "C0084",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2605.29926v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0084_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "2696653 bytes"
+    },
+    {
+      "candidate_id": "C0085",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2601.11135v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0085_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "1979770 bytes"
+    },
+    {
+      "candidate_id": "C0086",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2505.20036v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0086_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "1136898 bytes"
+    },
+    {
+      "candidate_id": "C0087",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2403.10478v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0087_2024.pdf",
+      "status": "skipped_exists",
+      "detail": "387396 bytes"
+    },
+    {
+      "candidate_id": "C0088",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2605.19752v3",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0088_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "2287421 bytes"
+    },
+    {
+      "candidate_id": "C0089",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2610.07997v2",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0089_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "3171835 bytes"
+    },
+    {
+      "candidate_id": "C0090",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2308.09639v3",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0090_2023.pdf",
+      "status": "skipped_exists",
+      "detail": "6778203 bytes"
+    },
+    {
+      "candidate_id": "C0091",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2509.04415v2",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0091_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "1406259 bytes"
+    },
+    {
+      "candidate_id": "C0092",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2503.08075v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0092_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "754656 bytes"
+    },
+    {
+      "candidate_id": "C0093",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2609.29076v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0093_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "2478519 bytes"
+    },
+    {
+      "candidate_id": "C0094",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2505.15866v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0094_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "294053 bytes"
+    },
+    {
+      "candidate_id": "C0095",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2608.30345v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0095_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "2740936 bytes"
+    },
+    {
+      "candidate_id": "C0096",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2604.27646v2",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0096_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "6492666 bytes"
+    },
+    {
+      "candidate_id": "C0097",
+      "doi": "10.1109/kst67832.2026.11431952",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2512.24643v2",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0097_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "3070597 bytes"
+    },
+    {
+      "candidate_id": "C0098",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2602.22236v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0098_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "4938367 bytes"
+    },
+    {
+      "candidate_id": "C0099",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2605.31562v3",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0099_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "1492067 bytes"
+    },
+    {
+      "candidate_id": "C0100",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2409.16327v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0100_2024.pdf",
+      "status": "skipped_exists",
+      "detail": "21407558 bytes"
+    },
+    {
+      "candidate_id": "C0101",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2506.01405v2",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0101_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "31017368 bytes"
+    },
+    {
+      "candidate_id": "C0102",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2604.02511v2",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0102_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "3424896 bytes"
+    },
+    {
+      "candidate_id": "C0103",
+      "doi": "10.1007/s11192-021-03907-0",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.biorxiv.org",
+      "target_url": "https://www.biorxiv.org/content/biorxiv/early/2020/07/18/2020.04.29.063016.full.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0103_2021.pdf",
+      "status": "skipped_exists",
+      "detail": "894893 bytes"
+    },
+    {
+      "candidate_id": "C0104",
+      "doi": "10.20944/preprints202512.0657.v1",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "www.preprints.org",
+      "target_url": "https://www.preprints.org/frontend/manuscript/e63483588ca239d59cec26d094ce23bd/download_pub",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0104_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "1397908 bytes"
+    },
+    {
+      "candidate_id": "C0105",
+      "doi": "10.1007/s40979-025-00193-8",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "edintegrity.biomedcentral.com",
+      "target_url": "https://edintegrity.biomedcentral.com/counter/pdf/10.1007/s40979-025-00193-8",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0105_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "2385963 bytes"
+    },
+    {
+      "candidate_id": "C0106",
+      "doi": "10.3346/jkms.2023.38.e333",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10593599/pdf/jkms-38-e333.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0106_2023_PMC10593599.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "165315B XML / 77 paras"
+    },
+    {
+      "candidate_id": "C0107",
+      "doi": "10.1001/jamanetworkopen.2025.15160",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.medrxiv.org",
+      "target_url": "https://www.medrxiv.org/content/medrxiv/early/2024/12/29/2024.12.26.24319521.full.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0107_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "8264139 bytes"
+    },
+    {
+      "candidate_id": "C0108",
+      "doi": "10.3346/jkms.2024.39.e249",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11347185/pdf/jkms-39-e249.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0108_2024_PMC11347185.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "89732B XML / 36 paras"
+    },
+    {
+      "candidate_id": "C0109",
+      "doi": "10.1007/s00210-025-04275-9",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "link.springer.com",
+      "target_url": "https://link.springer.com/content/pdf/10.1007/s00210-025-04275-9.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0109_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "1342116 bytes"
+    },
+    {
+      "candidate_id": "C0111",
+      "doi": "10.4000/16ezi",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "shs.cairn.info",
+      "target_url": "https://shs.cairn.info/article/HETM_402_0005/pdf?lang=fr",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0111_2025.pdf",
+      "status": "http_403",
+      "detail": "HTTP Error 403: Forbidden"
+    },
+    {
+      "candidate_id": "C0113",
+      "doi": "10.7577/rerm.6153",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "journals.oslomet.no",
+      "target_url": "https://journals.oslomet.no/index.php/rerm/article/download/6153/5083",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0113_2024.pdf",
+      "status": "skipped_exists",
+      "detail": "333039 bytes"
+    },
+    {
+      "candidate_id": "C0114",
+      "doi": "10.21801/ppcrj.2023.91.2",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10485848/pdf/nihms-1920378.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0114_2023_PMC10485848.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "59964B XML / 36 paras"
+    },
+    {
+      "candidate_id": "C0115",
+      "doi": "10.5281/zenodo.25288849",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "zenodo.org",
+      "target_url": "https://zenodo.org/records/25288850/files/Jayswal_2026_Retractions_AI_Manufacturing.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0115_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "219547 bytes"
+    },
+    {
+      "candidate_id": "C0116",
+      "doi": "10.1016/j.heliyon.2024.e38620",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11619962/pdf/main.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0116_2024_PMC11619962.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "122420B XML / 59 paras"
+    },
+    {
+      "candidate_id": "C0117",
+      "doi": "10.1371/journal.pone.0267971",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "journals.plos.org",
+      "target_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0267971&type=printable",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0117_2022.pdf",
+      "status": "skipped_exists",
+      "detail": "325397 bytes"
+    },
+    {
+      "candidate_id": "C0118",
+      "doi": "10.1629/uksg.659",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "insights.uksg.org",
+      "target_url": "https://insights.uksg.org/articles/659/files/6683f20bd22ac.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0118_2024.pdf",
+      "status": "skipped_exists",
+      "detail": "3414869 bytes"
+    },
+    {
+      "candidate_id": "C0119",
+      "doi": "10.5281/zenodo.20077898",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "zenodo.org",
+      "target_url": "https://zenodo.org/records/20077899/files/The%20Commercialization%20of%20Authorship.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0119_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "973864 bytes"
+    },
+    {
+      "candidate_id": "C0120",
+      "doi": "10.3390/pr10010041",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.mdpi.com",
+      "target_url": "https://www.mdpi.com/2227-9717/10/1/41/pdf?version=1640597938",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0120_2021.pdf",
+      "status": "downloaded",
+      "detail": "181181 bytes (application/pdf)"
+    },
+    {
+      "candidate_id": "C0121",
+      "doi": "10.1007/s12144-023-04739-2",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "psyarxiv.com",
+      "target_url": "https://psyarxiv.com/sa8b2/download",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0121_2023.pdf",
+      "status": "skipped_exists",
+      "detail": "773976 bytes"
+    },
+    {
+      "candidate_id": "C0122",
+      "doi": "10.2139/ssrn.4324218",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "www.econstor.eu",
+      "target_url": "https://www.econstor.eu/bitstream/10419/271839/1/cesifo1_wp10195.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0122_2023.pdf",
+      "status": "skipped_exists",
+      "detail": "10213629 bytes"
+    },
+    {
+      "candidate_id": "C0123",
+      "doi": "10.1051/0004-6361/202140366",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "repository.arizona.edu",
+      "target_url": "https://repository.arizona.edu/bitstreams/3bea4202-2735-4ded-8e6e-688c4711637c/download",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0123_2022.pdf",
+      "status": "http_403",
+      "detail": "HTTP Error 403: Forbidden"
+    },
+    {
+      "candidate_id": "C0125",
+      "doi": "10.3758/s13421-020-01129-y",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7810102/pdf/",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0125_2021_PMC7810102.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "144452B XML / 67 paras"
+    },
+    {
+      "candidate_id": "C0126",
+      "doi": "10.1051/0004-6361/202243760",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "www.aanda.org",
+      "target_url": "https://www.aanda.org/articles/aa/pdf/2022/09/aa43760-22.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0126_2022.pdf",
+      "status": "http_403",
+      "detail": "HTTP Error 403: Forbidden"
+    },
+    {
+      "candidate_id": "C0127",
+      "doi": "10.11606/s1518-8787.2025059006328",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12534018/pdf/",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0127_2025_PMC12534018.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "93500B XML / 42 paras"
+    },
+    {
+      "candidate_id": "C0128",
+      "doi": "10.1016/j.xinn.2024.100593",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10912691/pdf/main.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0128_2024_PMC10912691.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "21327B XML / 18 paras"
+    },
+    {
+      "candidate_id": "C0129",
+      "doi": "10.52202/079017-2057",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "proceedings.neurips.cc",
+      "target_url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/765871e77d2ca65126d3d64d31aa6908-Paper-Conference.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0129_2024.pdf",
+      "status": "skipped_exists",
+      "detail": "3495637 bytes"
+    },
+    {
+      "candidate_id": "C0135",
+      "doi": "10.1098/rsos.211032",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "osf.io",
+      "target_url": "https://osf.io/d5fz7/download",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0135_2022.pdf",
+      "status": "skipped_exists",
+      "detail": "718416 bytes"
+    },
+    {
+      "candidate_id": "C0136",
+      "doi": "10.1017/s1682098326100757",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "researchonline.lse.ac.uk",
+      "target_url": "https://researchonline.lse.ac.uk/id/eprint/142273/1/what-explains-the-low-rate-of-retractions-in-political-science.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0136_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "309328 bytes"
+    },
+    {
+      "candidate_id": "C0137",
+      "doi": "10.1371/journal.pone.0277814",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "journals.plos.org",
+      "target_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0277814&type=printable",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0137_2022.pdf",
+      "status": "skipped_exists",
+      "detail": "1240678 bytes"
+    },
+    {
+      "candidate_id": "C0138",
+      "doi": "10.1140/epjds/s13688-026-00720-8",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "https://arxiv.org/pdf/2604.02302",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0138_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "7188337 bytes"
+    },
+    {
+      "candidate_id": "C0139",
+      "doi": "10.1145/3579607",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "dl.acm.org",
+      "target_url": "https://dl.acm.org/doi/pdf/10.1145/3579607",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0139_2023.pdf",
+      "status": "http_403",
+      "detail": "HTTP Error 403: Forbidden"
+    },
+    {
+      "candidate_id": "C0140",
+      "doi": "10.1051/0004-6361/202141958",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "https://arxiv.org/pdf/2203.00471",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0140_2022.pdf",
+      "status": "skipped_exists",
+      "detail": "9851981 bytes"
+    },
+    {
+      "candidate_id": "C0141",
+      "doi": "10.1371/journal.pone.0285383",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "https://arxiv.org/pdf/2206.06706",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0141_2023.pdf",
+      "status": "skipped_exists",
+      "detail": "794249 bytes"
+    },
+    {
+      "candidate_id": "C0142",
+      "doi": "10.3346/jkms.2022.37.e142",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9091427/pdf/",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0142_2022_PMC9091427.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "56343B XML / 58 paras"
+    },
+    {
+      "candidate_id": "C0143",
+      "doi": "10.1016/j.bjane.2026.844843",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13734885/pdf/main.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0143_2026_PMC13734885.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "76609B XML / 25 paras"
+    },
+    {
+      "candidate_id": "C0145",
+      "doi": "10.3389/frma.2026.1833223",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.frontiersin.org",
+      "target_url": "https://www.frontiersin.org/journals/research-metrics-and-analytics/articles/10.3389/frma.2026.1833223/pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0145_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "191646 bytes"
+    },
+    {
+      "candidate_id": "C0146",
+      "doi": "10.1371/journal.pone.0356036",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "journals.plos.org",
+      "target_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0356036&type=printable",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0146_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "1041636 bytes"
+    },
+    {
+      "candidate_id": "C0147",
+      "doi": "10.3346/jkms.2026.41.e350",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13755547/pdf/",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0147_2026_PMC13755547.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "32840B XML / 19 paras"
+    },
+    {
+      "candidate_id": "C0148",
+      "doi": "10.3390/pharmaceutics18121630",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.mdpi.com",
+      "target_url": "https://www.mdpi.com/1999-4923/18/12/1630/pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0148_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "130410 bytes"
+    },
+    {
+      "candidate_id": "C0149",
+      "doi": "10.3390/pharmaceutics18121632",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.mdpi.com",
+      "target_url": "https://www.mdpi.com/1999-4923/18/12/1632/pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0149_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "152324 bytes"
+    },
+    {
+      "candidate_id": "C0150",
+      "doi": "10.1073/pnas.2623869123",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13732075/pdf/pnas.202623869.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0150_2026_PMC13732075.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "35614B XML / 20 paras"
+    },
+    {
+      "candidate_id": "C0151",
+      "doi": "10.21203/rs.3.rs-10726784/v1",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "www.researchsquare.com",
+      "target_url": "https://www.researchsquare.com/article/rs-10726784/latest.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0151_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "3167041 bytes"
+    },
+    {
+      "candidate_id": "C0152",
+      "doi": "10.3390/biomedicines14112641",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.mdpi.com",
+      "target_url": "https://www.mdpi.com/2227-9059/14/11/2641/pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0152_2026.pdf",
+      "status": "not_pdf",
+      "detail": "Content-Type=text/html size=1848"
+    },
+    {
+      "candidate_id": "C0153",
+      "doi": "10.1186/s41073-026-00214-1",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "link.springer.com",
+      "target_url": "https://link.springer.com/content/pdf/10.1186/s41073-026-00214-1.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0153_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "1357417 bytes"
+    },
+    {
+      "candidate_id": "C0154",
+      "doi": "10.64898/2026.11.30.770142",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.biorxiv.org",
+      "target_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/02/2026.11.30.770142.full.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0154_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "1425545 bytes"
+    },
+    {
+      "candidate_id": "C0155",
+      "doi": "10.3390/polym18141684",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.mdpi.com",
+      "target_url": "https://www.mdpi.com/2073-4360/18/14/1684/pdf?version=1783504232",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0155_2026.pdf",
+      "status": "downloaded",
+      "detail": "136105 bytes (application/pdf)"
+    },
+    {
+      "candidate_id": "C0156",
+      "doi": "10.1111/dewb.70011",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13570756/pdf/DEWB-26-227.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0156_2026.pdf",
+      "status": "http_400",
+      "detail": "HTTP Error 400: Bad Request"
+    },
+    {
+      "candidate_id": "C0157",
+      "doi": "10.47176/mjiri.40.20",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13404472/pdf/",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0157_2026_PMC13404472.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "116033B XML / 72 paras"
+    },
+    {
+      "candidate_id": "C0158",
+      "doi": "10.1136/bmj-2025-087581",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.biorxiv.org",
+      "target_url": "https://www.biorxiv.org/content/biorxiv/early/2025/09/03/2025.08.29.673016.full.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0158_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "742878 bytes"
+    },
+    {
+      "candidate_id": "C0159",
+      "doi": "10.3390/ijms27135852",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.mdpi.com",
+      "target_url": "https://www.mdpi.com/1422-0067/27/13/5852/pdf?version=1782725074",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0159_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "136252 bytes"
+    },
+    {
+      "candidate_id": "C0160",
+      "doi": "10.7554/elife.113403",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "cdn.elifesciences.org",
+      "target_url": "https://cdn.elifesciences.org/articles/113403/elife-113403-v1.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0160_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "235516 bytes"
+    },
+    {
+      "candidate_id": "C0161",
+      "doi": "10.1186/s41016-026-00444-8",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "link.springer.com",
+      "target_url": "https://link.springer.com/content/pdf/10.1186/s41016-026-00444-8.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0161_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "997590 bytes"
+    },
+    {
+      "candidate_id": "C0162",
+      "doi": "10.17816/cp15879",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "cyberleninka.ru",
+      "target_url": "https://cyberleninka.ru/article/n/lets-use-chatgpt-for-research-fictitious-citations-who-s-responsible/pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0162_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "170112 bytes"
+    },
+    {
+      "candidate_id": "C0163",
+      "doi": "10.1371/journal.pbio.3003905",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "journals.plos.org",
+      "target_url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003905&type=printable",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0163_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "129460 bytes"
+    },
+    {
+      "candidate_id": "C0164",
+      "doi": "10.3389/fonc.2026.2018725",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.frontiersin.org",
+      "target_url": "https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2026.2018725/pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0164_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "1621192 bytes"
+    },
+    {
+      "candidate_id": "C0165",
+      "doi": "10.1002/acr.80005",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13613243/pdf/ACR-78-1372.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0165_2026_PMC13613243.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "87732B XML / 43 paras"
+    },
+    {
+      "candidate_id": "C0166",
+      "doi": "10.1073/pnas.2420092122",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12358853/pdf/",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0166_2025_PMC12358853.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "146719B XML / 79 paras"
+    },
+    {
+      "candidate_id": "C0167",
+      "doi": "10.3346/jkms.2026.41.e84",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12976632/pdf/jkms-41-e84.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0167_2026_PMC12976632.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "63729B XML / 88 paras"
+    },
+    {
+      "candidate_id": "C0168",
+      "doi": "10.1038/s41551-026-01838-w",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.nature.com",
+      "target_url": "https://www.nature.com/articles/s41551-026-01838-w.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0168_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "421576 bytes"
+    },
+    {
+      "candidate_id": "C0169",
+      "doi": "10.1186/s41073-026-00236-9",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13632273/pdf/",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0169_2026_PMC13632273.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "98349B XML / 73 paras"
+    },
+    {
+      "candidate_id": "C0170",
+      "doi": "10.1038/s44319-026-00764-x",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "link.springer.com",
+      "target_url": "https://link.springer.com/content/pdf/10.1038/s44319-026-00764-x.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0170_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "1646742 bytes"
+    },
+    {
+      "candidate_id": "C0171",
+      "doi": "10.4196/kjpp.26.189",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13321989/pdf/kjpp-30-4-265.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0171_2026_PMC13321989.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "59511B XML / 24 paras"
+    },
+    {
+      "candidate_id": "C0172",
+      "doi": "10.1186/s12951-026-05067-w",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "link.springer.com",
+      "target_url": "https://link.springer.com/content/pdf/10.1186/s12951-026-05067-w.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0172_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "707768 bytes"
+    },
+    {
+      "candidate_id": "C0173",
+      "doi": "10.1186/s41073-025-00177-9",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "researchintegrityjournal.biomedcentral.com",
+      "target_url": "https://researchintegrityjournal.biomedcentral.com/counter/pdf/10.1186/s41073-025-00177-9",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0173_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "1269221 bytes"
+    },
+    {
+      "candidate_id": "C0174",
+      "doi": "10.1038/s41598-026-66445-w",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.nature.com",
+      "target_url": "https://www.nature.com/articles/s41598-026-66445-w.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0174_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "750317 bytes"
+    },
+    {
+      "candidate_id": "C0176",
+      "doi": "10.1038/s41589-026-02346-3",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.nature.com",
+      "target_url": "https://www.nature.com/articles/s41589-026-02346-3.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0176_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "453700 bytes"
+    },
+    {
+      "candidate_id": "C0177",
+      "doi": "10.1038/s41467-026-77966-3",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.nature.com",
+      "target_url": "https://www.nature.com/articles/s41467-026-77966-3.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0177_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "185222 bytes"
+    },
+    {
+      "candidate_id": "C0178",
+      "doi": "10.1038/s41467-026-74778-3",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.nature.com",
+      "target_url": "https://www.nature.com/articles/s41467-026-74778-3.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0178_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "173864 bytes"
+    },
+    {
+      "candidate_id": "C0179",
+      "doi": "10.1016/j.imr.2026.101385",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13769214/pdf/",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0179_2026_PMC13769214.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "121000B XML / 68 paras"
+    },
+    {
+      "candidate_id": "C0180",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2502.15429v6",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0180_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "787478 bytes"
+    },
+    {
+      "candidate_id": "C0181",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2612.26921v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0181_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "1225678 bytes"
+    },
+    {
+      "candidate_id": "C0182",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2611.10474v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0182_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "377835 bytes"
+    },
+    {
+      "candidate_id": "C0183",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2606.07554v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0183_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "2112320 bytes"
+    },
+    {
+      "candidate_id": "C0184",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2609.24101v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0184_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "601904 bytes"
+    },
+    {
+      "candidate_id": "C0185",
+      "doi": "10.1016/j.joi.2025.101682",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2507.17127v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0185_2025.pdf",
+      "status": "downloaded",
+      "detail": "1667496 bytes (application/pdf)"
+    },
+    {
+      "candidate_id": "C0186",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2404.15306v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0186_2024.pdf",
+      "status": "skipped_exists",
+      "detail": "1323516 bytes"
+    },
+    {
+      "candidate_id": "C0187",
+      "doi": "10.1080/21655979.2025.2542668",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2503.21267v2",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0187_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "354813 bytes"
+    },
+    {
+      "candidate_id": "C0188",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2502.00673v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0188_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "664007 bytes"
+    },
+    {
+      "candidate_id": "C0189",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2306.06710v3",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0189_2023.pdf",
+      "status": "skipped_exists",
+      "detail": "5222206 bytes"
+    },
+    {
+      "candidate_id": "C0190",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2412.03775v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0190_2024.pdf",
+      "status": "skipped_exists",
+      "detail": "645741 bytes"
+    },
+    {
+      "candidate_id": "C0191",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2309.00912v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0191_2023.pdf",
+      "status": "skipped_exists",
+      "detail": "8926161 bytes"
+    },
+    {
+      "candidate_id": "C0192",
+      "doi": "10.1108/jd-05-2026-0255",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2605.04334v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0192_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "4537509 bytes"
+    },
+    {
+      "candidate_id": "C0193",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2411.17447v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0193_2024.pdf",
+      "status": "skipped_exists",
+      "detail": "4024867 bytes"
+    },
+    {
+      "candidate_id": "C0194",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2310.05941v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0194_2023.pdf",
+      "status": "skipped_exists",
+      "detail": "2049139 bytes"
+    },
+    {
+      "candidate_id": "C0195",
+      "doi": "10.1073/pnas.2119086119",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2110.07798v2",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0195_2021.pdf",
+      "status": "skipped_exists",
+      "detail": "1671471 bytes"
+    },
+    {
+      "candidate_id": "C0196",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2511.21176v2",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0196_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "7854256 bytes"
+    },
+    {
+      "candidate_id": "C0197",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2509.18403v3",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0197_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "1589976 bytes"
+    },
+    {
+      "candidate_id": "C0198",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2303.16302v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0198_2023.pdf",
+      "status": "skipped_exists",
+      "detail": "1000314 bytes"
+    },
+    {
+      "candidate_id": "C0199",
+      "doi": "10.1007/s11192-021-04104-9",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2108.12837v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0199_2021.pdf",
+      "status": "skipped_exists",
+      "detail": "1211587 bytes"
+    },
+    {
+      "candidate_id": "C0200",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2605.17534v3",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0200_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "1865318 bytes"
+    },
+    {
+      "candidate_id": "C0201",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2203.04228v3",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0201_2022.pdf",
+      "status": "skipped_exists",
+      "detail": "979741 bytes"
+    },
+    {
+      "candidate_id": "C0202",
+      "doi": "10.1007/s11948-022-00391-4",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2105.12872v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0202_2021.pdf",
+      "status": "skipped_exists",
+      "detail": "8961482 bytes"
+    },
+    {
+      "candidate_id": "C0203",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2406.04095v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0203_2024.pdf",
+      "status": "skipped_exists",
+      "detail": "427097 bytes"
+    },
+    {
+      "candidate_id": "C0204",
+      "doi": "10.1002/asi.70028",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2403.16851v3",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0204_2024.pdf",
+      "status": "skipped_exists",
+      "detail": "932585 bytes"
+    },
+    {
+      "candidate_id": "C0205",
+      "doi": "10.1080/08989621.2026.2733727",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2604.22458v2",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0205_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "3791985 bytes"
+    },
+    {
+      "candidate_id": "C0206",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2305.09307v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0206_2023.pdf",
+      "status": "skipped_exists",
+      "detail": "860142 bytes"
+    },
+    {
+      "candidate_id": "C0207",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2309.16388v2",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0207_2023.pdf",
+      "status": "skipped_exists",
+      "detail": "8842989 bytes"
+    },
+    {
+      "candidate_id": "C0208",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2607.23011v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0208_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "764004 bytes"
+    },
+    {
+      "candidate_id": "C0209",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2505.05763v2",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0209_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "894746 bytes"
+    },
+    {
+      "candidate_id": "C0210",
+      "doi": "10.1093/bib/bbac404",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "https://arxiv.org/pdf/2102.10062",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0210_2022.pdf",
+      "status": "skipped_exists",
+      "detail": "895008 bytes"
+    },
+    {
+      "candidate_id": "C0211",
+      "doi": "10.5287/ora-5jbbox7je",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "ora.ox.ac.uk",
+      "target_url": "https://ora.ox.ac.uk/objects/uuid:3b99b89b-afca-4528-97da-8a62d47cb8b2/files/d4b29b672m",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0211_2023.pdf",
+      "status": "skipped_exists",
+      "detail": "23700089 bytes"
+    },
+    {
+      "candidate_id": "C0212",
+      "doi": "10.3390/biomimetics9020092",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.mdpi.com",
+      "target_url": "https://www.mdpi.com/2313-7673/9/2/92/pdf?version=1707183785",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0212_2024.pdf",
+      "status": "downloaded",
+      "detail": "21121465 bytes (application/pdf)"
+    },
+    {
+      "candidate_id": "C0213",
+      "doi": "10.1016/j.copbio.2022.102881",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "https://arxiv.org/pdf/2210.09085",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0213_2023.pdf",
+      "status": "skipped_exists",
+      "detail": "745716 bytes"
+    },
+    {
+      "candidate_id": "C0214",
+      "doi": "10.1007/s10994-025-06955-2",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "link.springer.com",
+      "target_url": "https://link.springer.com/content/pdf/10.1007/s10994-025-06955-2.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0214_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "2618620 bytes"
+    },
+    {
+      "candidate_id": "C0215",
+      "doi": "10.1038/s44160-022-00231-0",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.nature.com",
+      "target_url": "https://www.nature.com/articles/s44160-022-00231-0.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0215_2023.pdf",
+      "status": "not_pdf",
+      "detail": "Content-Type=text/html; charset=utf-8 size=386413"
+    },
+    {
+      "candidate_id": "C0216",
+      "doi": "10.26434/chemrxiv-2025-sxfvl-v2",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "chemrxiv.org",
+      "target_url": "https://chemrxiv.org/engage/api-gateway/chemrxiv/assets/orp/resource/item/6842fee8c1cb1ecda0e37e5b/original/closed-loop-vision-guided-experimental-control-in-self-driving-labs.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0216_2025.pdf",
+      "status": "http_403",
+      "detail": "HTTP Error 403: Forbidden"
+    },
+    {
+      "candidate_id": "C0217",
+      "doi": "10.53964/jmn.2025002",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "image.innovationforever.com",
+      "target_url": "https://image.innovationforever.com//file/20251103/220e9838b9b1466081f2d0c9a2f4a9a7/JMN20250136.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0217_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "3579696 bytes"
+    },
+    {
+      "candidate_id": "C0218",
+      "doi": "10.1109/tnse.2021.3086508",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "https://arxiv.org/pdf/2002.01648",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0218_2021.pdf",
+      "status": "skipped_exists",
+      "detail": "1355297 bytes"
+    },
+    {
+      "candidate_id": "C0219",
+      "doi": "10.5772/intechopen.1013831",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "www.intechopen.com",
+      "target_url": "https://www.intechopen.com/citation-pdf-url/1232506",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0219_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "740622 bytes"
+    },
+    {
+      "candidate_id": "C0221",
+      "doi": "10.1007/978-3-030-87193-2_1",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "https://arxiv.org/pdf/2106.01860",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0221_2021.pdf",
+      "status": "skipped_exists",
+      "detail": "1097181 bytes"
+    },
+    {
+      "candidate_id": "C0223",
+      "doi": "10.67291/baee5779",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "doi.org",
+      "target_url": "https://doi.org/10.67291/baee5779",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0223_2026.pdf",
+      "status": "not_pdf",
+      "detail": "Content-Type=text/html; charset=UTF-8 size=8321"
+    },
+    {
+      "candidate_id": "C0224",
+      "doi": "10.5281/zenodo.25451510",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "zenodo.org",
+      "target_url": "https://zenodo.org/records/25451511/files/Escaping_the_Closed_Loop_Scientific_Edition_EN.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0224_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "690494 bytes"
+    },
+    {
+      "candidate_id": "C0225",
+      "doi": "10.1038/s42254-021-00314-5",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "www.osti.gov",
+      "target_url": "https://www.osti.gov/servlets/purl/2282016",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0225_2021.pdf",
+      "status": "skipped_exists",
+      "detail": "2979574 bytes"
+    },
+    {
+      "candidate_id": "C0227",
+      "doi": "10.5281/zenodo.18558513",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "zenodo.org",
+      "target_url": "https://zenodo.org/records/18558514/files/48-Abhinandan%20Satapathy.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0227_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "4416934 bytes"
+    },
+    {
+      "candidate_id": "C0228",
+      "doi": "10.52202/079017-1506",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "proceedings.neurips.cc",
+      "target_url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/54dd9e0cff6d9214e20d97eb2a3bae49-Paper-Conference.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0228_2024.pdf",
+      "status": "skipped_exists",
+      "detail": "16483897 bytes"
+    },
+    {
+      "candidate_id": "C0229",
+      "doi": "10.1038/s42256-023-00618-4",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.nature.com",
+      "target_url": "https://www.nature.com/articles/s42256-023-00618-4.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0229_2023.pdf",
+      "status": "not_pdf",
+      "detail": "Content-Type=text/html; charset=utf-8 size=620933"
+    },
+    {
+      "candidate_id": "C0231",
+      "doi": "10.1002/aaai.12149",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "https://arxiv.org/pdf/2312.06798",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0231_2024.pdf",
+      "status": "skipped_exists",
+      "detail": "4024678 bytes"
+    },
+    {
+      "candidate_id": "C0232",
+      "doi": "10.48550/arxiv.2504.00986",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2504.00986",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0232_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "414870 bytes"
+    },
+    {
+      "candidate_id": "C0234",
+      "doi": "10.48550/arxiv.2201.13192",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2201.13192",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0234_2022.pdf",
+      "status": "skipped_exists",
+      "detail": "930260 bytes"
+    },
+    {
+      "candidate_id": "C0235",
+      "doi": "10.3389/fgene.2020.625659",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.frontiersin.org",
+      "target_url": "https://www.frontiersin.org/articles/10.3389/fgene.2020.625659/pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0235_2021.pdf",
+      "status": "skipped_exists",
+      "detail": "2640398 bytes"
+    },
+    {
+      "candidate_id": "C0237",
+      "doi": "10.1109/tkde.2024.3471508",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "https://arxiv.org/pdf/2312.06682",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0237_2024.pdf",
+      "status": "skipped_exists",
+      "detail": "8317543 bytes"
+    },
+    {
+      "candidate_id": "C0238",
+      "doi": "10.24963/ijcai.2025/623",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "www.ijcai.org",
+      "target_url": "https://www.ijcai.org/proceedings/2025/0623.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0238_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "306426 bytes"
+    },
+    {
+      "candidate_id": "C0239",
+      "doi": "10.48550/arxiv.2605.21083",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "https://arxiv.org/pdf/2605.21083",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0239_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "578945 bytes"
+    },
+    {
+      "candidate_id": "C0241",
+      "doi": "10.1063/5.0283450",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "pubs.aip.org",
+      "target_url": "https://pubs.aip.org/aip/aml/article-pdf/doi/10.1063/5.0283450/20778621/040901_1_5.0283450.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0241_2025.pdf",
+      "status": "http_403",
+      "detail": "HTTP Error 403: Forbidden"
+    },
+    {
+      "candidate_id": "C0242",
+      "doi": "10.48550/arxiv.2302.04737",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2302.04737",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0242_2023.pdf",
+      "status": "skipped_exists",
+      "detail": "2923314 bytes"
+    },
+    {
+      "candidate_id": "C0243",
+      "doi": "10.1007/s10409-021-01148-1",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "https://arxiv.org/pdf/2105.09506",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0243_2021.pdf",
+      "status": "skipped_exists",
+      "detail": "3074213 bytes"
+    },
+    {
+      "candidate_id": "C0244",
+      "doi": "10.21203/rs.3.rs-10423323/v1",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "www.researchsquare.com",
+      "target_url": "https://www.researchsquare.com/article/rs-10423323/latest.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0244_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "3843097 bytes"
+    },
+    {
+      "candidate_id": "C0245",
+      "doi": "10.1186/s12859-025-06187-0",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "bmcbioinformatics.biomedcentral.com",
+      "target_url": "https://bmcbioinformatics.biomedcentral.com/counter/pdf/10.1186/s12859-025-06187-0",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0245_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "6899390 bytes"
+    },
+    {
+      "candidate_id": "C0246",
+      "doi": "10.1145/3774904.3792251",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "dl.acm.org",
+      "target_url": "https://dl.acm.org/doi/pdf/10.1145/3774904.3792251",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0246_2026.pdf",
+      "status": "http_403",
+      "detail": "HTTP Error 403: Forbidden"
+    },
+    {
+      "candidate_id": "C0247",
+      "doi": "10.1038/s42256-025-01014-w",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.biorxiv.org",
+      "target_url": "https://www.biorxiv.org/content/biorxiv/early/2023/10/17/2023.10.13.562216.full.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0247_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "2805026 bytes"
+    },
+    {
+      "candidate_id": "C0248",
+      "doi": "10.3929/ethz-c-000800192",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "https://arxiv.org/pdf/2403.14404",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0248_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "4272794 bytes"
+    },
+    {
+      "candidate_id": "C0249",
+      "doi": "10.3390/ijms22020547",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.mdpi.com",
+      "target_url": "https://www.mdpi.com/1422-0067/22/2/547/pdf?version=1610100936",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0249_2021.pdf",
+      "status": "skipped_exists",
+      "detail": "2054961 bytes"
+    },
+    {
+      "candidate_id": "C0250",
+      "doi": "10.1038/s44386-026-00078-x",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.nature.com",
+      "target_url": "https://www.nature.com/articles/s44386-026-00078-x.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0250_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "1353752 bytes"
+    },
+    {
+      "candidate_id": "C0251",
+      "doi": "10.3390/biology15201859",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13701434/pdf/biology-15-01859.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0251_2026_PMC13701434.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "182692B XML / 83 paras"
+    },
+    {
+      "candidate_id": "C0252",
+      "doi": "10.1038/s44386-026-00075-0",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.nature.com",
+      "target_url": "https://www.nature.com/articles/s44386-026-00075-0.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0252_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "3404558 bytes"
+    },
+    {
+      "candidate_id": "C0254",
+      "doi": "10.3389/fcell.2026.2004207",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.frontiersin.org",
+      "target_url": "https://www.frontiersin.org/journals/cell-and-developmental-biology/articles/10.3389/fcell.2026.2004207/pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0254_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "5587782 bytes"
+    },
+    {
+      "candidate_id": "C0255",
+      "doi": "10.1038/s41698-026-01407-z",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.nature.com",
+      "target_url": "https://www.nature.com/articles/s41698-026-01407-z_reference.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0255_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "3679339 bytes"
+    },
+    {
+      "candidate_id": "C0256",
+      "doi": "10.2196/114408",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13694082/pdf/jmir-v28-e114408.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0256_2026.pdf",
+      "status": "http_400",
+      "detail": "HTTP Error 400: Bad Request"
+    },
+    {
+      "candidate_id": "C0257",
+      "doi": "10.1049/syb2.70055",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "cronfa.swan.ac.uk",
+      "target_url": "https://cronfa.swan.ac.uk/Record/cronfa71290/Download/71290__36525__2a56dacca06f4d2b8178e9f4856e8105.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0257_2026.pdf",
+      "status": "http_403",
+      "detail": "HTTP Error 403: Forbidden"
+    },
+    {
+      "candidate_id": "C0259",
+      "doi": "10.3389/fimmu.2026.1954008",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.frontiersin.org",
+      "target_url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1954008/pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0259_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "920699 bytes"
+    },
+    {
+      "candidate_id": "C0260",
+      "doi": "10.64898/2026.11.12.766252",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.biorxiv.org",
+      "target_url": "https://www.biorxiv.org/content/biorxiv/early/2026/11/17/2026.11.12.766252.full.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0260_2026.pdf",
+      "status": "downloaded",
+      "detail": "1162369 bytes (application/pdf)"
+    },
+    {
+      "candidate_id": "C0261",
+      "doi": "10.3390/ijms27219479",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13763112/pdf/",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0261_2026_PMC13763112.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "264018B XML / 160 paras"
+    },
+    {
+      "candidate_id": "C0262",
+      "doi": "10.3390/ijms27198489",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13665523/pdf/ijms-27-08489.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0262_2026_PMC13665523.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "75885B XML / 22 paras"
+    },
+    {
+      "candidate_id": "C0263",
+      "doi": "10.3390/microorganisms14102380",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13707634/pdf/microorganisms-14-02380.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0263_2026_PMC13707634.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "101517B XML / 49 paras"
+    },
+    {
+      "candidate_id": "C0264",
+      "doi": "10.1021/cbmi.6c00198",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13625730/pdf/",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0264_2026_PMC13625730.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "24059B XML / 12 paras"
+    },
+    {
+      "candidate_id": "C0265",
+      "doi": "10.34133/csbj.0130",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13484285/pdf/",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0265_2026_PMC13484285.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "131880B XML / 123 paras"
+    },
+    {
+      "candidate_id": "C0266",
+      "doi": "10.7171/001c.167609",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13541213/pdf/jbt_2026_37_3_167609.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0266_2026_PMC13541213.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "78934B XML / 34 paras"
+    },
+    {
+      "candidate_id": "C0267",
+      "doi": "10.3389/fimmu.2026.1924665",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.frontiersin.org",
+      "target_url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1924665/pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0267_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "1403792 bytes"
+    },
+    {
+      "candidate_id": "C0268",
+      "doi": "10.2147/ijn.s663830",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13702050/pdf/IJN-21-663830.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0268_2026_PMC13702050.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "15877B XML / 15 paras"
+    },
+    {
+      "candidate_id": "C0269",
+      "doi": "10.1002/chem.71733",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13805594/pdf/CHEM-32-e71733.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0269_2026_PMC13805594.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "114140B XML / 54 paras"
+    },
+    {
+      "candidate_id": "C0270",
+      "doi": "10.1186/s13040-026-00605-6",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "avesis.yyu.edu.tr",
+      "target_url": "https://avesis.yyu.edu.tr/publication/details/0d1a7675-45a7-430b-94ef-956ba4167f1a/oai/document.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0270_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "2549695 bytes"
+    },
+    {
+      "candidate_id": "C0271",
+      "doi": "10.1038/s41698-026-01513-y",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.nature.com",
+      "target_url": "https://www.nature.com/articles/s41698-026-01513-y_reference.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0271_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "6937427 bytes"
+    },
+    {
+      "candidate_id": "C0273",
+      "doi": "10.3390/bioengineering13111362",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.mdpi.com",
+      "target_url": "https://www.mdpi.com/2306-5354/13/11/1362/pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0273_2026.pdf",
+      "status": "downloaded",
+      "detail": "252516 bytes (application/pdf)"
+    },
+    {
+      "candidate_id": "C0274",
+      "doi": "10.1002/adma.74721",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "zenodo.org",
+      "target_url": "https://zenodo.org/records/24397620/files/996.Advanced%20Materials_Artificial%20Intelligence%20Meets%20Micro%20Nanorobotics_Fatma%20M%20Yurtsever_Review.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0274_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "2784325 bytes"
+    },
+    {
+      "candidate_id": "C0275",
+      "doi": "10.1016/j.jpi.2026.100720",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13676132/pdf/main.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0275_2026_PMC13676132.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "158045B XML / 131 paras"
+    },
+    {
+      "candidate_id": "C0277",
+      "doi": "10.1038/s42003-026-11545-6",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.nature.com",
+      "target_url": "https://www.nature.com/articles/s42003-026-11545-6.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0277_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "1112062 bytes"
+    },
+    {
+      "candidate_id": "C0278",
+      "doi": "10.1002/exp2.70228",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13733598/pdf/EXP2-9999-0.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0278_2026_PMC13733598.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "310524B XML / 101 paras"
+    },
+    {
+      "candidate_id": "C0281",
+      "doi": "10.64898/2026.09.13.751209",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.biorxiv.org",
+      "target_url": "https://www.biorxiv.org/content/biorxiv/early/2026/09/18/2026.09.13.751209.full.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0281_2026.pdf",
+      "status": "downloaded",
+      "detail": "6671903 bytes (application/pdf)"
+    },
+    {
+      "candidate_id": "C0282",
+      "doi": "10.3389/fchem.2026.1914886",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.frontiersin.org",
+      "target_url": "https://www.frontiersin.org/journals/chemistry/articles/10.3389/fchem.2026.1914886/pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0282_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "4509185 bytes"
+    },
+    {
+      "candidate_id": "C0283",
+      "doi": "10.1093/nsr/nwag140",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "www.techrxiv.org",
+      "target_url": "https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.176369442.22009541/v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0283_2026.pdf",
+      "status": "http_403",
+      "detail": "HTTP Error 403: Forbidden"
+    },
+    {
+      "candidate_id": "C0284",
+      "doi": "10.1021/acs.chemrev.6c00154",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13474564/pdf/",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0284_2026_PMC13474564.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "650346B XML / 230 paras"
+    },
+    {
+      "candidate_id": "C0285",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2510.05433v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0285_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "3593223 bytes"
+    },
+    {
+      "candidate_id": "C0286",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2210.09085v2",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0286_2022.pdf",
+      "status": "skipped_exists",
+      "detail": "745716 bytes"
+    },
+    {
+      "candidate_id": "C0287",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2606.18390v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0287_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "8955529 bytes"
+    },
+    {
+      "candidate_id": "C0288",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2310.01433v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0288_2023.pdf",
+      "status": "skipped_exists",
+      "detail": "14671538 bytes"
+    },
+    {
+      "candidate_id": "C0289",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2309.15294v2",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0289_2023.pdf",
+      "status": "skipped_exists",
+      "detail": "1829557 bytes"
+    },
+    {
+      "candidate_id": "C0290",
+      "doi": "10.1016/j.coisb.2017.05.010",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2109.06691v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0290_2021.pdf",
+      "status": "skipped_exists",
+      "detail": "3732925 bytes"
+    },
+    {
+      "candidate_id": "C0291",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2607.04508v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0291_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "5853257 bytes"
+    },
+    {
+      "candidate_id": "C0292",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2608.07232v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0292_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "13464874 bytes"
+    },
+    {
+      "candidate_id": "C0293",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2510.25368v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0293_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "2105500 bytes"
+    },
+    {
+      "candidate_id": "C0294",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2302.07405v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0294_2023.pdf",
+      "status": "skipped_exists",
+      "detail": "12549004 bytes"
+    },
+    {
+      "candidate_id": "C0295",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2612.00998v2",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0295_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "2216428 bytes"
+    },
+    {
+      "candidate_id": "C0296",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2606.29610v4",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0296_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "1236465 bytes"
+    },
+    {
+      "candidate_id": "C0297",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2611.06022v2",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0297_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "557153 bytes"
+    },
+    {
+      "candidate_id": "C0298",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2610.24181v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0298_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "1924009 bytes"
+    },
+    {
+      "candidate_id": "C0299",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2105.09506v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0299_2021.pdf",
+      "status": "skipped_exists",
+      "detail": "3074213 bytes"
+    },
+    {
+      "candidate_id": "C0300",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2511.06585v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0300_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "648926 bytes"
+    },
+    {
+      "candidate_id": "C0301",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2401.12435v2",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0301_2024.pdf",
+      "status": "skipped_exists",
+      "detail": "1437127 bytes"
+    },
+    {
+      "candidate_id": "C0302",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2404.16347v2",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0302_2024.pdf",
+      "status": "skipped_exists",
+      "detail": "3825669 bytes"
+    },
+    {
+      "candidate_id": "C0303",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2510.01206v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0303_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "661630 bytes"
+    },
+    {
+      "candidate_id": "C0304",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2410.12810v2",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0304_2024.pdf",
+      "status": "skipped_exists",
+      "detail": "16583174 bytes"
+    },
+    {
+      "candidate_id": "C0305",
+      "doi": "10.1364/josab.430206",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2104.13471v2",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0305_2021.pdf",
+      "status": "skipped_exists",
+      "detail": "4977523 bytes"
+    },
+    {
+      "candidate_id": "C0306",
+      "doi": "10.1088/1361-6560/ae95d7",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2601.18780v2",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0306_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "6108876 bytes"
+    },
+    {
+      "candidate_id": "C0307",
+      "doi": "10.1364/oe.500529",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2303.16041v3",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0307_2023.pdf",
+      "status": "skipped_exists",
+      "detail": "8481266 bytes"
+    },
+    {
+      "candidate_id": "C0308",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2609.36947v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0308_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "1154897 bytes"
+    },
+    {
+      "candidate_id": "C0309",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2403.07786v4",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0309_2024.pdf",
+      "status": "skipped_exists",
+      "detail": "21481192 bytes"
+    },
+    {
+      "candidate_id": "C0310",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2606.21945v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0310_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "2375856 bytes"
+    },
+    {
+      "candidate_id": "C0311",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2401.07379v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0311_2024.pdf",
+      "status": "skipped_exists",
+      "detail": "6685383 bytes"
+    },
+    {
+      "candidate_id": "C0312",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2607.01749v2",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0312_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "4018918 bytes"
+    },
+    {
+      "candidate_id": "C0313",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2504.00986v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0313_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "414870 bytes"
+    },
+    {
+      "candidate_id": "C0314",
+      "doi": "10.1088/2632-2153/ad3159",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2312.15301v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0314_2023.pdf",
+      "status": "skipped_exists",
+      "detail": "933539 bytes"
+    },
+    {
+      "candidate_id": "C0315",
+      "doi": "10.1016/j.jfranklin.2024.106671",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2302.08796v2",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0315_2023.pdf",
+      "status": "skipped_exists",
+      "detail": "800639 bytes"
+    },
+    {
+      "candidate_id": "C0316",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2606.14489v3",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0316_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "867352 bytes"
+    },
+    {
+      "candidate_id": "C0317",
+      "doi": "10.1109/tbme.2026.3666306",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2611.26111v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0317_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "8304764 bytes"
+    },
+    {
+      "candidate_id": "C0318",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2502.07129v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0318_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "5560302 bytes"
+    },
+    {
+      "candidate_id": "C0319",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2512.16559v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0319_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "1821700 bytes"
+    },
+    {
+      "candidate_id": "C0320",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2604.20993v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0320_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "1632300 bytes"
+    },
+    {
+      "candidate_id": "C0321",
+      "doi": "10.48550/arxiv.2302.09051",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2302.09051",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0321_2023.pdf",
+      "status": "skipped_exists",
+      "detail": "2656860 bytes"
+    },
+    {
+      "candidate_id": "C0322",
+      "doi": "10.61838/bmfopen.658",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "bmfopen.com",
+      "target_url": "https://bmfopen.com/index.php/bmfopen/article/download/658/487",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0322_2026.pdf",
+      "status": "error",
+      "detail": "<urlopen error _ssl.c:1064: The handshake operation timed out>"
+    },
+    {
+      "candidate_id": "C0323",
+      "doi": "10.48550/arxiv.2607.28374",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "https://arxiv.org/pdf/2607.28374",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0323_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "2504791 bytes"
+    },
+    {
+      "candidate_id": "C0324",
+      "doi": "10.48550/arxiv.2402.04614",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2402.04614",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0324_2024.pdf",
+      "status": "skipped_exists",
+      "detail": "960651 bytes"
+    },
+    {
+      "candidate_id": "C0325",
+      "doi": "10.48550/arxiv.2304.11633",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2304.11633",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0325_2023.pdf",
+      "status": "skipped_exists",
+      "detail": "374284 bytes"
+    },
+    {
+      "candidate_id": "C0326",
+      "doi": "10.5281/zenodo.17778044",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "zenodo.org",
+      "target_url": "https://zenodo.org/records/17778045/files/Az%20AI-hallucin%C3%A1ci%C3%B3k%20%C3%A9s%20biztons%C3%A1gi%20hib%C3%A1k%20kib%C5%91v%C3%ADtett%20t%C3%A9rk%C3%A9pe_%20a%20SIPERS%20fogalmi%20tartom%C3%A1ny%20bevezet%C3%A9se.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0326_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "554564 bytes"
+    },
+    {
+      "candidate_id": "C0327",
+      "doi": "10.18653/v1/2024.findings-naacl.100",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "aclanthology.org",
+      "target_url": "https://aclanthology.org/2024.findings-naacl.100.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0327_2024.pdf",
+      "status": "skipped_exists",
+      "detail": "1516887 bytes"
+    },
+    {
+      "candidate_id": "C0328",
+      "doi": "10.18653/v1/2023.ijcnlp-main.20",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "aclanthology.org",
+      "target_url": "https://aclanthology.org/2023.ijcnlp-main.20.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0328_2023.pdf",
+      "status": "skipped_exists",
+      "detail": "1398161 bytes"
+    },
+    {
+      "candidate_id": "C0329",
+      "doi": "10.70062/slrj.v2i1.277",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "engineering.ifrel.org",
+      "target_url": "https://engineering.ifrel.org/index.php/slrj/article/download/277/89",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0329_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "639078 bytes"
+    },
+    {
+      "candidate_id": "C0330",
+      "doi": "10.14573/altex.2504041",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "www.altex.org",
+      "target_url": "https://www.altex.org/index.php/altex/article/download/2961/2806",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0330_2025.pdf",
+      "status": "http_403",
+      "detail": "HTTP Error 403: Forbidden"
+    },
+    {
+      "candidate_id": "C0331",
+      "doi": "10.18653/v1/2025.emnlp-main.1505",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "aclanthology.org",
+      "target_url": "https://aclanthology.org/2025.emnlp-main.1505.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0331_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "2411522 bytes"
+    },
+    {
+      "candidate_id": "C0332",
+      "doi": "10.48550/arxiv.2611.38579",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "https://arxiv.org/pdf/2611.38579",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0332_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "415608 bytes"
+    },
+    {
+      "candidate_id": "C0333",
+      "doi": "10.48550/arxiv.2406.10625",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2406.10625",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0333_2024.pdf",
+      "status": "skipped_exists",
+      "detail": "945766 bytes"
+    },
+    {
+      "candidate_id": "C0337",
+      "doi": "10.1016/j.cbi.2025.111547",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "biblio.vub.ac.be",
+      "target_url": "https://biblio.vub.ac.be/vubirfiles/129958111/paper.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0337_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "533936 bytes"
+    },
+    {
+      "candidate_id": "C0338",
+      "doi": "10.48550/arxiv.2603.13988",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "https://arxiv.org/pdf/2603.13988",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0338_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "1215759 bytes"
+    },
+    {
+      "candidate_id": "C0339",
+      "doi": "10.1007/s00204-025-04065-5",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "link.springer.com",
+      "target_url": "https://link.springer.com/content/pdf/10.1007/s00204-025-04065-5.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0339_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "610470 bytes"
+    },
+    {
+      "candidate_id": "C0340",
+      "doi": "10.1016/j.knosys.2025.114627",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "openaccess.city.ac.uk",
+      "target_url": "https://openaccess.city.ac.uk/id/eprint/35956/1/KNOSYS-D-25-06122.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0340_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "1930165 bytes"
+    },
+    {
+      "candidate_id": "C0341",
+      "doi": "10.1145/3706598.3713633",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "https://arxiv.org/pdf/2504.03029",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0341_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "2570001 bytes"
+    },
+    {
+      "candidate_id": "C0343",
+      "doi": "10.1016/j.reprotox.2025.108937",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "biblio.vub.ac.be",
+      "target_url": "https://biblio.vub.ac.be/vubirfiles/132341472/Reproductive_Toxicology.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0343_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "534111 bytes"
+    },
+    {
+      "candidate_id": "C0344",
+      "doi": "10.1016/j.toxlet.2025.05.001",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "biblio.vub.ac.be",
+      "target_url": "https://biblio.vub.ac.be/vubirfiles/129955161/paper.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0344_2025.pdf",
+      "status": "http_503",
+      "detail": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "candidate_id": "C0345",
+      "doi": "10.1016/j.cotox.2025.100530",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "biblio.vub.ac.be",
+      "target_url": "https://biblio.vub.ac.be/vubirfiles/131157022/Current_Opinion_in_Toxicology.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0345_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "485004 bytes"
+    },
+    {
+      "candidate_id": "C0346",
+      "doi": "10.1016/j.tox.2025.154171",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "biblio.vub.ac.be",
+      "target_url": "https://biblio.vub.ac.be/vubirfiles/131156929/Toxicology.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0346_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "498239 bytes"
+    },
+    {
+      "candidate_id": "C0347",
+      "doi": "10.1016/j.tiv.2025.106077",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "biblio.vub.ac.be",
+      "target_url": "https://biblio.vub.ac.be/vubirfiles/129958794/paper.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0347_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "508099 bytes"
+    },
+    {
+      "candidate_id": "C0348",
+      "doi": "10.1016/j.namjnl.2025.100025",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "biblio.vub.ac.be",
+      "target_url": "https://biblio.vub.ac.be/vubirfiles/129954034/paper.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0348_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "523311 bytes"
+    },
+    {
+      "candidate_id": "C0350",
+      "doi": "10.1016/j.yrtph.2025.105827",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "biblio.vub.ac.be",
+      "target_url": "https://biblio.vub.ac.be/vubirfiles/131157092/Regulatory_Toxicology_and_Pharmacology.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0350_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "504820 bytes"
+    },
+    {
+      "candidate_id": "C0351",
+      "doi": "10.1016/j.etap.2025.104711",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "biblio.vub.ac.be",
+      "target_url": "https://biblio.vub.ac.be/vubirfiles/132341361/Environmental_Toxicology_and_Pharmacology.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0351_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "521439 bytes"
+    },
+    {
+      "candidate_id": "C0352",
+      "doi": "10.1016/j.comtox.2025.100352",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "biblio.vub.ac.be",
+      "target_url": "https://biblio.vub.ac.be/vubirfiles/132996256/Computational_Toxicology.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0352_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "540893 bytes"
+    },
+    {
+      "candidate_id": "C0353",
+      "doi": "10.24963/ijcai.2025/873",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "https://arxiv.org/pdf/2505.14599",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0353_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "742971 bytes"
+    },
+    {
+      "candidate_id": "C0354",
+      "doi": "10.1145/3626772.3657860",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "https://arxiv.org/pdf/2405.02637",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0354_2024.pdf",
+      "status": "skipped_exists",
+      "detail": "743164 bytes"
+    },
+    {
+      "candidate_id": "C0355",
+      "doi": "10.18653/v1/2026.acl-long.282",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "aclanthology.org",
+      "target_url": "https://aclanthology.org/2026.acl-long.282.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0355_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "3035082 bytes"
+    },
+    {
+      "candidate_id": "C0356",
+      "doi": "10.18653/v1/2025.naacl-long.498",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "aclanthology.org",
+      "target_url": "https://aclanthology.org/2025.naacl-long.498.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0356_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "733559 bytes"
+    },
+    {
+      "candidate_id": "C0357",
+      "doi": "10.48550/arxiv.2510.13272",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "openreview.net",
+      "target_url": "https://openreview.net/pdf?id=mZ0gGlXelF",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0357_2026.pdf",
+      "status": "http_403",
+      "detail": "HTTP Error 403: Forbidden"
+    },
+    {
+      "candidate_id": "C0358",
+      "doi": "10.18653/v1/2025.findings-acl.169",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "aclanthology.org",
+      "target_url": "https://aclanthology.org/2025.findings-acl.169.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0358_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "1361836 bytes"
+    },
+    {
+      "candidate_id": "C0359",
+      "doi": "10.18653/v1/2025.naacl-long.442",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "aclanthology.org",
+      "target_url": "https://aclanthology.org/2025.naacl-long.442.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0359_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "466613 bytes"
+    },
+    {
+      "candidate_id": "C0360",
+      "doi": "10.48550/arxiv.2402.07401",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2402.07401",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0360_2024.pdf",
+      "status": "skipped_exists",
+      "detail": "493264 bytes"
+    },
+    {
+      "candidate_id": "C0361",
+      "doi": "10.3390/diagnostics16193142",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13664060/pdf/",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0361_2026_PMC13664060.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "272479B XML / 168 paras"
+    },
+    {
+      "candidate_id": "C0362",
+      "doi": "10.3389/frai.2026.1827553",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.frontiersin.org",
+      "target_url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1827553/pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0362_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "1236818 bytes"
+    },
+    {
+      "candidate_id": "C0364",
+      "doi": "10.3389/frai.2026.1785766",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.frontiersin.org",
+      "target_url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1785766/pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0364_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "3056478 bytes"
+    },
+    {
+      "candidate_id": "C0366",
+      "doi": "10.21203/rs.3.rs-11102306/v1",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "www.researchsquare.com",
+      "target_url": "https://www.researchsquare.com/article/rs-11102306/latest.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0366_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "375270 bytes"
+    },
+    {
+      "candidate_id": "C0367",
+      "doi": "10.3390/bioengineering12111219",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.mdpi.com",
+      "target_url": "https://www.mdpi.com/2306-5354/12/11/1219/pdf?version=1762523716",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0367_2025.pdf",
+      "status": "downloaded",
+      "detail": "2827168 bytes (application/pdf)"
+    },
+    {
+      "candidate_id": "C0368",
+      "doi": "10.3390/diagnostics16152456",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13465324/pdf/",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0368_2026_PMC13465324.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "161145B XML / 97 paras"
+    },
+    {
+      "candidate_id": "C0369",
+      "doi": "10.3390/diagnostics16142266",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.mdpi.com",
+      "target_url": "https://www.mdpi.com/2075-4418/16/14/2266/pdf?version=1784549464",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0369_2026.pdf",
+      "status": "not_pdf",
+      "detail": "Content-Type=text/html size=1848"
+    },
+    {
+      "candidate_id": "C0370",
+      "doi": "10.3390/s26165246",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13517787/pdf/",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0370_2026_PMC13517787.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "201352B XML / 145 paras"
+    },
+    {
+      "candidate_id": "C0372",
+      "doi": "10.3389/fdgth.2026.1950514",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.frontiersin.org",
+      "target_url": "https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1950514/pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0372_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "5137935 bytes"
+    },
+    {
+      "candidate_id": "C0373",
+      "doi": "10.2196/90692",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13369304/pdf/jmir-v28-e90692.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0373_2026_PMC13369304.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "215596B XML / 158 paras"
+    },
+    {
+      "candidate_id": "C0374",
+      "doi": "10.21203/rs.3.rs-10232500/v1",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "www.researchsquare.com",
+      "target_url": "https://www.researchsquare.com/article/rs-10232500/latest.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0374_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "629730 bytes"
+    },
+    {
+      "candidate_id": "C0375",
+      "doi": "10.3389/fsysb.2026.1975987",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.frontiersin.org",
+      "target_url": "https://www.frontiersin.org/journals/systems-biology/articles/10.3389/fsysb.2026.1975987/pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0375_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "2746310 bytes"
+    },
+    {
+      "candidate_id": "C0376",
+      "doi": "10.3389/frai.2026.1926067",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.frontiersin.org",
+      "target_url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1926067/pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0376_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "2112622 bytes"
+    },
+    {
+      "candidate_id": "C0378",
+      "doi": "10.4258/hir.2026.32.2.190",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "e-hir.org",
+      "target_url": "https://e-hir.org/upload/pdf/hir-2026-32-2-190.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0378_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "561828 bytes"
+    },
+    {
+      "candidate_id": "C0379",
+      "doi": "10.1093/jamiaopen/ooag078",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13275010/pdf/",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0379_2026_PMC13275010.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "98424B XML / 41 paras"
+    },
+    {
+      "candidate_id": "C0380",
+      "doi": "10.2196/98495",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13738005/pdf/jmir-v28-e98495.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0380_2026_PMC13738005.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "151927B XML / 72 paras"
+    },
+    {
+      "candidate_id": "C0381",
+      "doi": "10.1007/s10143-026-04248-3",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "link.springer.com",
+      "target_url": "https://link.springer.com/content/pdf/10.1007/s10143-026-04248-3.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0381_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "490994 bytes"
+    },
+    {
+      "candidate_id": "C0382",
+      "doi": "10.1159/ear/acrag006",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "karger.com",
+      "target_url": "https://karger.com/ear/article-pdf/doi/10.1159/ear/acrag006/4585719/000554315.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0382_2026.pdf",
+      "status": "http_403",
+      "detail": "HTTP Error 403: Forbidden"
+    },
+    {
+      "candidate_id": "C0383",
+      "doi": "10.1007/s10143-026-04251-8",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "link.springer.com",
+      "target_url": "https://link.springer.com/content/pdf/10.1007/s10143-026-04251-8.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0383_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "494664 bytes"
+    },
+    {
+      "candidate_id": "C0384",
+      "doi": "10.1186/s12958-026-01628-8",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13884351/pdf/12958_2026_Article_1628.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0384_2026_PMC13884351.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "260253B XML / 172 paras"
+    },
+    {
+      "candidate_id": "C0385",
+      "doi": "10.21203/rs.3.rs-11450785/v1",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "www.researchsquare.com",
+      "target_url": "https://www.researchsquare.com/article/rs-11450785/latest.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0385_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "824575 bytes"
+    },
+    {
+      "candidate_id": "C0386",
+      "doi": "10.1093/jamia/ocag038",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13197175/pdf/",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0386_2026_PMC13197175.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "107337B XML / 87 paras"
+    },
+    {
+      "candidate_id": "C0387",
+      "doi": "10.2196/90046",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13432247/pdf/jmir-v28-e90046.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0387_2026_PMC13432247.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "286738B XML / 107 paras"
+    },
+    {
+      "candidate_id": "C0389",
+      "doi": "10.21203/rs.3.rs-9131850/v1",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "www.researchsquare.com",
+      "target_url": "https://www.researchsquare.com/article/rs-9131850/latest.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0389_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "506864 bytes"
+    },
+    {
+      "candidate_id": "C0390",
+      "doi": "10.3389/fdmed.2026.1948676",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.frontiersin.org",
+      "target_url": "https://www.frontiersin.org/journals/dental-medicine/articles/10.3389/fdmed.2026.1948676/pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0390_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "791089 bytes"
+    },
+    {
+      "candidate_id": "C0391",
+      "doi": "10.21203/rs.3.rs-9529609/v1",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "www.researchsquare.com",
+      "target_url": "https://www.researchsquare.com/article/rs-9529609/latest.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0391_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "246866 bytes"
+    },
+    {
+      "candidate_id": "C0392",
+      "doi": "10.2196/81644",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "www.open-access.bcu.ac.uk",
+      "target_url": "https://www.open-access.bcu.ac.uk/17203/1/medinform-2026-1-e81644.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0392_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "903754 bytes"
+    },
+    {
+      "candidate_id": "C0393",
+      "doi": "10.1111/jocd.71254",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13720958/pdf/JOCD-25-e71254.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0393_2026_PMC13720958.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "121192B XML / 77 paras"
+    },
+    {
+      "candidate_id": "C0394",
+      "doi": "10.2196/92315",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13331072/pdf/",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0394_2026_PMC13331072.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "131938B XML / 64 paras"
+    },
+    {
+      "candidate_id": "C0395",
+      "doi": "10.21203/rs.3.rs-10505668/v1",
+      "tier": "T1b_other_oa_pdf_try_script",
+      "pdf_host": "www.researchsquare.com",
+      "target_url": "https://www.researchsquare.com/article/rs-10505668/latest.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0395_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "1530884 bytes"
+    },
+    {
+      "candidate_id": "C0397",
+      "doi": "10.3390/diagnostics16233986",
+      "tier": "T2_pmc_oa_official_api",
+      "pdf_host": "pmc.ncbi.nlm.nih.gov",
+      "target_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13857812/pdf/",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pmc_fulltext\\C0397_2026_PMC13857812.txt",
+      "status": "downloaded_pmc_fulltext",
+      "detail": "314518B XML / 99 paras"
+    },
+    {
+      "candidate_id": "C0398",
+      "doi": "10.2196/93518",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "eprints.whiterose.ac.uk",
+      "target_url": "https://eprints.whiterose.ac.uk/id/eprint/247213/1/jmir-2026-1-e93518.pdf",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0398_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "1304060 bytes"
+    },
+    {
+      "candidate_id": "C0399",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2601.00990v3",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0399_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "244283 bytes"
+    },
+    {
+      "candidate_id": "C0400",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2602.17017v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0400_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "650371 bytes"
+    },
+    {
+      "candidate_id": "C0401",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2604.16359v3",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0401_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "8335229 bytes"
+    },
+    {
+      "candidate_id": "C0402",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2508.00669v2",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0402_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "3243452 bytes"
+    },
+    {
+      "candidate_id": "C0403",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2504.08768v2",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0403_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "413577 bytes"
+    },
+    {
+      "candidate_id": "C0404",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2511.06000v2",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0404_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "1610199 bytes"
+    },
+    {
+      "candidate_id": "C0405",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2607.12257v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0405_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "373431 bytes"
+    },
+    {
+      "candidate_id": "C0406",
+      "doi": "10.1177/01655515251322478",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2403.13339v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0406_2024.pdf",
+      "status": "skipped_exists",
+      "detail": "237898 bytes"
+    },
+    {
+      "candidate_id": "C0407",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2508.15804v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0407_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "729607 bytes"
+    },
+    {
+      "candidate_id": "C0408",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2601.12346v2",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0408_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "4659490 bytes"
+    },
+    {
+      "candidate_id": "C0409",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2609.14248v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0409_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "645065 bytes"
+    },
+    {
+      "candidate_id": "C0410",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2608.08389v2",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0410_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "657677 bytes"
+    },
+    {
+      "candidate_id": "C0411",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2508.12752v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0411_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "926622 bytes"
+    },
+    {
+      "candidate_id": "C0412",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2608.07700v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0412_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "615511 bytes"
+    },
+    {
+      "candidate_id": "C0413",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2610.31372v2",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0413_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "1133762 bytes"
+    },
+    {
+      "candidate_id": "C0414",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2601.09036v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0414_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "5478234 bytes"
+    },
+    {
+      "candidate_id": "C0415",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2610.33845v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0415_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "474923 bytes"
+    },
+    {
+      "candidate_id": "C0416",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2508.05660v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0416_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "1124477 bytes"
+    },
+    {
+      "candidate_id": "C0417",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2607.27726v2",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0417_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "1394338 bytes"
+    },
+    {
+      "candidate_id": "C0418",
+      "doi": "10.24963/ijcai.2026/675",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2606.18850v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0418_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "819642 bytes"
+    },
+    {
+      "candidate_id": "C0419",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2510.00620v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0419_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "5779598 bytes"
+    },
+    {
+      "candidate_id": "C0420",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2610.34391v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0420_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "6417112 bytes"
+    },
+    {
+      "candidate_id": "C0421",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2210.09553v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0421_2022.pdf",
+      "status": "skipped_exists",
+      "detail": "1412483 bytes"
+    },
+    {
+      "candidate_id": "C0422",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2609.09156v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0422_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "2095298 bytes"
+    },
+    {
+      "candidate_id": "C0423",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2512.24733v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0423_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "4165005 bytes"
+    },
+    {
+      "candidate_id": "C0424",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2607.20527v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0424_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "676086 bytes"
+    },
+    {
+      "candidate_id": "C0425",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2604.16929v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0425_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "3214550 bytes"
+    },
+    {
+      "candidate_id": "C0426",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2608.21449v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0426_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "1028823 bytes"
+    },
+    {
+      "candidate_id": "C0427",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2408.03899v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0427_2024.pdf",
+      "status": "skipped_exists",
+      "detail": "4187641 bytes"
+    },
+    {
+      "candidate_id": "C0428",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2605.19723v3",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0428_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "1481844 bytes"
+    },
+    {
+      "candidate_id": "C0429",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2502.00837v3",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0429_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "2955507 bytes"
+    },
+    {
+      "candidate_id": "C0430",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2605.05832v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0430_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "8142354 bytes"
+    },
+    {
+      "candidate_id": "C0431",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2610.08895v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0431_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "309347 bytes"
+    },
+    {
+      "candidate_id": "C0432",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2608.20117v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0432_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "9884411 bytes"
+    },
+    {
+      "candidate_id": "C0433",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2611.29988v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0433_2026.pdf",
+      "status": "skipped_exists",
+      "detail": "2484138 bytes"
+    },
+    {
+      "candidate_id": "C0434",
+      "doi": "",
+      "tier": "T1_direct_script_oa",
+      "pdf_host": "arxiv.org",
+      "target_url": "http://arxiv.org/pdf/2510.16080v1",
+      "file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\candidate_pdfs\\C0434_2025.pdf",
+      "status": "skipped_exists",
+      "detail": "1650198 bytes"
+    }
+  ]
+}

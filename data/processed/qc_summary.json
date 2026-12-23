@@ -1,0 +1,101 @@
+{
+  "generated_at_utc": "2026-12-23T12:54:10.086567+00:00",
+  "prisma_funnel": {
+    "raw_records_retrieved": 464,
+    "dropped_missing_identifier": 12,
+    "duplicates_merged": 14,
+    "unique_candidates": 438,
+    "tier2_broad_coverage": 0,
+    "tier1_human_anchored": 1
+  },
+  "tier1": {
+    "total_rows": 1,
+    "source_type_counts": {
+      "peer_reviewed": 1
+    },
+    "verification_status_counts": {
+      "active": 1
+    },
+    "qc_status_counts": {
+      "anchor_verified": 1
+    },
+    "module_counts": {
+      "Q1-ClinicalDrug": 1,
+      "Q1-Protein": 1,
+      "Q3-RawDatabases": 1,
+      "Q4-Policy": 1
+    },
+    "q1_layer_by_subfield": {
+      "Q1-ClinicalDrug": {
+        "mixed": 1
+      },
+      "Q1-Protein": {
+        "mixed": 1
+      }
+    },
+    "matrix_cell_counts": {
+      "P3xM4": 1,
+      "P3xM5": 1,
+      "P3xM6": 1,
+      "P4xM4": 1,
+      "P4xM5": 1,
+      "P4xM6": 1,
+      "P5xM4": 1,
+      "P5xM5": 1,
+      "P5xM6": 1
+    },
+    "quota_progress": {
+      "Q1-Protein": {
+        "current": 1,
+        "target": 6
+      },
+      "Q1-SingleCell": {
+        "current": 0,
+        "target": 6
+      },
+      "Q1-CancerPreclinical": {
+        "current": 0,
+        "target": 6
+      },
+      "Q1-ClinicalDrug": {
+        "current": 1,
+        "target": 6
+      },
+      "Q3-Matrix": {
+        "current": 0,
+        "target": 18
+      },
+      "Q4-Policy": {
+        "current": 1,
+        "target": 6
+      },
+      "Meta-ReviewBench": {
+        "current": 0,
+        "target": 4
+      }
+    },
+    "paywall_abstract_only_rate": 0.0
+  },
+  "tier2": {
+    "total_rows": 0,
+    "valid_doi_rows": 0,
+    "promoted_to_tier1": 0,
+    "year_counts": {},
+    "source_type_counts": {},
+    "verification_status_counts": {},
+    "q1_layer_counts": {},
+    "api_unmatched_rate": 0.0
+  },
+  "dual_extraction_audit": {
+    "pass_a_rows": 0,
+    "pass_b_rows": 0,
+    "shared_papers": 0,
+    "papers_with_any_disagreement": 0,
+    "paper_level_disagreement_rate": 0.0,
+    "field_level_disagreement_rate": 0.0,
+    "disagreements_by_field": {}
+  },
+  "operational_events": {},
+  "schema_errors": [],
+  "schema_warnings": []
+}

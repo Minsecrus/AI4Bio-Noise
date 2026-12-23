@@ -1,0 +1,26 @@
+{
+  "verified_date": "2026-12-23",
+  "input_file": "data\\processed\\candidates_dedup.csv",
+  "rw_csv_loaded": true,
+  "rw_indexed_dois": 65815,
+  "openalex_checked": true,
+  "total_rows": 438,
+  "valid_doi_rows": 324,
+  "status_counts": {
+    "active": 322,
+    "url_manual_check": 114,
+    "retracted": 1,
+    "api_unmatched": 1
+  },
+  "api_unmatched_rate": 0.0031,
+  "flagged_items": [
+    {
+      "id": "C0116",
+      "doi": "10.1016/j.heliyon.2024.e38620",
+      "title": "Retracted articles in scientific literature: A bibliometric analysis from 2003 to 2022 using the Web of Science",
+      "status": "retracted",
+      "rw_nature": "",
+      "rw_reason": ""
+    }
+  ]
+}

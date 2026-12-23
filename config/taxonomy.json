@@ -1,0 +1,108 @@
+{
+  "version": "1.0",
+  "source_types": [
+    "peer_reviewed",
+    "preprint",
+    "policy_document",
+    "independent_audit",
+    "industry_benchmark"
+  ],
+  "verification_statuses": [
+    "active",
+    "retracted",
+    "expression_of_concern",
+    "corrected",
+    "retract_and_replace",
+    "pulled_preprint",
+    "url_manual_check",
+    "api_unmatched",
+    "pending"
+  ],
+  "module_tags": [
+    "Intro-Metaphor",
+    "Intro-Evolution",
+    "Q1-Protein",
+    "Q1-SingleCell",
+    "Q1-CancerPreclinical",
+    "Q1-ClinicalDrug",
+    "Q2-Quantification",
+    "Q3-Matrix",
+    "Q3-RawDatabases",
+    "Q3-ClosedLoop",
+    "Q4-Policy",
+    "Meta-ReviewBench"
+  ],
+  "q1_layers": [
+    "L1_natural_complexity",
+    "L2_observation_proxy",
+    "L3_incentive_pollution",
+    "mixed",
+    "NA"
+  ],
+  "negative_data_types": [
+    "true_experimental_negatives",
+    "positive_only",
+    "synthetic_or_mined_negatives",
+    "mixed",
+    "NA"
+  ],
+  "data_levels": [
+    "secondary_literature",
+    "standardized_raw_repository",
+    "closed_loop_new_experiment",
+    "clinical_or_registry",
+    "policy_or_meta_audit",
+    "mixed"
+  ],
+  "rigor_flags": [
+    "Y",
+    "N",
+    "NA"
+  ],
+  "metric_calibers": [
+    "confirmed_misconduct",
+    "anonymous_self_report",
+    "screening_anomaly_signal",
+    "model_benchmark_metric",
+    "clinical_transition_rate",
+    "reproducibility_rate",
+    "policy_requirement",
+    "other"
+  ],
+  "qc_statuses": [
+    "dual_agreed",
+    "disputed_pending",
+    "anchor_verified",
+    "paywall_abstract_only",
+    "community_contested"
+  ],
+  "pollution_types": {
+    "P1": "低级造假与错漏",
+    "P2": "同分布精巧造假",
+    "P3": "发表偏倚/阴性缺失",
+    "P4": "隐变量缺失与QRPs",
+    "P5": "代理失真与设备指纹",
+    "P6": "撤稿滞后与递归污染"
+  },
+  "ai_methods": {
+    "M1": "异常筛查与清洗",
+    "M2": "抗噪与PU学习",
+    "M3": "多源证据交叉验证",
+    "M4": "物理化学约束",
+    "M5": "直连标准化原始库",
+    "M6": "主动闭环实验"
+  },
+  "matrix_zones": {
+    "effective": 2,
+    "narrow_assumptions": 1,
+    "unsolvable_static": 0
+  },
+  "default_6x6_matrix": {
+    "P1": {"M1": "effective",          "M2": "effective",          "M3": "effective",          "M4": "effective",          "M5": "effective",          "M6": "effective"},
+    "P2": {"M1": "unsolvable_static",  "M2": "unsolvable_static",  "M3": "narrow_assumptions", "M4": "narrow_assumptions", "M5": "narrow_assumptions", "M6": "effective"},
+    "P3": {"M1": "unsolvable_static",  "M2": "narrow_assumptions", "M3": "unsolvable_static",  "M4": "narrow_assumptions", "M5": "narrow_assumptions", "M6": "effective"},
+    "P4": {"M1": "unsolvable_static",  "M2": "narrow_assumptions", "M3": "narrow_assumptions", "M4": "narrow_assumptions", "M5": "narrow_assumptions", "M6": "effective"},
+    "P5": {"M1": "narrow_assumptions", "M2": "unsolvable_static",  "M3": "narrow_assumptions", "M4": "narrow_assumptions", "M5": "narrow_assumptions", "M6": "narrow_assumptions"},
+    "P6": {"M1": "narrow_assumptions", "M2": "unsolvable_static",  "M3": "narrow_assumptions", "M4": "narrow_assumptions", "M5": "effective",          "M6": "effective"}
+  }
+}

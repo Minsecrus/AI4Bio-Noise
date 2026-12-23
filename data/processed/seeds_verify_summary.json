@@ -1,0 +1,15 @@
+{
+  "verified_date": "2026-12-23",
+  "input_file": "data\\seeds\\seed_papers.csv",
+  "rw_csv_loaded": true,
+  "rw_indexed_dois": 65815,
+  "openalex_checked": true,
+  "total_rows": 21,
+  "valid_doi_rows": 18,
+  "status_counts": {
+    "active": 18,
+    "url_manual_check": 3
+  },
+  "api_unmatched_rate": 0.0,
+  "flagged_items": []
+}

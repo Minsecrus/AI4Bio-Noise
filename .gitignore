@@ -1,0 +1,28 @@
+# Python & secrets
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+
+# Large raw/external dumps & local full texts (keep provenance logs & curated CSVs tracked)
+data/external/*.csv
+data/raw/*.json
+data/raw/*.jsonl
+data/raw/*.csv
+data/raw/candidate_pdfs/
+data/raw/candidate_pmc_fulltext/
+data/raw/elsevier_fulltext/
+data/raw/springer_fulltext/
+data/raw/policies/*.html
+*.pdf
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Local screening projects & OS artifacts
+*.asreview
+.DS_Store
+Thumbs.db
+*.tmp
+~$*.docx

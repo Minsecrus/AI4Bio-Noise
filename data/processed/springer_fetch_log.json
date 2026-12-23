@@ -1,0 +1,19 @@
+{
+  "total": 2,
+  "records": [
+    {
+      "doi": "10.1038/s41573-026-01496-2",
+      "oa_status": "error: HTTP 404: {\"status\":\"Fail\",\"message\":\"No data was found for the given query.\",\"error\":{\"error\":\"Not Found\",\"error_description\":\"No matching data is available for the requested query.\"}}",
+      "meta_status": "meta_ok",
+      "meta_file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\springer_fulltext\\10.1038_s41573-026-01496-2_meta.json"
+    },
+    {
+      "doi": "10.1038/s41592-025-02772-6",
+      "oa_status": "fulltext_ok",
+      "meta_status": "not_tried",
+      "paragraphs": 110,
+      "xml_file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\springer_fulltext\\10.1038_s41592-025-02772-6.xml",
+      "txt_file": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\springer_fulltext\\10.1038_s41592-025-02772-6.txt"
+    }
+  ]
+}

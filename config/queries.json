@@ -1,0 +1,38 @@
+{
+  "version": "1.1",
+  "freeze_date": "2027-03-31",
+  "primary_window": {
+    "from_date": "2021-01-01",
+    "to_date": "2027-03-31"
+  },
+  "groups": {
+    "Q1": {
+      "label": "Q1: Attribution, Leakage, Baselines & Cross-Scale Limits",
+      "include_pulled": false,
+      "openalex_search": "(\"protein structure\" OR \"protein-protein interaction\" OR \"single-cell perturbation\" OR \"AI drug discovery\" OR \"clinical trial phase II\") AND (\"data leakage\" OR \"linear baseline\" OR \"negative sample\" OR \"confounder\" OR \"domain shift\" OR \"reproducibility\")",
+      "europe_pmc_query": "(\"protein structure\" OR \"protein-protein interaction\" OR \"single-cell perturbation\" OR \"AI drug discovery\" OR \"clinical trial phase II\") AND (\"data leakage\" OR \"linear baseline\" OR \"negative sample\" OR \"confounder\" OR \"domain shift\" OR \"reproducibility\")",
+      "arxiv_query": "all:(\"protein structure\" OR \"single-cell perturbation\" OR \"drug discovery\") AND all:(\"data leakage\" OR \"linear baseline\" OR \"negative sample\" OR \"confounder\")"
+    },
+    "Q2": {
+      "label": "Q2: Biomedical Data Pollution, Paper Mills, Bias & Retractions",
+      "include_pulled": true,
+      "openalex_search": "(\"biomedical\" OR \"cancer biology\" OR \"life sciences\") AND (\"paper mill\" OR \"retraction\" OR \"image duplication\" OR \"source data\" OR \"publication bias\" OR \"questionable research practices\" OR \"fabricated reference\")",
+      "europe_pmc_query": "(\"biomedical\" OR \"cancer biology\" OR \"life sciences\") AND (\"paper mill\" OR \"retraction\" OR \"image duplication\" OR \"source data\" OR \"publication bias\" OR \"questionable research practices\" OR \"fabricated reference\")",
+      "arxiv_query": "all:(biomedical OR \"life sciences\" OR scientific) AND all:(\"paper mill\" OR retraction OR \"image duplication\" OR \"publication bias\")"
+    },
+    "Q3": {
+      "label": "Q3: Denoising, PU Learning, Physics Priors, Raw Atlases & Closed-Loop Labs",
+      "include_pulled": false,
+      "openalex_search": "(\"biology\" OR \"biomedical\" OR \"drug discovery\") AND (\"positive-unlabeled\" OR \"confident learning\" OR \"noisy labels\" OR \"physics-informed\" OR \"knowledge graph\" OR \"self-driving lab\" OR \"closed-loop\" OR \"model collapse\")",
+      "europe_pmc_query": "(\"biology\" OR \"biomedical\" OR \"drug discovery\") AND (\"positive-unlabeled\" OR \"confident learning\" OR \"noisy labels\" OR \"physics-informed\" OR \"knowledge graph\" OR \"self-driving lab\" OR \"closed-loop\" OR \"model collapse\")",
+      "arxiv_query": "all:(biology OR biomedical OR molecular) AND all:(\"positive-unlabeled\" OR \"confident learning\" OR \"noisy labels\" OR \"physics-informed\" OR \"self-driving lab\" OR \"model collapse\")"
+    },
+    "Q4": {
+      "label": "Q4: Governance Policies, Research Integrity Reform & AI Literature Review Benchmarks",
+      "include_pulled": true,
+      "openalex_search": "((\"large language model\" OR \"systematic review\" OR \"research agent\") AND (\"retraction\" OR \"groundedness\" OR \"faithfulness\")) OR ((\"NIH public access\" OR \"FDA\" OR \"registered reports\") AND (\"data sharing\" OR \"provenance\" OR \"negative results\"))",
+      "europe_pmc_query": "((\"large language model\" OR \"systematic review\") AND (\"retraction\" OR \"groundedness\" OR \"faithfulness\")) OR ((\"NIH public access\" OR \"FDA\" OR \"registered reports\") AND (\"data sharing\" OR \"provenance\" OR \"negative results\"))",
+      "arxiv_query": "all:(\"systematic review\" OR \"scientific literature\" OR \"research agent\") AND all:(retraction OR groundedness OR faithfulness)"
+    }
+  }
+}

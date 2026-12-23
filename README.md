@@ -1,0 +1,84 @@
+# AI4Bio-Noise
+
+**课题名称**：自然复杂度与数据污染：AI4Biology 的去噪边界、闭环突破与制度缺口  
+**课程定位**：中国科学技术大学本科生《“科学与社会”研讨课》结题研究项目（直接面向 2027 年春季终稿与答辩）  
+**检索与状态封库日**：`2027-03-31`
+
+---
+
+## 一、研究边界与核心升级
+
+1. **红线界定**：本项目为纯公开文献、基准报告与政策文本的系统证据合成研究——**不训练模型、不自造合成数据、不开展算法或湿实验复现、不做裸问 LLM 撤稿记忆测试、不推定未撤稿作者动机**。
+2. **脚本定位**：`scripts/` 下的 Python 脚本仅用于**固定检索留痕、DOI 标准化、Crossref/OpenAlex 确定性撤稿状态核验、表结构与分歧审计及封库图表绘制**；核心流程仅依赖 Python 标准库（Python 3.10+ 开箱运行）。
+3. **两层文献池统计隔离（防方法学反噬）**：
+   - **Tier 2（宽覆盖全景库，120–200 篇）**：仅用于领域分布全景与 Crossref/OpenAlex 确定性元数据统计，不拿未人工全核的 AI 抽取数值作为正文论据。
+   - **Tier 1（核心精核库，40–70 篇）**：正文引用的全部核心定量论据与边界判定，必须 100% 经人工回查原文定位锚点（章节/页码/图表号 + ≤30 词原文短引）。
+
+---
+
+## 二、目录结构
+
+```text
+AI4Bio-Noise/
+├── config/
+│   ├── queries.json                  # 4 组固定检索式与检索参数（含 OpenAlex include_pulled 开关）
+│   └── taxonomy.json                 # 受控枚举词表（Q1 三层归因、6×6 矩阵坐标、证据与口径标签）
+├── docs/
+│   ├── SOP.md                        # 检索、初筛、确定性核验、9 栏抽取与质控操作规程
+│   └── REPORT_OUTLINE.md             # 升级版结题报告蓝图（三层归因 + 紧致历史演化 + 4 张核心图）
+├── data/
+│   ├── seeds/seed_papers.csv         # 种子文献登记表（入库前须逐篇回查最新原文版本与 DOI）
+│   ├── raw/                          # 原始检索导出与检索留痕日志
+│   ├── external/                     # 放置 Crossref retraction_watch.csv（见该目录 README）
+│   ├── tier2/tier2_metadata.csv      # 宽覆盖元数据与确定性状态表
+│   ├── tier1/tier1_extraction.csv    # 核心精核 9 栏结构化抽取总表（正文定量唯一真源）
+│   ├── qc/                           # 双路预抽取比对、分歧仲裁日志与执行观察日志
+│   └── processed/                    # 脚本产出的核验汇总、PRISMA 流转数与封库快照
+├── scripts/
+│   ├── common.py                     # DOI 标准化、受控词表加载、CSV/HTTP 工具
+│   ├── fetch_candidates.py           # 固定检索（OpenAlex / Europe PMC / arXiv）、同题+DOI双层去重与 ASReview 导出
+│   ├── verify_status.py              # Crossref CSV + OpenAlex 批量确定性撤稿/更正/版本核验
+│   ├── download_oa_pdfs.py           # 候选池 OA PDF 与 PMC OAI-PMH v1 全文断点续传拉取
+│   ├── fetch_elsevier_fulltext.py    # 官方 ScienceDirect TDM API 全文拉取（严格校验 <body> 节点，读 .env）
+│   ├── fetch_springer_nature.py      # 官方 Springer Nature OA/Meta API 全文与元数据拉取（读 .env）
+│   ├── qc_audit.py                   # 强 Schema 校验、Tier 1 锚点检查、双路分歧率与 PRISMA 统计
+│   └── make_figures.py               # 从封库数据一键生成 4 张核心图表
+├── figures/                          # 自动导出的高分辨率图表
+└── report/
+    └── final_report_template.md      # 中科大官方结题报告 Markdown 模板
+```
+
+---
+
+## 三、快速上手
+
+> 核心检索、核验与审计脚本**无需安装任何第三方包**（标准库即可运行）；仅绘图脚本需要 `matplotlib`。
+
+```powershell
+# 1. 试跑检索配置检查（不发网络请求）
+python scripts/fetch_candidates.py --dry-run
+
+# 2. 按固定检索式抓取候选池并导出 ASReview 兼容 CSV（按需加 --mailto your@mail.ustc.edu.cn 走 OpenAlex 礼貌池）
+python scripts/fetch_candidates.py --groups Q1 Q2 Q3 Q4 --per-source 80 --mailto your@mail.ustc.edu.cn
+
+# 3. 对种子表 / Tier 2 / Tier 1 做确定性撤稿与版本状态核验
+#    先将 Crossref retraction_watch.csv 下载到 data/external/retraction_watch.csv
+python scripts/verify_status.py --input data/tier2/tier2_metadata.csv --rw-csv data/external/retraction_watch.csv --output data/processed/tier2_verified.csv
+
+# 4. 运行 9 栏抽取 Schema 校验、双路分歧审计与 PRISMA 统计
+python scripts/qc_audit.py --tier1 data/tier1/tier1_extraction.csv --tier2 data/tier2/tier2_metadata.csv --pass-a data/qc/dual_extract_a.csv --pass-b data/qc/dual_extract_b.csv --out-dir data/processed
+
+# 5. 安装 matplotlib 后从封库数据生成 4 张核心图表
+pip install -r requirements.txt
+python scripts/make_figures.py --summary data/processed/qc_summary.json --out-dir figures
+```
+
+---
+
+## 四、关键时间节点
+
+- **2027-01**：执行 4 组固定检索 + 种子文献归集，经 ASReview LAB 初筛产出 300–500+ 候选池；
+- **2027-02 – 03-15**：建立 Tier 2（120–200 篇）确定性元数据全景表，并完成 Tier 1（40–70 篇）原文定位锚点精核；
+- **2027-03-31**：执行 2027 Q1 补检，一键重跑 `verify_status.py` 与 `qc_audit.py`，**冻结全库数据与分母**；
+- **2027-04**：依据冻结数据撰写 `report/final_report_template.md` 并出图、交叉互审；
+- **2027-05**：小班结题答辩与终稿归档。
