@@ -1,0 +1,164 @@
+{
+  "total": 17,
+  "ok": 16,
+  "items": [
+    {
+      "id": "S024",
+      "short": "Buttenschoen2024_PoseBusters",
+      "doi": "10.1039/d3sc04185a",
+      "kind": "pmc_first",
+      "status": "fetched",
+      "path": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\tier1_fulltext\\S024_Buttenschoen2024_PoseBusters.txt",
+      "detail": "pmc_oai(PMC10901501, paras=51, chars=36721)"
+    },
+    {
+      "id": "S025",
+      "short": "Abramson2024_AlphaFold3",
+      "doi": "10.1038/s41586-024-07487-w",
+      "kind": "springer_then_pmc",
+      "status": "fetched",
+      "path": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\tier1_fulltext\\S025_Abramson2024_AlphaFold3.txt",
+      "detail": "springer_oa(paras=53, chars=58389)"
+    },
+    {
+      "id": "S026",
+      "short": "Passaro2025_Boltz2",
+      "doi": "10.1101/2025.06.14.659707",
+      "kind": "biorxiv_pdf",
+      "url": "https://www.biorxiv.org/content/10.1101/2025.06.14.659707v1.full.pdf",
+      "status": "fetched",
+      "path": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\tier1_fulltext\\S026_Passaro2025_Boltz2.pdf",
+      "detail": "pdf(7310567B)"
+    },
+    {
+      "id": "S027",
+      "short": "Masters2025_CofoldingPhysics",
+      "doi": "10.1038/s41467-025-63947-5",
+      "kind": "springer_then_pmc",
+      "status": "fetched",
+      "path": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\tier1_fulltext\\S027_Masters2025_CofoldingPhysics.txt",
+      "detail": "springer_oa(paras=159, chars=57702)"
+    },
+    {
+      "id": "S030",
+      "short": "Xu2025_Rentosertib",
+      "doi": "10.1038/s41591-025-03743-2",
+      "kind": "springer_then_pmc",
+      "status": "fetched",
+      "path": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\tier1_fulltext\\S030_Xu2025_Rentosertib.txt",
+      "detail": "springer_oa(paras=240, chars=55731)"
+    },
+    {
+      "id": "S032",
+      "short": "Landrum2024_ChEMBLNoise",
+      "doi": "10.1021/acs.jcim.4c00049",
+      "kind": "pmc_first",
+      "status": "fetched",
+      "path": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\tier1_fulltext\\S032_Landrum2024_ChEMBLNoise.txt",
+      "detail": "pmc_oai(PMC10934815, paras=58, chars=35337)"
+    },
+    {
+      "id": "S036",
+      "short": "Heyndrickx2024_MELLODDY",
+      "doi": "10.1021/acs.jcim.3c00799",
+      "kind": "pmc_first",
+      "status": "fetched",
+      "path": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\tier1_fulltext\\S036_Heyndrickx2024_MELLODDY.txt",
+      "detail": "pmc_oai(PMC11005050, paras=56, chars=52503)"
+    },
+    {
+      "id": "P108",
+      "short": "Martin2023_SDLSynBio",
+      "doi": "10.1016/j.copbio.2022.102881",
+      "kind": "elsevier_then_arxiv",
+      "arxiv": "2210.09085",
+      "status": "reused",
+      "path": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\elsevier_fulltext\\C0213_10.1016_j.copbio.2022.102881.txt",
+      "detail": "local_reuse"
+    },
+    {
+      "id": "P107",
+      "short": "Tom2024_SDLChemRev",
+      "doi": "10.1021/acs.chemrev.4c00055",
+      "kind": "pmc_first",
+      "status": "fetched",
+      "path": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\tier1_fulltext\\P107_Tom2024_SDLChemRev.txt",
+      "detail": "pmc_oai(PMC11363023, paras=357, chars=440545)"
+    },
+    {
+      "id": "P096",
+      "short": "Hur2026_AgenticSDL",
+      "doi": "",
+      "kind": "arxiv_pdf",
+      "arxiv": "2607.04508",
+      "status": "fetched",
+      "path": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\tier1_fulltext\\P096_Hur2026_AgenticSDL.pdf",
+      "detail": "pdf(5853257B)"
+    },
+    {
+      "id": "P062",
+      "short": "Fehlis2025_SDLOrchestration",
+      "doi": "10.48550/arxiv.2504.00986",
+      "kind": "arxiv_pdf",
+      "arxiv": "2504.00986",
+      "status": "fetched",
+      "path": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\tier1_fulltext\\P062_Fehlis2025_SDLOrchestration.pdf",
+      "detail": "pdf(414870B)"
+    },
+    {
+      "id": "S033",
+      "short": "Fanelli2009_MisconductMeta",
+      "doi": "10.1371/journal.pone.0005738",
+      "kind": "pmc_first",
+      "status": "fetched",
+      "path": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\tier1_fulltext\\S033_Fanelli2009_MisconductMeta.txt",
+      "detail": "pmc_oai(PMC2685008, paras=83, chars=49739)"
+    },
+    {
+      "id": "S035",
+      "short": "Chaturvedi2025_ImagetwinASM",
+      "doi": "10.1128/mbio.01990-25",
+      "kind": "pmc_first",
+      "status": "fetched",
+      "path": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\tier1_fulltext\\S035_Chaturvedi2025_ImagetwinASM.txt",
+      "detail": "pmc_oai(PMC12505991, paras=21, chars=17771)"
+    },
+    {
+      "id": "S037",
+      "short": "Wang2026_ProDTI",
+      "doi": "10.1093/bioinformatics/btag712",
+      "kind": "pmc_first",
+      "status": "fetched",
+      "path": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\tier1_fulltext\\S037_Wang2026_ProDTI.txt",
+      "detail": "pmc_oai(PMC13676319, paras=73, chars=33004)"
+    },
+    {
+      "id": "S038",
+      "short": "Bekker2020_PUSurvey",
+      "doi": "10.1007/s10994-020-05877-5",
+      "kind": "springer_then_pmc",
+      "status": "failed",
+      "path": "",
+      "detail": "springer_err(HTTP Error 404: Not Found) | no_pmcid"
+    },
+    {
+      "id": "S039",
+      "short": "Flemyng2025_CochraneAIPosition",
+      "doi": "10.11124/jbies-25-00480",
+      "kind": "pmc_first",
+      "status": "fetched",
+      "path": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\tier1_fulltext\\S039_Flemyng2025_CochraneAIPosition.txt",
+      "detail": "pmc_oai(PMC12594113, paras=28, chars=21893)"
+    },
+    {
+      "id": "S040",
+      "short": "Wadden2022_SciFactOpen",
+      "doi": "10.18653/v1/2022.findings-emnlp.347",
+      "kind": "direct_pdf",
+      "url": "https://aclanthology.org/2022.findings-emnlp.347.pdf",
+      "status": "fetched",
+      "path": "D:\\Projects\\AI4Bio-Noise\\data\\raw\\tier1_fulltext\\S040_Wadden2022_SciFactOpen.pdf",
+      "detail": "pdf(641700B)"
+    }
+  ]
+}
