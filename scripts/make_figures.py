@@ -194,52 +194,52 @@ def plot_fig4_policy_gaps(out_path: Path) -> None:
 
     rows = [
         (
-            "信息论边界\n未观测阴性空间不可识别",
-            "注册报告（96%→44%阳性率）\n阴性结果资助条款 / 联邦共享",
-            "NIH 2024政策仅管AAM论文文本\n删去derivative works且缺阴性底座",
+            "信息论边界\n未观测阴性空间不可识别\n(Bekker 2020; ProDTI F1=0)",
+            "注册报告（96%→44%阳性率）\n资助合同强制公开阴性结果\n(如Anthropic 6个月公开条款)",
+            "NIH 2024仅管AAM文本且删衍生授权\n缺阴性公共底座；跨企联邦仅联盟内享",
         ),
         (
-            "统计不可区分边界\n同分布造假与隐变量缺口",
-            "仪器直传原始文件（非手工Excel）\nFAIR / OMERO 最小元数据标准",
-            "常规低通量湿实验无公共原库\n连Tahoe-100M 125TB FASTQ也受IP锁死",
+            "统计不可区分边界\n同分布造假与隐变量缺口\n(Landrum 弃99%仍留噪声)",
+            "仪器直传原始文件（非手工Excel）\nFAIR / OMERO 最小元数据\n按GxP全程可追溯文档化",
+            "FDA-EMA 2026原则仍起自GxP且非强制\n常规湿实验无原库；Tahoe 125TB FASTQ锁IP",
         ),
         (
-            "激励博弈与跨界验证缺口\n去图像化变异与PubMed外溢",
-            "跨CS/生医出版商联防与DOI状态强检\n破除唯数量指标与闭环真值校验",
-            "FDA 2025草案明文排除上游药物发现\n88%生物AI撤稿施引逃出PubMed警示网",
+            "激励博弈与跨界验证缺口\n去图像化变异与PubMed外溢\n(NSFC 84.4%被撤基金在生医)",
+            "跨CS/生医出版商DOI强检联防\n破除唯数量指标与事后联合惩戒\n外接湿实验闭环真值校验",
+            "FDA 2025草案明文排除上游药物发现\n国内22部门/科技部108号偏事后撤稿触发\n88%生物AI撤稿施引逃出PubMed警示网",
         ),
     ]
 
-    fig, ax = plt.subplots(figsize=(11.8, 5.5))
+    fig, ax = plt.subplots(figsize=(12.4, 5.8))
     ax.set_xlim(0, 10)
-    ax.set_ylim(0, 4.2)
+    ax.set_ylim(0, 4.35)
     ax.axis("off")
 
     headers = ["算法硬边界（存量数据无解）", "对应制度与基建改革杠杆", "一手政策与实证暴露的覆盖缺口"]
-    xs = [0.2, 3.55, 6.9]
+    xs = [0.15, 3.52, 6.90]
     colors = ["#FEE2E2", "#DBEAFE", "#FEF3C7"]
     edges = ["#DC2626", "#2563EB", "#D97706"]
 
     for x, h in zip(xs, headers):
-        ax.text(x + 1.45, 3.85, h, ha="center", va="center", fontsize=11, fontweight="bold")
+        ax.text(x + 1.48, 4.02, h, ha="center", va="center", fontsize=11, fontweight="bold")
 
     for r_idx, cols in enumerate(rows):
-        y = 2.6 - r_idx * 1.15
+        y = 2.72 - r_idx * 1.22
         for c_idx, text in enumerate(cols):
             box = FancyBboxPatch(
-                (xs[c_idx], y), 2.9, 0.9,
+                (xs[c_idx], y), 2.96, 0.98,
                 boxstyle="round,pad=0.06,rounding_size=0.08",
                 facecolor=colors[c_idx], edgecolor=edges[c_idx], linewidth=1.3,
             )
             ax.add_patch(box)
             ax.text(
-                xs[c_idx] + 1.45, y + 0.45, text,
-                ha="center", va="center", fontsize=8.6, color="#0F172A",
+                xs[c_idx] + 1.48, y + 0.49, text,
+                ha="center", va="center", fontsize=8.1, color="#0F172A",
             )
-        ax.annotate("", xy=(3.52, y + 0.45), xytext=(3.14, y + 0.45), arrowprops={"arrowstyle": "->", "lw": 1.5})
-        ax.annotate("", xy=(6.87, y + 0.45), xytext=(6.49, y + 0.45), arrowprops={"arrowstyle": "->", "lw": 1.5})
+        ax.annotate("", xy=(3.48, y + 0.49), xytext=(3.14, y + 0.49), arrowprops={"arrowstyle": "->", "lw": 1.5})
+        ax.annotate("", xy=(6.86, y + 0.49), xytext=(6.51, y + 0.49), arrowprops={"arrowstyle": "->", "lw": 1.5})
 
-    ax.set_title("Q4 三条算法硬边界 → 制度改革杠杆 → 一手政策与实证覆盖缺口映射", fontsize=12, pad=8)
+    ax.set_title("Q4 三条算法硬边界 → 制度改革杠杆 → 中欧美一手政策与实证覆盖缺口映射", fontsize=11.8, pad=8)
     fig.tight_layout()
     fig.savefig(out_path, dpi=300)
     plt.close(fig)

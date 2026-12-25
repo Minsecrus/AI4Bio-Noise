@@ -22,8 +22,10 @@ from common import (
     DATA_DIR,
     is_valid_doi,
     load_json,
+    looks_like_non_peer_repository,
     looks_like_preprint,
     normalize_doi,
+    normalize_title,
     read_csv_rows,
     write_csv_rows,
 )
@@ -50,7 +52,7 @@ META_INTEGRITY_RE = re.compile(
 
 # Explicit off-topic exclusion regexes (title-focused)
 OFFTOPIC_TITLE_RE = re.compile(
-    r"(?:^(?:retraction|statement of retraction|retraction notice|retraction note|withdrawn|erratum|corrigendum|author correction)\b|"
+    r"(?:^(?:retracted\s*:|(?:retraction|statement of retraction|retraction notice|retraction note|withdrawn|erratum|corrigendum|author correction)\b)|"
     r"\b(?:battery|batteries|solar cell|photovoltaic|concrete|asphalt|pavement|traffic|"
     r"construction|bim\b|autonomous driving|unmanned aerial|uav\b|5g\b|6g\b|wireless network|antenna|"
     r"stock market|cryptocurrency|bitcoin|blockchain|supply chain|wind turbine|"
@@ -245,10 +247,17 @@ def infer_source_type(row: dict[str, str]) -> str:
         return "policy_document"
     if "anthropic.com" in url.lower() or "claude conjectures" in title:
         return "industry_benchmark"
-    if "arxiv" in sources or looks_like_preprint(doi, url):
-        return "preprint"
-    if is_valid_doi(doi):
+    if "laputan.org/mud" in url.lower():
         return "peer_reviewed"
+    # DOI takes precedence over URL/source when a paper has a published journal DOI
+    if is_valid_doi(doi):
+        if looks_like_preprint(doi, ""):
+            return "preprint"
+        if looks_like_non_peer_repository(doi, url):
+            return "independent_audit"
+        return "peer_reviewed"
+    if "arxiv" in sources or looks_like_preprint("", url):
+        return "preprint"
     return "independent_audit"
 
 
@@ -286,6 +295,8 @@ def score_candidate(row: dict[str, str]) -> dict[str, Any]:
             mtags, layer, stype = "Q4-Policy", "NA", "policy_document"
         elif "anthropic.com" in url.lower():
             mtags, layer, stype = "Intro-Metaphor;Q3-RawDatabases;Q3-ClosedLoop;Q4-Policy", "mixed", "industry_benchmark"
+        elif "laputan.org/mud" in url.lower():
+            mtags, layer, stype = "Intro-Metaphor", "L1_natural_complexity", "peer_reviewed"
         else:
             mtags, layer, stype = "Q4-Policy", "NA", infer_source_type(row)
         return {
@@ -294,19 +305,20 @@ def score_candidate(row: dict[str, str]) -> dict[str, Any]:
             "module_tags": mtags,
             "q1_layer": layer,
             "source_type": stype,
-            "tier1_promoted": "Y",
+            "tier1_promoted": "N",
             "reason": "flagship_seed_anchor",
         }
 
-    # Filter out ALL-CAPS non-peer-reviewed unverified uploads
+    # Filter out ALL-CAPS non-peer-reviewed unverified uploads (including Zenodo/preprint deposits)
     letters = [c for c in title if c.isalpha()]
-    if len(letters) > 30 and sum(c.isupper() for c in letters) / len(letters) > 0.85 and not is_valid_doi(doi):
+    inferred_st = infer_source_type(row)
+    if len(letters) > 30 and sum(c.isupper() for c in letters) / len(letters) > 0.85 and inferred_st != "peer_reviewed":
         return {
             "decision": "exclude",
             "score": -5.0,
             "module_tags": "",
             "q1_layer": "NA",
-            "source_type": infer_source_type(row),
+            "source_type": inferred_st,
             "tier1_promoted": "N",
             "reason": "excluded_unverified_allcaps_upload",
         }
@@ -416,6 +428,10 @@ def main() -> int:
     parser.add_argument(
         "--out-log", type=Path, default=DATA_DIR / "processed" / "screening_decisions.csv"
     )
+    parser.add_argument(
+        "--tier1", type=Path, default=DATA_DIR / "tier1" / "tier1_extraction.csv",
+        help="Optional Tier 1 CSV used to deterministically sync tier1_promoted flags",
+    )
     parser.add_argument("--max-tier2", type=int, default=190, help="Cap Tier 2 size (SOP 120-200)")
     parser.add_argument("--min-score", type=float, default=5.0, help="Minimum score for non-seeds")
     parser.add_argument("--dry-run", action="store_true", help="Print stats without writing files")
@@ -425,6 +441,19 @@ def main() -> int:
     valid_modules = set(tax["module_tags"])
     _, rows = read_csv_rows(args.input)
 
+    # Load actual Tier 1 DOIs & normalized titles for exact promotion sync
+    t1_dois: set[str] = set()
+    t1_titles: set[str] = set()
+    if args.tier1 and args.tier1.exists():
+        _, t1_rows = read_csv_rows(args.tier1)
+        for tr in t1_rows:
+            d = normalize_doi(tr.get("doi"))
+            if d:
+                t1_dois.add(d)
+            nt = normalize_title(tr.get("title"))
+            if nt:
+                t1_titles.add(nt)
+
     scored: list[tuple[dict[str, str], dict[str, Any]]] = []
     for r in rows:
         res = score_candidate(r)
@@ -432,6 +461,30 @@ def main() -> int:
             res["decision"] = "exclude"
             res["reason"] = "excluded_below_min_score"
         scored.append((r, res))
+
+    # Cross-year title deduplication among included candidates (keep seed > peer_reviewed > preprint)
+    priority_rank = {"policy_document": 4, "peer_reviewed": 3, "industry_benchmark": 2, "independent_audit": 1, "preprint": 0}
+    best_by_title: dict[str, int] = {}
+    for idx_s, (r, res) in enumerate(scored):
+        if res["decision"] != "include":
+            continue
+        nt = normalize_title(r.get("title"))
+        if len(nt) < 25:
+            continue
+        if nt not in best_by_title:
+            best_by_title[nt] = idx_s
+        else:
+            prev_idx = best_by_title[nt]
+            pr, pres = scored[prev_idx]
+            cur_key = (1 if res["score"] >= 100.0 else 0, priority_rank.get(res["source_type"], 0), int(r.get("cited_by_count") or 0), r.get("year", ""))
+            prv_key = (1 if pres["score"] >= 100.0 else 0, priority_rank.get(pres["source_type"], 0), int(pr.get("cited_by_count") or 0), pr.get("year", ""))
+            if cur_key > prv_key:
+                pres["decision"] = "exclude"
+                pres["reason"] = "excluded_duplicate_preprint_or_version"
+                best_by_title[nt] = idx_s
+            else:
+                res["decision"] = "exclude"
+                res["reason"] = "excluded_duplicate_preprint_or_version"
 
     # Separate seeds vs non-seed includes and enforce cap cleanly by score + citation impact
     included_seeds = [(r, res) for r, res in scored if res["decision"] == "include" and res["score"] >= 100.0]
@@ -449,6 +502,12 @@ def main() -> int:
         res["reason"] = "excluded_tier2_cap_rank"
 
     final_includes = included_seeds + kept_other
+
+    # Deterministically sync tier1_promoted against actual Tier 1 CSV
+    for r, res in final_includes:
+        d = normalize_doi(r.get("doi"))
+        nt = normalize_title(r.get("title"))
+        res["tier1_promoted"] = "Y" if ((d and d in t1_dois) or (nt and nt in t1_titles)) else "N"
 
     # Validate module tags against taxonomy
     for _, res in final_includes:

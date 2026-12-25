@@ -1,45 +1,47 @@
 {
-  "generated_at_utc": "2026-12-23T16:49:19.572769+00:00",
+  "generated_at_utc": "2026-12-25T07:47:18.218515+00:00",
   "prisma_funnel": {
-    "raw_records_retrieved": 697,
+    "raw_records_retrieved": 700,
     "dropped_missing_identifier": 9,
     "duplicates_merged": 23,
-    "unique_candidates": 665,
-    "tier2_broad_coverage": 175,
-    "tier1_human_anchored": 40
+    "unique_candidates": 668,
+    "tier2_broad_coverage": 190,
+    "tier1_human_anchored": 49
   },
   "tier1": {
-    "total_rows": 40,
+    "total_rows": 49,
     "source_type_counts": {
-      "peer_reviewed": 33,
+      "peer_reviewed": 37,
       "preprint": 5,
-      "policy_document": 2
+      "policy_document": 6,
+      "industry_benchmark": 1
     },
     "verification_status_counts": {
-      "active": 35,
+      "active": 38,
       "corrected": 1,
-      "url_manual_check": 4
+      "url_manual_check": 10
     },
     "qc_status_counts": {
-      "anchor_verified": 40
+      "anchor_verified": 47,
+      "paywall_abstract_only": 2
     },
     "module_counts": {
-      "Q1-ClinicalDrug": 7,
+      "Q1-ClinicalDrug": 8,
       "Q1-Protein": 7,
-      "Q3-RawDatabases": 12,
-      "Q4-Policy": 16,
-      "Q3-Matrix": 23,
+      "Q3-RawDatabases": 13,
+      "Q4-Policy": 21,
+      "Q3-Matrix": 24,
       "Q1-SingleCell": 6,
-      "Q1-CancerPreclinical": 6,
-      "Q2-Quantification": 10,
+      "Q1-CancerPreclinical": 7,
+      "Q2-Quantification": 14,
       "Meta-ReviewBench": 5,
-      "Intro-Evolution": 1,
-      "Intro-Metaphor": 1,
-      "Q3-ClosedLoop": 3
+      "Intro-Evolution": 2,
+      "Intro-Metaphor": 4,
+      "Q3-ClosedLoop": 4
     },
     "q1_layer_by_subfield": {
       "Q1-ClinicalDrug": {
-        "mixed": 3,
+        "mixed": 4,
         "L1_natural_complexity": 1,
         "L2_observation_proxy": 2,
         "L3_incentive_pollution": 1
@@ -54,38 +56,38 @@
       },
       "Q1-CancerPreclinical": {
         "mixed": 1,
-        "L3_incentive_pollution": 4,
+        "L3_incentive_pollution": 5,
         "L1_natural_complexity": 1
       }
     },
     "matrix_cell_counts": {
       "P3xM4": 2,
-      "P3xM5": 6,
-      "P3xM6": 7,
+      "P3xM5": 7,
+      "P3xM6": 8,
       "P4xM4": 6,
-      "P4xM5": 14,
-      "P4xM6": 9,
+      "P4xM5": 15,
+      "P4xM6": 10,
       "P5xM4": 6,
-      "P5xM5": 14,
-      "P5xM6": 8,
+      "P5xM5": 15,
+      "P5xM6": 9,
       "P3xM1": 3,
       "P3xM3": 1,
-      "P4xM1": 5,
+      "P4xM1": 8,
       "P4xM3": 3,
       "P5xM1": 2,
       "P5xM3": 1,
-      "P1xM1": 7,
-      "P6xM1": 7,
+      "P1xM1": 11,
+      "P6xM1": 10,
       "P1xM3": 1,
       "P6xM3": 6,
       "P6xM2": 1,
-      "P6xM5": 3,
+      "P6xM5": 5,
       "P1xM6": 1,
       "P1xM2": 1,
       "P2xM2": 1,
       "P4xM2": 1,
-      "P3xM2": 2,
-      "P6xM6": 1,
+      "P3xM2": 3,
+      "P6xM6": 3,
       "P2xM6": 2,
       "P2xM1": 1
     },
@@ -99,19 +101,19 @@
         "target": 6
       },
       "Q1-CancerPreclinical": {
-        "current": 6,
-        "target": 6
-      },
-      "Q1-ClinicalDrug": {
         "current": 7,
         "target": 6
       },
+      "Q1-ClinicalDrug": {
+        "current": 8,
+        "target": 6
+      },
       "Q3-Matrix": {
-        "current": 23,
+        "current": 24,
         "target": 18
       },
       "Q4-Policy": {
-        "current": 16,
+        "current": 21,
         "target": 6
       },
       "Meta-ReviewBench": {
@@ -119,46 +121,47 @@
         "target": 4
       }
     },
-    "paywall_abstract_only_rate": 0.0
+    "paywall_abstract_only_rate": 0.0408
   },
   "tier2": {
-    "total_rows": 175,
-    "valid_doi_rows": 135,
-    "promoted_to_tier1": 42,
+    "total_rows": 190,
+    "valid_doi_rows": 144,
+    "promoted_to_tier1": 49,
     "year_counts": {
       "1977": 1,
+      "1997": 1,
       "2002": 1,
       "2009": 1,
       "2012": 1,
       "2016": 1,
       "2017": 1,
       "2020": 1,
-      "2021": 9,
-      "2022": 7,
-      "2023": 11,
+      "2021": 10,
+      "2022": 8,
+      "2023": 12,
       "2024": 16,
-      "2025": 35,
-      "2026": 88,
+      "2025": 36,
+      "2026": 98,
       "2027": 2
     },
     "source_type_counts": {
-      "peer_reviewed": 123,
-      "preprint": 44,
+      "peer_reviewed": 120,
+      "preprint": 53,
       "industry_benchmark": 1,
-      "policy_document": 4,
-      "independent_audit": 3
+      "policy_document": 6,
+      "independent_audit": 10
     },
     "verification_status_counts": {
-      "active": 134,
-      "url_manual_check": 40,
+      "active": 143,
+      "url_manual_check": 46,
       "retracted": 1
     },
     "q1_layer_counts": {
-      "L3_incentive_pollution": 66,
-      "mixed": 12,
-      "NA": 75,
+      "L3_incentive_pollution": 71,
+      "mixed": 13,
+      "NA": 83,
       "L2_observation_proxy": 6,
-      "L1_natural_complexity": 16
+      "L1_natural_complexity": 17
     },
     "api_unmatched_rate": 0.0
   },
@@ -171,7 +174,10 @@
     "field_level_disagreement_rate": 0.0,
     "disagreements_by_field": {}
   },
-  "operational_events": {},
+  "operational_events": {
+    "api_404_fallback": 1,
+    "paywall_blocked": 2
+  },
   "schema_errors": [],
   "schema_warnings": []
 }

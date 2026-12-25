@@ -24,8 +24,19 @@ _DOI_PREFIX_RE = re.compile(
     r"^(?:https?://(?:dx\.)?doi\.org/|doi:\s*)", re.IGNORECASE
 )
 _DOI_VALID_RE = re.compile(r"^10\.\d{4,9}/\S+$")
-_PREPRINT_MARKER_RE = re.compile(
-    r"(biorxiv|medrxiv|arxiv|10\.1101/|10\.48550/|10\.2139/ssrn)", re.IGNORECASE
+_PREPRINT_DOI_RE = re.compile(
+    r"^(10\.1101/|10\.64898/|10\.48550/arxiv|10\.21203/rs\.3|10\.26434/chemrxiv|"
+    r"10\.31222/osf\.io|10\.17605/osf\.io|10\.2139/ssrn|10\.20944/preprints)",
+    re.IGNORECASE,
+)
+_NON_PEER_REPO_DOI_RE = re.compile(
+    r"^(10\.5281/zenodo\.|10\.17632/|10\.48448/|10\.25781/|10\.6084/m9\.figshare)",
+    re.IGNORECASE,
+)
+_PREPRINT_URL_RE = re.compile(
+    r"(biorxiv\.org|medrxiv\.org|arxiv\.org|chemrxiv\.org|researchsquare\.com|"
+    r"osf\.io/preprints|ssrn\.com|preprints\.org)",
+    re.IGNORECASE,
 )
 
 
@@ -57,8 +68,20 @@ def is_valid_url(url: str | None) -> bool:
 
 
 def looks_like_preprint(doi: str | None, url: str | None) -> bool:
-    combined = f"{doi or ''} {url or ''}"
-    return bool(_PREPRINT_MARKER_RE.search(combined))
+    """Return True if DOI is a preprint server DOI, or (when no journal DOI exists) URL is a preprint host."""
+    norm = normalize_doi(doi)
+    if norm:
+        return bool(_PREPRINT_DOI_RE.match(norm))
+    return bool(_PREPRINT_URL_RE.search(url or ""))
+
+
+def looks_like_non_peer_repository(doi: str | None, url: str | None) -> bool:
+    """Return True for non-peer-reviewed archival deposits (Zenodo, Mendeley Data, congress posters, theses)."""
+    norm = normalize_doi(doi)
+    if norm and _NON_PEER_REPO_DOI_RE.match(norm):
+        return True
+    u = (url or "").lower()
+    return any(tok in u for tok in ("zenodo.org", "ecommons.", "orca.cardiff.ac.uk", "figshare.com"))
 
 
 def normalize_title(title: str | None) -> str:

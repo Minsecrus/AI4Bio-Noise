@@ -22,6 +22,7 @@ from common import (
     is_valid_doi,
     is_valid_url,
     load_json,
+    looks_like_non_peer_repository,
     looks_like_preprint,
     read_csv_rows,
     save_json,
@@ -189,8 +190,9 @@ def audit_tier1(
 
 def audit_tier2(
     rows: list[dict[str, str]], tax: dict[str, Any]
-) -> tuple[list[str], dict[str, Any]]:
+) -> tuple[list[str], list[str], dict[str, Any]]:
     errors: list[str] = []
+    warnings: list[str] = []
     valid_sources = set(tax["source_types"])
     valid_verif = set(tax["verification_statuses"])
     valid_layers = set(tax["q1_layers"])
@@ -207,6 +209,11 @@ def audit_tier2(
             errors.append(f"[Tier2:{pid}] Missing both valid DOI and valid URL")
         if r.get("source_type") and r["source_type"] not in valid_sources:
             errors.append(f"[Tier2:{pid}] Invalid source_type='{r['source_type']}'")
+        if r.get("source_type") == "peer_reviewed":
+            if looks_like_preprint(r.get("doi"), r.get("url")) and "neurips" not in (r.get("url") or "").lower():
+                warnings.append(f"[Tier2:{pid}] source_type='peer_reviewed' on preprint DOI/URL")
+            elif looks_like_non_peer_repository(r.get("doi"), r.get("url")):
+                warnings.append(f"[Tier2:{pid}] source_type='peer_reviewed' on non-peer repository deposit")
         if r.get("verification_status") and r["verification_status"] not in valid_verif:
             errors.append(
                 f"[Tier2:{pid}] Invalid verification_status='{r['verification_status']}'"
@@ -237,7 +244,7 @@ def audit_tier2(
         "q1_layer_counts": dict(layer_counts),
         "api_unmatched_rate": round(unmatched / valid_doi_rows, 4) if valid_doi_rows else 0.0,
     }
-    return errors, stats
+    return errors, warnings, stats
 
 
 def audit_dual_passes(
@@ -315,7 +322,8 @@ def main() -> int:
     _, op_rows = read_csv_rows(args.op_log) if args.op_log.exists() else ([], [])
 
     t1_errors, t1_warnings, t1_stats = audit_tier1(t1_rows, tax)
-    t2_errors, t2_stats = audit_tier2(t2_rows, tax)
+    t2_errors, t2_warnings, t2_stats = audit_tier2(t2_rows, tax)
+    all_warnings = t1_warnings + t2_warnings
     disagreements, dual_stats = audit_dual_passes(pa_rows, pb_rows)
 
     search_summary: dict[str, Any] = {}
@@ -339,7 +347,7 @@ def main() -> int:
         "dual_extraction_audit": dual_stats,
         "operational_events": dict(op_counts),
         "schema_errors": t1_errors + t2_errors,
-        "schema_warnings": t1_warnings,
+        "schema_warnings": all_warnings,
     }
 
     args.out_dir.mkdir(parents=True, exist_ok=True)
@@ -355,10 +363,10 @@ def main() -> int:
         f"[QC] Tier2={t2_stats['total_rows']} | Tier1={t1_stats['total_rows']} | "
         f"DualShared={dual_stats['shared_papers']} (Disagreements={len(disagreements)})"
     )
-    print(f"[QC] Schema errors: {total_errors} | Warnings: {len(t1_warnings)}")
+    print(f"[QC] Schema errors: {total_errors} | Warnings: {len(all_warnings)}")
     for err in qc_summary["schema_errors"][:20]:
         print(f"  ERROR: {err}")
-    for warn in t1_warnings[:20]:
+    for warn in all_warnings[:20]:
         print(f"  WARN : {warn}")
     print(f"  -> {args.out_dir / 'qc_summary.json'}")
     print(f"  -> {args.out_dir / 'disagreement_queue.csv'}")
