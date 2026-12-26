@@ -1,0 +1,9 @@
+comparison,fdr_below,n_before,n_after,before,after,gained,discarded,pi1_gained,pi1_discarded
+WGS vs. RNA-Seq,0.01,278,273,57209,96242,43266,4233,0.608,0.246
+WGS vs. RNA-Seq,0.05,278,273,90231,147942,66993,9282,0.475,0.213
+WGS vs. Ribo-Seq,0.01,191,187,18178,31345,,,,
+WGS vs. Ribo-Seq,0.05,191,187,30641,48306,,,,
+PsychChip vs. RNA-Seq,0.01,259,253,48742,76995,31801,3548,0.638,0.581
+PsychChip vs. RNA-Seq,0.05,259,253,77925,117711,49682,9896,0.519,0.246
+PsychChip vs. Ribo-Seq,0.01,177,172,15028,20447,,,,
+PsychChip vs. Ribo-Seq,0.05,177,172,26350,32209,,,,

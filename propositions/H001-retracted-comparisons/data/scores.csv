@@ -1,0 +1,57 @@
+﻿case_id,row,ref_no,group,score_pct
+C04,1,23,3064 MRI Images,89
+C04,2,24,MICCAI BRATS2015 DATASET,86.30
+C04,3,25,MRI IMAGES,77.60
+C04,4,26,BRATS2018 DATASET,92.03
+C04,5,27,Ream word brain imagedataset,92
+C04,6,28,BRATS2018,77.73
+C04,7,22,Br35H:BrainTumorDetection 2020,92.31
+C04,8,,brain Tumor MRIdataset,94
+C05,1,9,Lung Cancer,88.1
+C05,2,10,Lung Cancer,93.3
+C05,3,12,Lung Cancer,98
+C05,4,13,Colon Cancer,95
+C05,5,35,Colon Cancer,96.9
+C05,6,36,Colon Cancer,85.3
+C05,7,37,Lung and Colon Cancer,97.9
+C05,8,14,Lung and Colon Cancer,96.33
+C05,9,15,Lung and Colon Cancer,99.69
+C05,10,38,Lung and Colon Cancer,99.30
+C05,11,16,Lung and Colon Cancer,99.58
+C05,12,19,Lung and Colon Cancer,98.4
+C05,13,20,Lung and Colon Cancer,98.3
+C05,14,21,Lung and Colon Cancer,71.3
+C05,15,22,Lung and Colon Cancer,98.6
+C05,16,,Lung and Colon Cancer,99.38
+C06,1,32,,78.0
+C06,2,33,,82.0
+C06,3,34,,94
+C06,4,35,,95.3
+C06,5,,Dataset 1,96
+C06,6,,Dataset 2,80.36
+C09,1,66,Combined,99.666
+C09,2,18,Combined,99.05
+C09,3,67,Z-AlizadehSani,91.14
+C09,4,68,Z-AlizadehSani,90.1
+C09,5,67,Cleveland,85.47
+C09,6,69,Cleveland,91.40
+C09,7,68,Cleveland,84.4
+C09,8,49,Cleveland,N/A
+C09,9,70,Cleveland,91.80
+C09,10,71,Cleveland,99.75
+C09,11,72,Framingham,91
+C09,12,73,Framingham,99.1
+C09,13,74,Framingham,96.71
+C09,14,75,Framingham,85.05
+C09,15,76,Framingham,85.86
+C09,16,77,SA heart,78.49
+C09,17,78,SA heart,78.1
+C09,18,79,Cleveland UCI,88.34
+C09,19,80,Combined,98.38
+C09,20,23,Cleveland UCI,98.56
+C09,21,10,Cleveland UCI,90.00
+C09,22,,Combined,100.00
+C09,23,,Z-AlizadehSani,99.01
+C09,24,,Framingham,99.44
+C09,25,,SA heart,98.32
+C09,26,,Cleveland UCI,99.57

@@ -1,0 +1,12 @@
+﻿case_id,scope,author_row,group,score_pct,target_ref,target_pct,n_before,n_after,max_before_pct,max_after_pct,gap_before_pp,gap_after_pp,relation_changed
+C04,整表,8,brain Tumor MRIdataset,94,23,89,7,6,92.31,92.31,1.69,1.69,False
+C05,整表,16,Lung and Colon Cancer,99.38,12,98,15,14,99.69,99.69,-0.31,-0.31,False
+C06,整表,5,Dataset 1,96,35,95.3,4,3,95.3,94,0.7,2,False
+C06,整表,6,Dataset 2,80.36,35,95.3,4,3,95.3,94,-14.94,-13.64,False
+C09,整表,22,Combined,100.00,23,98.56,20,19,99.75,99.75,0.25,0.25,False
+C09,整表,23,Z-AlizadehSani,99.01,23,98.56,20,19,99.75,99.75,-0.74,-0.74,False
+C09,整表,24,Framingham,99.44,23,98.56,20,19,99.75,99.75,-0.31,-0.31,False
+C09,整表,25,SA heart,98.32,23,98.56,20,19,99.75,99.75,-1.43,-1.43,False
+C09,整表,26,Cleveland UCI,99.57,23,98.56,20,19,99.75,99.75,-0.18,-0.18,False
+C09,仅 Cleveland UCI,26,Cleveland UCI,99.57,23,98.56,3,2,98.56,90.00,1.01,9.57,False
+C09,合并 Cleveland 两种写法,26,Cleveland UCI,99.57,23,98.56,8,7,99.75,99.75,-0.18,-0.18,False

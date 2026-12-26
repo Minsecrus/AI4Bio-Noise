@@ -1,10 +1,11 @@
-"""Generate the 4 core report figures directly from frozen JSON/CSV outputs.
+"""Generate the 5 core report figures from JSON/CSV snapshots.
 
 Figures:
   1. fig1_prisma_qc.png     - 3-tier PRISMA funnel + QC meta-metrics panel
   2. fig2_q1_attribution.png - 4 Q1 subfields x 3 attribution layers
   3. fig3_6x6_matrix.png    - 6 pollution types x 6 AI methods boundary matrix + Tier 1 counts
   4. fig4_policy_gaps.png   - 3 hard algorithmic boundaries -> levers -> policy gap map
+  5. fig5_empirical_retraction_anatomy.png - retraction and citation snapshots
 
 Requires `matplotlib` for rendering (`pip install -r requirements.txt`).
 `--check-data` works with Python standard library only.
@@ -47,18 +48,20 @@ def plot_fig1_prisma_qc(summary: dict[str, Any], out_path: Path) -> None:
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(11, 4.6), gridspec_kw={"width_ratios": [1.3, 1]})
 
     stages = [
-        "原始检索命中",
-        "去重后候选池",
+        "检索与种子记录",
+        "候选池（含补录）",
         "Tier 2 宽覆盖全景",
-        "Tier 1 人工锚点精核",
+        "Tier 1 核心资料",
+        "已标记锚点核验",
     ]
     values = [
         funnel.get("raw_records_retrieved", 0),
         funnel.get("unique_candidates", 0),
         funnel.get("tier2_broad_coverage", 0),
-        funnel.get("tier1_human_anchored", 0),
+        t1.get("total_rows", funnel.get("tier1_human_anchored", 0)),
+        t1.get("qc_status_counts", {}).get("anchor_verified", 0),
     ]
-    colors = ["#94A3B8", "#64748B", "#2563EB", "#0F766E"]
+    colors = ["#94A3B8", "#64748B", "#2563EB", "#0F766E", "#115E59"]
     y_pos = list(range(len(stages)))[::-1]
     bars = ax1.barh(y_pos, values, color=colors, height=0.55)
     ax1.set_yticks(y_pos)
@@ -75,22 +78,25 @@ def plot_fig1_prisma_qc(summary: dict[str, Any], out_path: Path) -> None:
     metrics = [
         "双路抽检\n字段分歧率",
         "Tier 2\nAPI未匹配率",
-        "Tier 1\n闭源仅摘要比",
+        "Tier 1\n原表全文待补",
     ]
     rates = [
-        dual.get("field_level_disagreement_rate", 0.0) * 100,
-        t2.get("api_unmatched_rate", 0.0) * 100,
-        t1.get("paywall_abstract_only_rate", 0.0) * 100,
+        dual.get("field_level_disagreement_rate") if dual.get("shared_papers") else None,
+        t2.get("api_unmatched_rate") if t2.get("valid_doi_rows") else None,
+        t1.get("paywall_abstract_only_rate") if t1.get("total_rows") else None,
     ]
-    bars2 = ax2.bar(metrics, rates, color=["#D97706", "#DC2626", "#7C3AED"], width=0.5)
+    heights = [(r or 0) * 100 for r in rates]
+    bars2 = ax2.bar(metrics, heights, color=["#D97706", "#DC2626", "#7C3AED"], width=0.5)
     ax2.set_ylabel("占比（%）")
-    ax2.set_ylim(0, max(max(rates) * 1.3, 25))
-    ax2.set_title("方法学质控元指标面板")
+    ax2.set_ylim(0, max(max(heights) * 1.3, 8))
+    ax2.set_title("原表质控指标")
     ax2.spines["top"].set_visible(False)
     ax2.spines["right"].set_visible(False)
     for bar, r in zip(bars2, rates):
         ax2.text(
-            bar.get_x() + bar.get_width() / 2, r + 0.8, f"{r:.1f}%", ha="center", fontsize=9
+            bar.get_x() + bar.get_width() / 2, bar.get_height() + 0.25,
+            "无共同样本" if r is None and bar is bars2[0] else
+            ("不可计算" if r is None else f"{r:.1%}"), ha="center", fontsize=9
         )
 
     fig.tight_layout()
@@ -153,11 +159,12 @@ def plot_fig3_6x6_matrix(
     cell_counts = summary.get("tier1", {}).get("matrix_cell_counts", {})
 
     grid = [
-        [zones[matrix_def[p][m]] for m in m_ids]
+        [zones[matrix_def[p][m]] if cell_counts.get(f"{p}x{m}") else -1 for m in m_ids]
         for p in p_ids
     ]
     labels_cn = {2: "有效区", 1: "窄假设区", 0: "存量无解"}
     cmap = ListedColormap(["#FCA5A5", "#FDE68A", "#86EFAC"])
+    cmap.set_under("#E2E8F0")
 
     fig, ax = plt.subplots(figsize=(10.5, 6.2))
     ax.imshow(grid, cmap=cmap, vmin=0, vmax=2, aspect="auto")
@@ -175,14 +182,14 @@ def plot_fig3_6x6_matrix(
         for j, m in enumerate(m_ids):
             score = grid[i][j]
             n = cell_counts.get(f"{p}x{m}", 0)
-            txt = f"{labels_cn[score]}\n(n={n})" if n else labels_cn[score]
+            txt = f"{labels_cn[score]}\n(n={n})" if n else "无标签交集\n(n=0)"
             ax.text(j, i, txt, ha="center", va="center", fontsize=8.5, color="#1E293B")
 
     ax.set_xticks([x - 0.5 for x in range(1, len(m_ids))], minor=True)
     ax.set_yticks([y - 0.5 for y in range(1, len(p_ids))], minor=True)
     ax.grid(which="minor", color="white", linewidth=2)
     ax.tick_params(which="minor", bottom=False, left=False)
-    ax.set_title("6 类数据污染 × 6 类 AI 方法去噪边界矩阵（括号内为 Tier 1 精核证据数）")
+    ax.set_title("去噪边界的预设分类与核心文献标签覆盖\n颜色表示预设判断，n 为同时含两类标签的文献数，灰色格缺少交集")
 
     fig.tight_layout()
     fig.savefig(out_path, dpi=300)
@@ -278,9 +285,9 @@ def plot_fig5_empirical_anatomy(
     vals_ai = [ai_r.get(k, 0.0) for k, _ in cats]
     vals_bls = [bls_r.get(k, 0.0) for k, _ in cats]
 
-    b1 = ax.bar([i - w for i in x], vals_ca, width=w, label="临床前肿瘤 (n=7,502)", color="#64748B")
+    b1 = ax.bar([i - w for i in x], vals_ca, width=w, label="肿瘤标题组 (n=7,502)", color="#64748B")
     b2 = ax.bar(x, vals_ai, width=w, label="核心生物AI (n=872)", color="#DC2626")
-    b3 = ax.bar([i + w for i in x], vals_bls, width=w, label="纯生命科学BLS-AI (n=163)", color="#D97706")
+    b3 = ax.bar([i + w for i in x], vals_bls, width=w, label="BLS-AI 子组 (n=163)", color="#D97706")
 
     for bars in (b1, b2, b3):
         for bar in bars:
@@ -289,22 +296,25 @@ def plot_fig5_empirical_anatomy(
 
     ax.set_xticks(x)
     ax.set_xticklabels([lbl for _, lbl in cats], fontsize=9)
-    ax.set_ylabel("占同类已撤稿论文比例（%）")
+    ax.set_ylabel("占同组撤稿记录的比例（%）")
     ax.set_ylim(0, 68)
-    ax.set_title("A. 污染形态反转：AI4Bio 去图像化变异", fontsize=10.5, fontweight="bold")
+    ax.set_title("A. 撤稿原因标签占比（分组有重叠）", fontsize=10.5, fontweight="bold")
     ax.legend(frameon=False, fontsize=8, loc="upper right")
     ax.spines["top"].set_visible(False)
     ax.spines["right"].set_visible(False)
 
-    # --- Panel B: Full-Year Controlled Post-Retraction Citation Retention (lag >= 2) ---
+    # Panel B uses the original snapshot. The last year was incomplete.
     ax = axes[1]
     nh = v3["hindawi_vs_non_hindawi_lag2plus"]
     bls_d = v3["ai_bls_vs_hsc_lag2plus"]["ai_bls_life_science"]
     groups_b = [
-        ("肿瘤湿实验\n非Hindawi\n(n=198)", nh["cancer_preclinical"]["non_hindawi"]["pooled_decay_ratio"], nh["cancer_preclinical"]["non_hindawi"]["median_ratio_ge5"]),
-        ("药学临床\n非Hindawi\n(n=93)", nh["drug_pharma_clinical"]["non_hindawi"]["pooled_decay_ratio"], nh["drug_pharma_clinical"]["non_hindawi"]["median_ratio_ge5"]),
-        ("核心生物AI\n非Hindawi\n(n=110)", nh["ai_core_bio"]["non_hindawi"]["pooled_decay_ratio"], nh["ai_core_bio"]["non_hindawi"]["median_ratio_ge5"]),
-        ("纯生命科学\nBLS-AI\n(n=48)", bls_d["pooled_decay_ratio"], bls_d["median_ratio_ge5"]),
+        (f"{label}\n{d['n_matched']} / {d['ge5_n']}", d["pooled_decay_ratio"], d["median_ratio_ge5"])
+        for label, d in [
+            ("肿瘤组\n非 Hindawi", nh["cancer_preclinical"]["non_hindawi"]),
+            ("临床药学组\n非 Hindawi", nh["drug_pharma_clinical"]["non_hindawi"]),
+            ("生物 AI 组\n非 Hindawi", nh["ai_core_bio"]["non_hindawi"]),
+            ("BLS-AI\n全部出版商", bls_d),
+        ]
     ]
     xb = list(range(len(groups_b)))
     wb = 0.34
@@ -320,16 +330,11 @@ def plot_fig5_empirical_anatomy(
 
     ax.set_xticks(xb)
     ax.set_xticklabels([g[0] for g in groups_b], fontsize=8.5)
-    ax.set_ylabel("撤稿后/前完整自然年引用率比值")
-    ax.set_ylim(0, 0.72)
-    ax.set_title("B. 完整自然年引用衰减对比（lag≥2）", fontsize=10.5, fontweight="bold")
+    ax.set_ylabel("撤稿后与撤稿前年均引用量之比")
+    ax.set_ylim(0, max(0.78, 1.3 * max(pooled_vals + med_vals)))
+    ax.set_title("B. 引用留存比（未配对，最后一年未满）", fontsize=10.5, fontweight="bold")
+    ax.set_xlabel("样本数依次为全部匹配篇数 / 撤稿前至少 5 引的篇数", fontsize=8)
     ax.legend(frameon=False, fontsize=8, loc="upper left")
-    ax.text(
-        2.5, 0.64,
-        "置换检验 vs 肿瘤非Hindawi:\n生物AI与BLS-AI均 p = 0.0001",
-        ha="center", va="center", fontsize=7.8,
-        bbox={"boxstyle": "round,pad=0.3", "facecolor": "#FEF2F2", "edgecolor": "#DC2626"},
-    )
     ax.spines["top"].set_visible(False)
     ax.spines["right"].set_visible(False)
 
@@ -344,7 +349,7 @@ def plot_fig5_empirical_anatomy(
         st = dict(g["source_types"])
         return round((st.get("conference", 0) + st.get("book series", 0)) / tot * 100, 1)
 
-    metrics_c = ["CS/工程/数学\n施引占比", "PubMed 收录\n施引占比", "会议与丛书\n施引占比", "施引者自身\n已撤稿占比"]
+    metrics_c = ["CS/工程/数学\n限已知领域", "PubMed 收录\n施引占比", "会议与丛书\n施引占比", "施引论文\n已撤稿占比"]
     v_ca_c = [
         g_ca["field_bucket_pct_of_known"]["CS_Eng_Math"],
         g_ca["citer_pubmed_indexed_pct"],
@@ -366,7 +371,7 @@ def plot_fig5_empirical_anatomy(
 
     xc = list(range(len(metrics_c)))
     wc = 0.26
-    bc1 = ax.bar([i - wc for i in xc], v_ca_c, width=wc, label="湿实验肿瘤对照 (620施引)", color="#64748B")
+    bc1 = ax.bar([i - wc for i in xc], v_ca_c, width=wc, label="肿瘤组 非Hindawi (620施引)", color="#64748B")
     bc2 = ax.bar(xc, v_ainh_c, width=wc, label="生物AI 非Hindawi (691施引)", color="#DC2626")
     bc3 = ax.bar([i + wc for i in xc], v_aih_c, width=wc, label="生物AI Hindawi (670施引)", color="#F59E0B")
     for bars in (bc1, bc2, bc3):
@@ -376,20 +381,14 @@ def plot_fig5_empirical_anatomy(
 
     ax.set_xticks(xc)
     ax.set_xticklabels(metrics_c, fontsize=8.5)
-    ax.set_ylabel("占撤稿后施引文献比例（%）")
+    ax.set_ylabel("占撤稿后施引关系的比例（%）")
     ax.set_ylim(0, 96)
-    ax.set_title("C. 机制实证：88% 生物AI施引逃离 PubMed", fontsize=10.5, fontweight="bold")
+    ax.set_title("C. 施引关系分布（未跨目标去重）", fontsize=10.5, fontweight="bold")
     ax.legend(frameon=False, fontsize=7.8, loc="upper right")
-    ax.text(
-        2.35, 58,
-        "Crossref→OpenAlex 同步=100%(696/696)\n非回音室(施引自身撤稿≤1.2%)\n正文语境人工精核(n=36): 97.2%无警告\n41.7%入对比表/背书 · 6/7印[Retracted]仍照引",
-        ha="center", va="center", fontsize=7.2,
-        bbox={"boxstyle": "round,pad=0.32", "facecolor": "#EFF6FF", "edgecolor": "#2563EB"},
-    )
     ax.spines["top"].set_visible(False)
     ax.spines["right"].set_visible(False)
 
-    fig.suptitle("原创实证审计：74,876 条撤稿记录 + 1,167 篇衰减追踪 + 1,981 篇施引机制 + 36 篇正文语境精核", fontsize=12.2, fontweight="bold", y=0.99)
+    fig.suptitle(f"撤稿原因、引用留存及施引去向    /    引用快照 {v3['audit_date']}", fontsize=12.2, fontweight="bold", y=0.99)
     fig.tight_layout(rect=[0, 0, 1, 0.95])
     fig.savefig(out_path, dpi=300)
     plt.close(fig)

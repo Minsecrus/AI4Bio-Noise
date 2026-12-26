@@ -84,6 +84,8 @@ def audit_tier1(
 
     for idx, r in enumerate(rows, start=2):
         pid = r.get("paper_id") or f"row_{idx}"
+        if not r.get("paper_id"):
+            errors.append(f"[Tier1:{pid}] Missing paper_id")
         if pid in seen_ids:
             errors.append(f"[Tier1:{pid}] Duplicate paper_id")
         seen_ids.add(pid)
@@ -161,7 +163,7 @@ def audit_tier1(
                 errors.append(
                     f"[Tier1:{pid}] qc_status='anchor_verified' requires anchor_location & anchor_quote"
                 )
-            elif len(quote.split()) > 35:
+            elif len(quote.split()) > 30:
                 warnings.append(
                     f"[Tier1:{pid}] anchor_quote has {len(quote.split())} words (SOP target <=30 words)"
                 )
@@ -183,7 +185,7 @@ def audit_tier1(
             qc_counts.get("paywall_abstract_only", 0) / len(rows), 4
         )
         if rows
-        else 0.0,
+        else None,
     }
     return errors, warnings, stats
 
@@ -202,9 +204,15 @@ def audit_tier2(
     verif_counts: Counter[str] = Counter()
     layer_counts: Counter[str] = Counter()
     promoted = 0
+    seen_ids: set[str] = set()
 
     for idx, r in enumerate(rows, start=2):
         pid = r.get("paper_id") or f"row_{idx}"
+        if not r.get("paper_id") or pid in seen_ids:
+            errors.append(f"[Tier2:{pid}] Missing or duplicate paper_id")
+        seen_ids.add(pid)
+        if r.get("tier1_promoted", "").upper() not in {"Y", "N"}:
+            errors.append(f"[Tier2:{pid}] Invalid tier1_promoted")
         if not is_valid_doi(r.get("doi")) and not is_valid_url(r.get("url")):
             errors.append(f"[Tier2:{pid}] Missing both valid DOI and valid URL")
         if r.get("source_type") and r["source_type"] not in valid_sources:
@@ -242,7 +250,7 @@ def audit_tier2(
         "source_type_counts": dict(source_counts),
         "verification_status_counts": dict(verif_counts),
         "q1_layer_counts": dict(layer_counts),
-        "api_unmatched_rate": round(unmatched / valid_doi_rows, 4) if valid_doi_rows else 0.0,
+        "api_unmatched_rate": round(unmatched / valid_doi_rows, 4) if valid_doi_rows else None,
     }
     return errors, warnings, stats
 
@@ -252,6 +260,8 @@ def audit_dual_passes(
 ) -> tuple[list[dict[str, str]], dict[str, Any]]:
     idx_a = {r["paper_id"]: r for r in pass_a_rows if r.get("paper_id")}
     idx_b = {r["paper_id"]: r for r in pass_b_rows if r.get("paper_id")}
+    if len(idx_a) != len(pass_a_rows) or len(idx_b) != len(pass_b_rows):
+        raise ValueError("Dual extraction contains blank or duplicate paper IDs")
     shared = sorted(set(idx_a) & set(idx_b))
 
     disagreements: list[dict[str, str]] = []
@@ -287,10 +297,10 @@ def audit_dual_passes(
         "papers_with_any_disagreement": len(papers_with_diff),
         "paper_level_disagreement_rate": round(len(papers_with_diff) / len(shared), 4)
         if shared
-        else 0.0,
+        else None,
         "field_level_disagreement_rate": round(len(disagreements) / total_cells, 4)
         if total_cells
-        else 0.0,
+        else None,
         "disagreements_by_field": dict(field_diff_counts),
     }
     return disagreements, summary
@@ -323,6 +333,10 @@ def main() -> int:
 
     t1_errors, t1_warnings, t1_stats = audit_tier1(t1_rows, tax)
     t2_errors, t2_warnings, t2_stats = audit_tier2(t2_rows, tax)
+    if not t1_rows or not t2_rows:
+        t1_errors.append("Missing or empty Tier 1 or Tier 2 input")
+    if len(t1_rows) != t2_stats["promoted_to_tier1"]:
+        t2_errors.append("Tier 1 count differs from Tier 2 promotions")
     all_warnings = t1_warnings + t2_warnings
     disagreements, dual_stats = audit_dual_passes(pa_rows, pb_rows)
 
@@ -340,7 +354,8 @@ def main() -> int:
             "duplicates_merged": search_summary.get("duplicates_merged", 0),
             "unique_candidates": search_summary.get("unique_candidates", 0),
             "tier2_broad_coverage": t2_stats["total_rows"],
-            "tier1_human_anchored": t1_stats["total_rows"],
+            "tier1_total": t1_stats["total_rows"],
+            "tier1_anchor_verified": t1_stats["qc_status_counts"].get("anchor_verified", 0),
         },
         "tier1": t1_stats,
         "tier2": t2_stats,

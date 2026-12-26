@@ -1,0 +1,3 @@
+readout,scope,metric,loose_n,loose_min,loose_max,strict_n,strict_min,strict_max,min_drop_fraction,max_drop_fraction,min_drop_pp,max_drop_pp
+IC50,default,gt03,38022,24144,24524,340,162,164,82223/538645,544649/3231870,15.264785,16.852441
+IC50,default,gt10,38022,10076,10456,340,43,45,171485/1292748,960047/6463740,13.265153,14.852810

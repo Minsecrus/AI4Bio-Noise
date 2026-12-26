@@ -1,0 +1,7 @@
+readout,scope,curation,points_pct,assay_pairs_pct,delta_tau,delta_mae,delta_gt03_pp,delta_gt10_pp
+IC50,default,max,0.894,1.915,+0.20,-0.23,-16.00,-14.00
+IC50,large,max,1.473,2.752,+0.10,-0.21,-14.00,-13.00
+Ki,default,max,31.471,48.041,-0.16,-0.05,+2.00,+2.00
+Ki,default,pruned,1.487,1.533,+0.24,-0.07,-9.00,-5.00
+Ki,large,max,26.674,38.667,-0.14,+0.01,+3.00,+5.00
+Ki,large,pruned,2.642,2.267,+0.25,-0.34,-26.00,-6.00

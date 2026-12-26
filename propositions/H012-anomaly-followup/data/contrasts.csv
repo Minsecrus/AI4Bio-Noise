@@ -1,0 +1,13 @@
+id,metric,value,total,unit
+22,expanded_below_half,3,6,species
+22,cell_type_met,10,30,predictions
+25,rat_in_frame,87,100,rounded_percent
+25,known_in_frame,82,100,rounded_percent
+25,rat_without_peak,79,100,rounded_percent
+25,peak,86,217,footprints
+25,macaque,7,32,footprints
+25,human,47,124,footprints
+25,human_overlap,52,124,footprints
+122,coral,48,48,assemblies
+122,anemone_included,0,29,assemblies
+122,anemone_excluded,1,1,assemblies

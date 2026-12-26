@@ -1,0 +1,4 @@
+method,dsc,lesion_count_f1
+original,0.584,0.747
+skip,0.600,0.802
+repair,0.605,0.819

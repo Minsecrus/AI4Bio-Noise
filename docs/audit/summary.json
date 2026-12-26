@@ -1,0 +1,151 @@
+{
+  "stages": {
+    "seed_file_rows": 45,
+    "seed_verification_snapshot_rows": 21,
+    "old_dedup_and_asreview_rows": 665,
+    "subsequent_candidates": [
+      "C0666",
+      "C0667",
+      "C0668"
+    ],
+    "changed_candidate_urls": [
+      "C0633",
+      "C0664",
+      "C0665"
+    ],
+    "candidate_same_normalized_title": [
+      [
+        "C0006",
+        "C0053"
+      ],
+      [
+        "C0193",
+        "C0196"
+      ],
+      [
+        "C0305",
+        "C0309"
+      ],
+      [
+        "C0310",
+        "C0418"
+      ]
+    ],
+    "candidate_counts": {
+      "exclude": 478,
+      "include": 190
+    },
+    "excluded_by_cap": 64,
+    "tier2_year_after_verification": [
+      "P084",
+      "P146"
+    ],
+    "tier2_retracted": [
+      "P135"
+    ],
+    "core_from_seed": 45,
+    "core_nonseed": [
+      "T039",
+      "T040",
+      "T033",
+      "T032"
+    ],
+    "tier1_vs_tier2": {
+      "module_tags": 35,
+      "q1_layer": 22,
+      "verification_status": 2,
+      "doi": 1,
+      "source_type": 1
+    }
+  },
+  "quality": {
+    "core": 49,
+    "broad": 190,
+    "flags": {
+      "anchor_verified": 47,
+      "paywall_abstract_only": 2
+    },
+    "tags_meeting_quota": 7,
+    "policy_documents": 6,
+    "policy_tagged": 21,
+    "q3_methods": {
+      "M1": 5,
+      "M3": 5,
+      "M5": 8,
+      "M6": 5,
+      "M2": 5,
+      "M4": 4
+    },
+    "missing_matrix_cells": [
+      "P1xM4",
+      "P1xM5",
+      "P2xM3",
+      "P2xM4",
+      "P2xM5",
+      "P5xM2",
+      "P6xM4"
+    ],
+    "warnings": [],
+    "dual": {
+      "pass_a_rows": 0,
+      "pass_b_rows": 0,
+      "shared_papers": 0,
+      "papers_with_any_disagreement": 0,
+      "paper_level_disagreement_rate": null,
+      "field_level_disagreement_rate": null,
+      "disagreements_by_field": {}
+    }
+  },
+  "selected_claims": {
+    "限定解释": 5,
+    "更正口径": 5,
+    "数值可用": 2
+  },
+  "assets": {
+    "legacy_manifest": 438,
+    "cached": 353,
+    "same_id_and_title": 0,
+    "match": {
+      "unmatched": 123,
+      "doi_title": 204,
+      "arxiv_title": 106,
+      "review_title": 5
+    },
+    "cache_match": {
+      "unmatched": 86,
+      "doi_title": 159,
+      "arxiv_title": 106,
+      "review_title": 2
+    },
+    "file_evidence": {
+      "both": 258,
+      "inspect": 8,
+      "title": 77,
+      "identifier": 10
+    },
+    "inspect": [
+      "C0005",
+      "C0022",
+      "C0107",
+      "C0158",
+      "C0200",
+      "C0209",
+      "C0247",
+      "C0326"
+    ],
+    "identical_files": [
+      [
+        "C0213",
+        "C0286"
+      ],
+      [
+        "C0232",
+        "C0313"
+      ],
+      [
+        "C0243",
+        "C0299"
+      ]
+    ]
+  }
+}

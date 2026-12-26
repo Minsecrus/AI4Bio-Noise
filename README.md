@@ -4,6 +4,14 @@
 **课程定位**：中国科学技术大学本科生《“科学与社会”研讨课》结题研究项目（直接面向 2027 年春季终稿与答辩）  
 **检索与状态封库日**：`2027-03-31`
 
+## 可直接检验的研究命题
+
+[一条异常记录的三种去向](propositions/SYNTHESIS.md)汇总清洗、纠错与发现的证据。[H011](propositions/H011-correction-vs-deletion/README.md)复算纠正能多保留多少有复核支持的记录，[H012](propositions/H012-anomaly-followup/README.md)追踪 Genome Gazing 的异常解释和实验支持范围。两组探索材料与正式文献池分开。
+
+[2026 年 12 月 26 日数据质量审计](docs/audit/README.md) 汇总候选编号、原文版本、统计分母和引文时间窗的核查结果。引用旧备忘录中的数值前，请先查看[口径更正](docs/audit/anchors.md)。[H005 公开资料复算](propositions/H005-cleaning-coverage/results/audit.md)已区分测量点、实验对、数据集和对象四种计数。
+
+[命题索引](propositions/README.md) 按问题组织证据、分析和结果。第一项 [H001 · 移除撤稿来源后，表内比较会改变吗？](propositions/H001-retracted-comparisons/README.md) 从 9 篇施引论文出发，保留可重算的数值、不能重算的理由及原表位置。
+
 ---
 
 ## 一、研究边界与核心升级
@@ -26,7 +34,8 @@ AI4Bio-Noise/
 ├── docs/
 │   ├── SOP.md                        # 检索、初筛、确定性核验、9 栏抽取与质控操作规程
 │   ├── REPORT_OUTLINE.md             # 升级版结题报告蓝图（三层归因 + 原创五步实证 + 5 张核心图）
-│   └── RESEARCH_MEMO.md              # 40 篇 Tier 1 全文精核定量总账与五步实证研究备忘录
+│   ├── RESEARCH_MEMO.md              # 12 月 25 日研究备忘录
+│   └── audit/                        # 12 月 26 日数据审计、证据对应表与口径更正
 ├── data/
 │   ├── seeds/seed_papers.csv         # 种子文献登记表（入库前须逐篇回查最新原文版本与 DOI）
 │   ├── raw/                          # 原始检索导出与检索留痕日志
@@ -49,9 +58,11 @@ AI4Bio-Noise/
 │   ├── audit_citation_decay_v3_controlled.py # lag>=2 完整自然年控制混杂引用衰减与置换检验
 │   ├── audit_citing_venues_mechanism.py      # 1,981 篇撤稿后施引文献去向与 PubMed 逃逸机制审计
 │   ├── audit_citation_context_qualitative.py # 撤稿后活跃 OA 论文正文/对比表逐字引文语境审计
+│   ├── audit_project.py              # 复核数据快照、跨表对应、候选文件和实证报告
 │   ├── qc_audit.py                   # 强 Schema 校验、Tier 1 锚点检查、双路分歧率与 PRISMA 统计
 │   └── make_figures.py               # 从封库与实证数据一键生成 5 张核心图表
 ├── figures/                          # 自动导出的高分辨率图表
+├── propositions/                     # 每项可检验命题及其证据、分析与结果
 └── report/
     └── final_report_template.md      # 中科大官方结题报告 Markdown 模板
 ```
@@ -59,6 +70,8 @@ AI4Bio-Noise/
 ---
 
 ## 三、快速上手
+
+复核当前快照时，先在仓库根目录运行 `python -B -X utf8 scripts/audit_project.py --check`。此命令不联网、不改表。下方的检索及抽取命令用于新一轮工作，会写入数据目录。
 
 > 核心检索、核验与审计脚本**无需安装任何第三方包**（标准库即可运行）；仅绘图脚本需要 `matplotlib`。
 
@@ -76,7 +89,7 @@ python scripts/verify_status.py --input data/tier2/tier2_metadata.csv --rw-csv d
 # 4. 运行 9 栏抽取 Schema 校验、双路分歧审计与 PRISMA 统计
 python scripts/qc_audit.py --tier1 data/tier1/tier1_extraction.csv --tier2 data/tier2/tier2_metadata.csv --pass-a data/qc/dual_extract_a.csv --pass-b data/qc/dual_extract_b.csv --out-dir data/processed
 
-# 5. 安装 matplotlib 后从封库数据生成 4 张核心图表
+# 5. 安装 matplotlib 后从数据快照生成 5 张核心图表
 pip install -r requirements.txt
 python scripts/make_figures.py --summary data/processed/qc_summary.json --out-dir figures
 ```

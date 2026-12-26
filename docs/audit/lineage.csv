@@ -1,0 +1,191 @@
+candidate_id,tier2,tier1,seed_id,differences,doi,title
+C0162,P001,T019,S014,module_tags,10.1371/journal.pone.0263023,"Prevalence of questionable research practices, research misconduct and their potential explanatory factors: A survey among academic researchers in The Netherlands"
+C0216,P002,T005,S006,,10.1136/bmj-2025-087581,Machine learning based screening of potential paper mill publications in cancer research: methodological and cross sectional study
+C0224,P003,T006,S007,module_tags,10.1073/pnas.2420092122,"The entities enabling scientific fraud at scale are large, resilient, and growing rapidly"
+C0627,P004,T002,S001,q1_layer|module_tags,10.64898/2026.09.30.755672,Flock: A Negative-Enriched Protein-Protein Interaction Dataset
+C0628,P005,T003,S002,module_tags,10.1038/s41592-025-02772-6,Deep-learning-based gene perturbation effect prediction does not yet outperform simple linear baselines
+C0629,P006,T004,S003,module_tags,10.7554/elife.71601,Investigating the replicability of preclinical cancer biology
+C0630,P007,T001,S004,,10.1038/s41573-026-01496-2,"Artificial intelligence in drug discovery — what it is, where we stand and the path forward"
+C0631,P008,T017,S005,module_tags,10.1073/pnas.1212247109,Misconduct accounts for the majority of retracted scientific publications
+C0632,P009,T007,S008,verification_status|module_tags,10.1038/s41586-024-07566-y,AI models collapse when trained on recursively generated data
+C0633,P010,T041,S009,,,Claude Conjectures and $100M Biology Validation Grant Program
+C0634,P011,T008,S010,module_tags,10.18653/2026.findings-emnlp.2070,Web Search Is Not Enough: LLMs Fail to Account for Paper Retraction Status
+C0635,P012,T023,S011,q1_layer,,"NIH Public Access Policy (NOT-OD-25-047 & NOT-OD-25-101, Effective July 1 2025)"
+C0636,P013,T024,S012,q1_layer|module_tags,,Considerations for the Use of Artificial Intelligence To Support Regulatory Decision-Making for Drug and Biological Products (Draft Guidance)
+C0637,P014,T018,S013,module_tags,10.1128/mbio.00809-16,The Prevalence of Inappropriate Image Duplication in Biomedical Research Publications
+C0638,P015,T009,S015,module_tags,10.1177/25152459211007467,An Excess of Positive Results: Comparing the Standard Psychology Literature With Registered Reports
+C0639,P016,T010,S016,q1_layer|module_tags,10.1186/s13059-025-03574-x,Zero-shot evaluation reveals limitations of single-cell foundation models
+C0640,P017,T011,S017,q1_layer|module_tags,10.1016/j.cell.2026.08.035,Tahoe-100M: Mapping drug-induced molecular phenotypes at single-cell resolution
+C0641,P018,T020,S018,,10.1613/jair.1.12125,Confident Learning: Estimating Uncertainty in Dataset Labels
+C0642,P019,T021,S019,verification_status|doi,10.48550/arxiv.1703.00593,Positive-Unlabeled Learning with Non-Negative Risk Estimator
+C0643,P020,T012,S020,q1_layer|module_tags,10.64898/2026.07.30.26359375,A PRISMA-Aligned Agentic Framework for Medical Systematic Reviews and Evidence Synthesis
+C0644,P021,T013,S021,source_type|q1_layer|module_tags,10.52202/087202-0026,ResearcherBench: Evaluating Deep AI Research Systems on Open-ended AI Research Tasks
+C0645,P022,T049,S022,module_tags,10.1126/science.860134,Evolution and tinkering
+C0646,P023,T022,S023,q1_layer|module_tags,10.1016/s1535-6108(02)00133-2,"Can a biologist fix a radio?--Or, what I learned while studying apoptosis"
+C0647,P024,T025,S024,q1_layer,10.1039/d3sc04185a,PoseBusters: AI-based docking methods fail to generate physically valid poses or generalise to novel sequences
+C0648,P025,T026,S025,module_tags,10.1038/s41586-024-07487-w,Accurate structure prediction of biomolecular interactions with AlphaFold 3
+C0649,P026,T027,S026,q1_layer|module_tags,10.1101/2025.06.14.659707,Boltz-2: Towards Accurate and Efficient Binding Affinity Prediction
+C0650,P027,T028,S027,,10.1038/s41467-025-63947-5,Investigating whether deep learning models for co-folding learn the physics of protein-ligand interactions
+C0651,P028,T014,S028,module_tags,10.1016/j.patter.2023.100804,Leakage and the reproducibility crisis in machine-learning-based science
+C0652,P029,T015,S029,q1_layer|module_tags,10.1016/j.drudis.2024.104009,How successful are AI-discovered drugs in clinical trials? A first analysis and emerging lessons
+C0653,P030,T029,S030,module_tags,10.1038/s41591-025-03743-2,A generative AI-discovered TNIK inhibitor for idiopathic pulmonary fibrosis: a randomized phase 2a trial
+C0654,P031,T016,S031,module_tags,10.1016/j.cell.2025.06.008,Virtual Cell Challenge: Toward a Turing test for the virtual cell
+C0655,P032,T030,S032,module_tags,10.1021/acs.jcim.4c00049,Combining IC50 or Ki Values from Different Sources Is a Source of Significant Noise
+C0656,P033,T037,S033,,10.1371/journal.pone.0005738,How Many Scientists Fabricate and Falsify Research? A Systematic Review and Meta-Analysis of Survey Data
+C0657,P034,T048,S034,,10.1007/s11948-021-00314-9,Prevalence of Research Misconduct and Questionable Research Practices: A Systematic Review and Meta-Analysis
+C0658,P035,T034,S035,module_tags,10.1128/mbio.01990-25,ASM incorporates Imagetwin to address image duplication and integrity concerns
+C0659,P036,T031,S036,module_tags,10.1021/acs.jcim.3c00799,MELLODDY: Cross-pharma Federated Learning at Unprecedented Scale Unlocks Benefits in QSAR Without Compromising Proprietary Information
+C0660,P037,T035,S037,q1_layer|module_tags,10.1093/bioinformatics/btag712,ProDTI: prior-guided positive-unlabeled learning for robust drug-target interaction prediction
+C0661,P038,T046,S038,,10.1007/s10994-020-05877-5,Learning from positive and unlabeled data: a survey
+C0662,P039,T038,S039,q1_layer,10.11124/jbies-25-00480,"Position statement on artificial intelligence (AI) use in evidence synthesis across Cochrane, the Campbell Collaboration, JBI, and the Collaboration for Environmental Evidence"
+C0663,P040,T036,S040,q1_layer,10.18653/v1/2022.findings-emnlp.347,SciFact-Open: Towards open-domain scientific claim verification
+C0664,P041,T042,S041,q1_layer|module_tags,,Guiding Principles of Good AI Practice in Drug Development
+C0665,P042,T043,S042,q1_layer|module_tags,,科技部办公厅关于开展学术不端撤稿论文专项整治行动的通知（国科办督〔2025〕108号）
+C0666,P043,T044,S043,q1_layer|module_tags,,科技部等二十二部门关于印发《科研失信行为调查处理规则》的通知（国科发监〔2022〕221号）
+C0667,P044,T045,S044,q1_layer|module_tags,,国家自然科学基金委员会2026年科研不端行为案件处理结果通报（第1批、第2批）
+C0668,P045,T047,S045,,,Big Ball of Mud
+C0231,P046,,,,10.1186/s41073-025-00177-9,Identifying common patterns in journals that retracted papers from paper mills: a cross-sectional study
+C0066,P047,,,,10.1093/bioinformatics/btag747,Dynamic graph prior-guided latent adaptation for generalizable single-cell perturbation response prediction
+C0260,P048,,,,,Do links to retracted papers predict future retractions? An out-of-sample test on the open biomedical citation graph
+C0157,P049,,,,10.31222/osf.io/sz2ju_v1,Scientific Misconduct in the 21st Century: A Systematic Review of Retractions in Biomedical Journals
+C0188,P050,,,,10.21203/rs.3.rs-10726784/v1,Context-aware AI-assisted screening for image duplication in biomedical publications
+C0621,P051,,,,,SC-Arena: A Natural Language Benchmark for Single-Cell Reasoning with Knowledge-Augmented Evaluation
+C0258,P052,,,,,Pub-Guard-LLM: Detecting Retracted Biomedical Articles with Reliable Explanations
+C0009,P053,,,,10.5281/zenodo.24412044,Executable evaluation-unit audit for uncertainty claims in single-cell perturbation benchmarks - release set R21.1
+C0160,P054,,,,10.1136/bmj-2022-071517,Retracted papers originating from paper mills: cross sectional study
+C0105,P055,T039,,q1_layer|module_tags,10.1126/sciadv.aed3414,A systematic comparison of single-cell perturbation response prediction models
+C0203,P056,,,,10.1093/bjd/ljag381,Paper mills in dermatology: a cross-sectional study of retracted publications
+C0219,P057,,,,10.1186/s41016-026-00444-8,Retractions of publications on central nervous system tumors based on the Retraction Watch Database
+C0256,P058,,,,10.1186/s41073-026-00254-7,Gender imbalances of retraction prevalence among highly cited authors and among all authors
+C0264,P059,,,,,Two Decades of Scientific Misconduct in India: Retraction Reasons and Journal Quality among Inter-country and Intra-country Institutional Collaboration
+C0265,P060,,,,,Retracted Citations and Self-citations in Retracted Publications: A Comparative Study of Plagiarism and Fake Peer Review
+C0225,P061,,,,10.3346/jkms.2026.41.e84,Altmetric Activity and Scientific Integrity: A Retraction Analysis of PubMed-Indexed Social Media-Related Publications
+C0259,P062,,,,,Latent yet largely unrealized structural vulnerabilities to retracted findings in biomedical research networks
+C0197,P063,,,,,"Perception and experiences of questionable research practices in biomedical research of researchers, institutional leaders, and journal editor"
+C0312,P064,,,,10.48550/arxiv.2504.00986,Accelerating drug discovery with Artificial: a whole-lab orchestration and scheduling system for self-driving labs
+C0400,P065,,,,10.64898/2026.09.20.752967,AnewDDE: An Agentic Drug Discovery Engine for Biomolecular Interaction Modelling and Closed-Loop Design
+C0081,P066,,,,10.1002/cam4.72193,Closing the Translational Gap: Closed-Loop AI Discovery Frameworks for Experimental Validation and Clinical Implementation in Cancer Therapeutics
+C0403,P067,,,,10.1002/ddr.70400,"The Rise of Agentic AI and Self-Driving Laboratories: Reshaping Drug Discovery, Development, and Precision Medicine"
+C0136,P068,T040,,q1_layer|module_tags,,VCBench: Benchmarking virtual cell models for in-the-wild perturbation response
+C0516,P069,,,,10.17632/y98cp9w2zb,Systematic Review Dataset on Factuality and Faithfulness in LLM-Based Multi-Source News Summarization
+C0584,P070,,,,,LLM4Log: A Systematic Review of Large Language Model-based Log Analysis
+C0061,P071,,,,10.64898/2026.10.30.763081,Single-cell perturbation prediction near experimental reproducibility with GENESIS
+C0088,P072,,,,10.1093/bioinformatics/btag727,scLDM: a conditional diffusion framework for single-cell perturbation prediction
+C0112,P073,,,,10.1371/journal.pone.0358440,Computational screening of oncogenic genetic variations in tumor suppressor proteins driving gastric cancer pathogenesis
+C0123,P074,,,,,DRIFT: Disentangled Responsive-Invariant Flow Transport for Single-Cell Perturbation Prediction
+C0146,P075,,,,10.1080/21655979.2025.2542668,Tackling paper mills requires us to prevent future contamination and clean up the past – the case of the journal Bioengineered
+C0122,P076,,,,,Causal Path Analysis from Perturbational and Population-Scale Single-Cell Data with Multiscale Confounding and Measurement Error
+C0065,P077,,,,10.64898/2026.10.05.756906,A split-control criterion for few-shot adaptation in single-cell perturbation prediction
+C0153,P078,,,,10.1001/jamanetworkopen.2025.15160,Citation Contamination by Paper Mill Articles in Systematic Reviews of the Life Sciences
+C0168,P079,,,,10.1007/s11192-026-05549-6,The retraction problem in collaborations with Saudi Arabia: evidence from 2014–2023
+C0263,P080,,,,10.1016/j.joi.2025.101682,Do male leading authors retract more articles than female leading authors?
+C0209,P081,,,,10.1073/pnas.2623869123,"Evaluation of possibly fabricated references in 500,000 science, engineering, and computing papers"
+C0077,P082,,,,10.1093/bib/bbag482,scDRP: disentangled representation learning for predicting single-cell responses to perturbations and estimating individual treatment effects
+C0215,P083,,,,10.47176/mjiri.40.20,Analysis of Retracted Publications in the Diabetes Literature
+C0406,P084,,,,10.1007/s40203-026-00810-5,AI-augmented network pharmacology and computer-aided drug design for multi-target drug discovery: from target prioritization to lead optimization
+C0030,P085,,,,10.58532/nbennur3333c8,DATA FOUNDATIONS FOR AI DRUG DISCOVERY
+C0113,P086,,,,10.3389/fonc.2026.2034853,From cancer complexity to therapeutic precision: harnessing AI for next-generation anticancer therapeutics
+C0177,P087,,,,10.17059/ekon.reg.2026-4-1,"Changing Journal Policy in Response to the Growing Flow of Manuscripts: AI, Paper Mills, and the “Publish or Perish” Strategy"
+C0419,P088,,,,,MOLAR: Learning Multimodal Molecular Representations from Noisy Labels
+C0155,P089,,,,10.48448/syfg-5841,Characterizing Problematic Images in Retracted Scientific Articles
+C0182,P090,,,,10.48448/2ejh-e127,Scale and Resilience in Organizations Enabling Systematic Scientific Fraud
+C0274,P091,,,,,Mapping Academic Integrity: Global Retraction Trends Explored through a Topic Lens
+C0587,P092,,,,,LLMs Do Not See Age: Assessing Demographic Bias in Automated Systematic Review Synthesis
+C0616,P093,,,,,TriAgent: Automated Biomarker Discovery with Deep Research Grounding for Triage in Acute Care by LLM-Based Multi-Agent Collaboration
+C0277,P094,,,,10.1007/s11192-021-04104-9,"Retracted papers by Iranian authors: Causes, journals, time lags, affiliations, collaborations"
+C0048,P095,,,,10.64898/2026.11.02.763678,Spectral Adaptive Repositioning for Flow-Based Single-Cell Perturbation Modeling
+C0180,P096,,,,10.1080/0142159x.2026.2740160,"Promoting transparency, reproducibility, and rigor: Medical teacher launches registered reports"
+C0205,P097,,,,10.1371/journal.pone.0356036,Gene symbol illusions in bioinformatics: An audit across 7.1 million PubMed Central papers
+C0423,P098,,,,,Compressing the Validation Bottleneck: An Agentic Self-Driving Lab for Scientific Discovery
+C0191,P099,,,,10.1016/j.jclinepi.2024.111549,"Paper mill challenges: past, present, and future"
+C0173,P100,,,,10.1177/0741932521996459,Registered Reports in Special Education: Introduction to the Special Series
+C0328,P101,,,,10.26434/chemrxiv-2025-sxfvl-v2,Closed-Loop: Vision-Guided Experimental Control in Self-Driving Labs
+C0278,P102,,,,10.1140/epjds/s13688-026-00720-8,"The Retraction Epidemic in Science Across Publishers, Fields, and Countries"
+C0074,P103,,,,10.3390/genes17070816,A Neural-Network-Free Calibration Matches or Beats Deep Single-Cell Perturbation Response Models Across Four Datasets
+C0035,P104,,,,10.5281/zenodo.24768951,MetalWaltz/cellular-perturbation-benchmark: Norman K562 Reproducibility Package v1.0.1
+C0159,P105,,,,10.21203/rs.3.rs-8579411/v1,Analysis of the retraction papers in microRNA field from Chinese scholars between 2009 to 2022
+C0163,P106,,,,10.5281/zenodo.20077898,"The Commercialization of Authorship: A Critical Analysis of Paper Mills, Sold Authorship, and the Erosion of Research Integrity"
+C0261,P107,,,,,RetraLytix: An Integrated Analytics Dashboard for Mapping Global Trends in Scientific Retractions
+C0464,P108,,,,,Nested Graph Pseudo-Label Refinement for Noisy Label Domain Adaptation Learning
+C0321,P109,T033,,q1_layer|module_tags,10.1021/acs.chemrev.4c00055,Self-Driving Laboratories for Chemistry and Materials Science
+C0310,P110,T032,,q1_layer|module_tags,10.1016/j.copbio.2022.102881,Perspectives for self-driving labs in synthetic biology
+C0485,P111,,,,10.21203/rs.3.rs-3661764/v1,Faithful AI in Medicine: A Systematic Review with Large Language Models and Beyond
+C0068,P112,,,,10.3390/ph19060916,"AI in Drug Discovery: Clinical Failures, Regulatory Reality, and the Validation Crisis Behind the Hype"
+C0202,P113,,,,10.1371/journal.pone.0293310,Questionable research practices in competitive grant funding: A survey
+C0424,P114,,,,,Towards trajectory-unsupervised physics-informed neural solvers for molecular dynamics
+C0427,P115,,,,,MRes-PIFM: Physics-Informed Flow Matching for Multi-Resolution Molecular Backmapping
+C0428,P116,,,,,Physics-Informed Neural Quantum Control for Rovibrational Photoassociation in a Morse Molecular System
+C0430,P117,,,,,Learning When to Listen: Physics-Informed Synchronization in Molecular Channels
+C0585,P118,,,,,Medical Reasoning in the Era of LLMs: A Systematic Review of Enhancement Techniques and Applications
+C0282,P119,,,,,A likelihood-based sensitivity analysis for addressing publication bias in meta-analysis of diagnostic studies using exact likelihood
+C0393,P120,,,,10.1016/j.compbiomed.2026.111832,"Integrating experimental biology, computational methods, and artificial intelligence in anticancer drug discovery: Bridging the translational gap"
+C0179,P121,,,,10.1002/1873-3468.14143,The raw truth about paper mills
+C0152,P122,,,,10.36850/jrn.2023.e44,"Quantifying, and correcting for, the impact of questionable research practices on false discovery rates in psychological science"
+C0383,P123,,,,10.1002/chem.71733,Trends and Future Directions in Organic Chemistry for Drug Discovery
+C0045,P124,,,,10.64898/2026.11.03.763980,RAPTORGraph: graph-based pathway modeling for causal discovery in single-cell perturbations
+C0116,P125,,,,10.3389/fgene.2026.1982712,"AI and computational methods for reconstructing cell-state-specific gene regulatory networks from single-cell transcriptome and chromatin accessibility data in cancer: methods, applications, and perspectives"
+C0186,P126,,,,10.1177/01655515261512321,"Fake peer review in the global research system: Trends, characteristics, and retraction dynamics"
+C0364,P127,,,,10.1038/s44386-026-00078-x,TechBio 3.0 closes the drug discovery loop with multimodal AI and generative chemistry
+C0171,P128,,,,10.21203/rs.3.rs-2210688/v1,A step forward in introducing registered reports to the vision science community
+C0280,P129,,,,,"Online Engagement with Retracted Articles: Who, When, and How?"
+C0161,P130,,,,10.1016/j.rmal.2023.100064,"On the frequency, prevalence, and perceived severity of questionable research practices"
+C0571,P131,,,,10.7171/001c.167764,Embedding FAIR Data Practices in Shared Core Resource Facilities
+C0598,P132,,,,,Open-Source Agentic Hybrid RAG Framework for Scientific Literature Review
+C0313,P133,,,,10.1201/9781003399346-15,Future Labs – Generative Approaches in Self-Driving Labs
+C0273,P134,,,,10.1073/pnas.2119086119,Dynamics of Cross-Platform Attention to Retracted Papers
+C0183,P135,,,,10.1016/j.heliyon.2024.e38620,Retracted articles in scientific literature: A bibliometric analysis from 2003 to 2022 using the Web of Science
+C0178,P136,,,,10.1007/s00210-023-02850-6,Metadata analysis of retracted fake papers in Naunyn-Schmiedeberg’s Archives of Pharmacology
+C0283,P137,,,,10.1002/asi.70028,Can social media provide early warning of retraction? Evidence from critical tweets identified by human annotation and large language models
+C0350,P138,,,,10.48550/arxiv.2410.05289,MARS: A neurosymbolic approach for interpretable drug discovery
+C0223,P139,,,,10.1002/acr.80005,"Retractions in Rheumatology: Trends, Causes, and Implications for Research Integrity"
+C0199,P140,,,,10.2478/fco-2022-0001,Tumor Biology's struggle to survive: A tough lesson for cancer and oncology research journals
+C0067,P141,,,,10.64898/2026.11.12.766125,Graph-guided flow matching enables biologically informed prediction at single-cell resolution
+C0103,P142,,,,10.12659/msm.953607,Molecular Determinants of Treatment Resistance in Cervical Cancer: A Systematic Review and Integrative Bioinformatic Analysis of Publicly Available Datasets
+C0115,P143,,,,10.3390/ijms27125629,Comparative Analysis of Serum and Tissue miRNA Expression Profiles and Regulatory Pathways in Early-Stage Ovarian Cancer Using Public Databases
+C0376,P144,,,,10.3390/ijms27198489,Artificial Intelligence as a Catalyst for Novel Therapeutic Opportunities in Precision Oncology
+C0484,P145,,,,10.1093/jamia/ocaf050,High-performance automated abstract screening with large language model ensembles
+C0080,P146,,,,10.1016/j.compbiolchem.2026.109444,"AI-driven drug repurposing: Methods, platforms, and translational applications"
+C0357,P147,,,,10.1515/cdbme-2026-0172,Noise Conditioned Bayesian Optimization Strategy Selection for Self-Driving Labs
+C0440,P148,,,,,A systematic comparison of hard- and soft-constrained physics-informed molecular machine learning with the Clapeyron equation
+C0120,P149,,,,,Data-centric challenges with the application and adoption of artificial intelligence for drug discovery
+C0130,P150,,,,,Leak Proof PDBBind: A Reorganized Dataset of Protein-Ligand Complexes for More Generalizable Binding Affinity Prediction
+C0165,P151,,,,10.1007/s11948-021-00351-4,Questionable Research Practices and Misconduct Among Norwegian Researchers
+C0046,P152,,,,10.1016/j.csbj.2023.05.009,Topological data analysis of protein structure and inter/intra-molecular interaction changes attributable to amino acid mutations
+C0399,P153,,,,10.1021/acs.jcim.6c03101,MAPLE-Drug: Model-Agnostic Physics-Informed Active Learning Framework for Drug Discovery
+C0541,P154,,,,10.1093/dmfr/twag074,"Seeing the Gaps: Heatmaps, Metrics, and the Hidden Failures of Explainable AI in Dentomaxillofacial Radiology - A Systematic Review"
+C0121,P155,,,,,Non-Canonical Crosslinks Confound Evolutionary Protein Structure Models
+C0200,P156,,,,,Encouraging Registered Reports: Metascience and tool development
+C0056,P157,,,,10.2147/dddt.s655569,Artificial Intelligence in Drug Discovery and Virtual Screening: A Critical Review of the Evolution from Classical Computer-Aided Drug Design to Deep Learning
+C0147,P158,,,,10.1007/s00210-025-04275-9,Fake publications in biomedical science: red-flagging method indicates mass production
+C0149,P159,,,,10.1002/bimj.202200091,Pitfalls and potentials in simulation studies: Questionable research practices in comparative simulation studies allow for spurious claims of superiority of any method
+C0416,P160,,,,10.1093/bib/bbag110,"Large language model agents for biological intelligence across genomics, proteomics, spatial biology, and biomedicine"
+C0462,P161,,,,10.47852/bonviewjdsis52024868,Experts' cognition-driven safe noisy labels learning for precise segmentation of residual tumor in breast cancer
+C0491,P162,,,,10.36713/epra26155,A SYSTEMATIC REVIEW OF OPTIMIZED RETRIEVAL-AUGMENTED GENERATION FRAMEWORKS FOR REDUCING HALLUCINATIONS IN LARGE LANGUAGE MODELS
+C0073,P163,,,,10.1007/s12539-026-00842-7,A Bimodal Graph Neural Network with Transfer Learning and Contrastive Learning for Protein-Protein Interaction Site Prediction
+C0339,P164,,,,,Recent Advances in Artificial Intelligence for Drug Discovery and Development
+C0373,P165,,,,10.3389/fimmu.2026.1954008,Network biology to artificial intelligence: building the next generation of predictive drug discovery
+C0390,P166,,,,10.1002/adhm.71906,Artificial Cells and Biomimetic Cells: Intelligent Systems Driving a Paradigm Shift in Drug Discovery and Delivery
+C0392,P167,,,,10.1002/exp2.70228,Autonomous Nanomedicine: Closing the Biological Validation Gap
+C0394,P168,,,,10.1007/s10822-026-00946-8,"Chemical language models for early-stage drug discovery: applications, pitfalls, and future directions"
+C0395,P169,,,,10.64898/2026.09.13.751209,Pep-PU-GAN: Positive-Unlabeled Adversarial Learning for Peptide Function Prediction
+C0401,P170,,,,10.1186/s11671-026-05192-3,Digital twins and autonomous platforms for nanomaterials synthesis and discovery
+C0460,P171,,,,,ARES OS 2.0: An Orchestration Software Suite for Autonomous Experimentation Systems and Self-Driving Labs
+C0288,P172,,,,,BMDetect: A Multimodal Deep Learning Framework for Comprehensive Biomedical Misconduct Detection
+C0344,P173,,,,10.25781/kaust-lt8ak,Harmonic Integration and Fusion: Enhancing Multimodal Learning and Data Quality in Biomedical AI
+C0076,P174,,,,10.3390/cimb48050532,"AI and Machine Learning for Proteomics-Driven Drug Discovery: Methods, Tools, and Best Practices"
+C0211,P175,,,,10.1186/s41073-026-00214-1,"Scientific misconduct, questionable research practices, and research climate: empirical approaches to integrity problems"
+C0295,P176,,,,,"When AI Meets Science: Research Diversity, Interdisciplinarity, Visibility, and Retractions across Disciplines in a Global Surge"
+C0303,P177,,,,,Cultural Differences and Perverse Incentives in Science Create a Bad Mix: Exploring Country-Level Publication Bias in Select ACM Conferences
+C0305,P178,,,,10.1080/17460441.2021.1910673,Knowledge graphs and their applications in drug discovery
+C0145,P179,,,,10.1177/25152459251348431,Bestiary of Questionable Research Practices in Psychology
+C0284,P180,,,,10.1080/08989621.2026.2733727,Opening Pandora's box: Paper mills in conference proceedings
+C0548,P181,,,,10.1186/s12958-026-01628-8,"Artificial intelligence and research integrity in reproductive medicine: reproducibility, transparency, accountability, and responsible translation"
+C0118,P182,,,,10.1371/journal.pone.0354805,Virtual screening of Kocuria oceani AT-1 metabolites as potential maize growth regulators under drought conditions using molecular docking and dynamics simulation
+C0539,P183,,,,10.3389/fsysb.2026.1975987,Explainable artificial intelligence in Pap smear and cervical cytology image analysis for cervical cancer screening: a systematic review
+C0606,P184,,,,,Evaluating and Guarding Citation Faithfulness in Agentic Scientific Synthesis
+C0603,P185,,,,,Title detection: a novel approach to automatically finding retractions and other editorial notices in the scholarly literature
+C0192,P186,,,,10.1214/23-sts904,Replication Success Under Questionable Research Practices—a Simulation Study
+C0239,P187,,,,10.1261/rna.081131.126,Verification of human nucleotide sequence reagents and cell line identities in original circRNA articles published in high impact factor journals
+C0096,P188,,,,10.1371/journal.pcbi.1014963,TopoPPI: A geometry-aware platform for visualization and low-distortion mapping of protein-protein interaction interfaces
+C0164,P189,,,,10.62940/als.v13i0.4256,Correction: Understanding the Role of Genetics in Tumour and Cancer Biology
+C0408,P190,,,,10.1021/acs.jcim.6c02793,Artificial Intelligence for Generating Drug-like Molecules: A Taxonomy of Methods and Evaluation Strategies

@@ -1,0 +1,6 @@
+id,source,query,hits
+1,Europe PMC,"TITLE_ABS:(Epistylis) AND TITLE_ABS:(""microexons"" OR ""mini-exons"" OR ""tiny exons"")",0
+22,Europe PMC,"TITLE_ABS:(GPR139) AND TITLE_ABS:(shark OR sharks OR elasmobranch)",0
+25,Europe PMC,"TITLE_ABS:(""LINC03112"") AND TITLE_ABS:(peptide OR translation OR microprotein)",0
+108,Europe PMC,"TITLE_ABS:(""Lake phages"") AND TITLE_ABS:(""protein coding"" OR ""coding function"")",0
+122,Europe PMC,"""GCA_044327215.1"" AND (""mislabeled"" OR ""misidentified"" OR ""Corallimorpharia"")",0

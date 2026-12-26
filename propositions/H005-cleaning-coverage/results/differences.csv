@@ -1,0 +1,17 @@
+readout,scope,curation,cell,metric,paper,saved
+IC50,default,min,9,mcc5,0.50,0.48
+IC50,default,min,9,mcc6,0.57,0.54
+IC50,default,min,9,mcc7,0.56,0.54
+IC50,default,max,14,mcc5,0.83,0.72
+IC50,default,max,14,mcc6,0.87,0.80
+IC50,default,max,14,mcc7,0.91,0.86
+Ki,large,max,28,assay_pairs,290,750
+Ki,large,max,28,points,2574,9650
+Ki,large,max,28,r2,-0.10,0.21
+Ki,large,max,28,tau,0.32,0.46
+Ki,large,max,28,mae,0.47,0.46
+Ki,large,max,28,gt03,0.67,0.64
+Ki,large,max,28,gt10,0.32,0.27
+Ki,large,max,28,mcc5,0.16,0.48
+Ki,large,max,28,mcc6,0.28,0.52
+Ki,large,max,28,mcc7,0.23,0.46

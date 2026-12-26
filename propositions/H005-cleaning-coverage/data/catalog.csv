@@ -1,0 +1,17 @@
+readout,entries_per_object,entries_ge500,objects
+IC50,1,0,2
+IC50,1,1,15
+IC50,2,0,5
+IC50,2,1,13
+IC50,3,2,2
+IC50,4,1,2
+Ki,1,0,1
+Ki,1,1,11
+Ki,2,0,2
+Ki,2,1,2
+Ki,3,1,5
+Ki,3,3,1
+Ki,4,0,1
+Ki,4,2,1
+Ki,5,1,1
+Ki,6,2,1
