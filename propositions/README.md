@@ -24,6 +24,7 @@
 | [H016](H016-audit-budget/README.md) | 只能复核 1%，查错最多的策略也能挽回最多预测损失吗？ | PRISM 均匀错链时，距离优先平均查出 76.04 条，分歧优先查出 33.58 条，后者挽回的 MSE 为前者的 5.33 倍 | [复核对照](H016-audit-budget/results/audit.png) · [误改代价](H016-audit-budget/results/misrepair.png) · [汇总表](H016-audit-budget/results/summary.csv) |
 | [H017](H017-feedback-loop/README.md) | 模型参与十轮复核，库内误差会越来越低，错链却越来越多吗？ | 听从概率 50% 的主情景下，连续八步库内误差下降、错链率上升、留出板旧值重建误差上升。末轮重建略差于冻结组，仍略好于起点 | [逐轮变化](H017-feedback-loop/results/rounds.png) · [听从概率](H017-feedback-loop/results/rates.png) · [对照表](H017-feedback-loop/results/feedback.csv) |
 | [H018](H018-monitoring/README.md) | 留多少原始记录，才能及时发现错链增加？ | 十轮主情景中，以 90% 检出和至多 5% 误报为要求，全库留档、高分歧留档和逐轮抽查最低已测预算依次为 5%、1%、0.5% | [累计检出](H018-monitoring/results/timing.png) · [预测警报](H018-monitoring/results/proxy.png) · [预算对照](H018-monitoring/results/budgets.csv) |
+| [H019](H019-review-dependence/README.md) | 审核者同样准确、同样常达成一致，多数票能否产生相反后果？ | 可以。同一匿名票簿和个人误放、误拒次数，能对应净减少 3,611 次或净增加 1,455 次错链的两种真值分配 | [错型图](H019-review-dependence/results/overlap.png) · [逐票型反例](H019-review-dependence/results/matched.csv) · [读数回放](H019-review-dependence/results/decisions.png) |
 
 ## 增加一个命题
 
@@ -34,7 +35,7 @@
 
 ## 复查已完成的分析
 
-在仓库根目录运行以下命令。以下十三项命题可从仓库小表用 Python 标准库离线复算。各目录另列原文或原始工作簿核查步骤。[全项目审计](../docs/audit/README.md)另列跨表、版本及引文核查。
+在仓库根目录运行以下命令。以下十四项命题可从仓库小表用 Python 标准库离线复算。各目录另列原文或原始工作簿核查步骤。[全项目审计](../docs/audit/README.md)另列跨表、版本及引文核查。
 
 ```powershell
 python -X utf8 propositions/H001-retracted-comparisons/analyze.py --check
@@ -65,4 +66,5 @@ python -X utf8 propositions/H015-error-structure/analyze.py --check
 python -X utf8 propositions/H016-audit-budget/analyze.py --check
 python -X utf8 propositions/H017-feedback-loop/analyze.py --check
 python -X utf8 propositions/H018-monitoring/analyze.py --check
+python -X utf8 propositions/H019-review-dependence/analyze.py --check
 ```

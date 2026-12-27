@@ -6,6 +6,8 @@
 
 ## 可直接检验的研究命题
 
+[H019 · 审核者同样准确、同样常达成一致，多数票能否产生相反后果？](propositions/H019-review-dependence/README.md) 即使每张票和每个人的误拒、误放次数都相同，两种可能的真值分配也能让多数票分别减少 3,611 次、增加 1,455 次错链。另用 PRISM 历史读数[重放三张规则票](propositions/H019-review-dependence/results/decisions.png)，比较查分歧与同额随机查源。
+
 [H018 · 留多少原始记录，才能及时发现错链增加？](propositions/H018-monitoring/README.md) 在十轮复核的主模拟中，独立核验预算上限同为工作库的 1%。随机留档的十轮检出率为 22.62%，从实际复核名单抽查为 99.997%。另测[多快能报出](propositions/H018-monitoring/results/timing.png)和[按预测误差报警会误拦多少正确修改](propositions/H018-monitoring/results/proxy.png)。
 
 [H017 · 模型参与清洗，为什么越改越准，错链却越来越多？](propositions/H017-feedback-loop/README.md) 在 PRISM 历史读数上模拟十轮复核。分歧优先、复核者有一半概率听从模型时，当前库的拟合误差下降 31.06%，错链率从 10.00% 升到 13.71%。留出板上的旧值重建误差连续八轮回升，末轮仍略低于起点。[逐轮图](propositions/H017-feedback-loop/results/rounds.png)与[听从概率对照](propositions/H017-feedback-loop/results/rates.png)属于单独的探索性分析。
@@ -83,7 +85,7 @@ AI4Bio-Noise/
 
 复核当前快照时，先在仓库根目录运行 `python -B -X utf8 scripts/audit_project.py --check`。此命令不联网、不改表。下方的检索及抽取命令用于新一轮工作，会写入数据目录。
 
-> 核心检索、元数据核验和命题小表复算只用 Python 标准库。绘图需要 `matplotlib`，本地 PDF 核查需要 PyMuPDF，H014 至 H018 的原件复算需要 NumPy。
+> 核心检索、元数据核验和命题小表复算只用 Python 标准库。绘图需要 `matplotlib`，本地 PDF 核查需要 PyMuPDF，H014 至 H019 的原件复算需要 NumPy。
 
 ```powershell
 # 1. 试跑检索配置检查（不发网络请求）
