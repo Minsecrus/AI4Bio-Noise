@@ -4,7 +4,15 @@
 **课程定位**：中国科学技术大学本科生《“科学与社会”研讨课》结题研究项目（直接面向 2027 年春季终稿与答辩）  
 **检索与状态封库日**：`2027-03-31`
 
-## 可直接检验的研究命题
+## [研究母题与六个核心问题](docs/RESEARCH_QUESTIONS.md)
+
+**AI 在生物学领域面临的困难，究竟有多少来自生物世界本身的复杂性，又有多少来自人类认识、测量、记录和传播生物学知识的方式？**
+
+从这个母题出发，我们追问 AI 能否突破既有知识的局限，把过去被视为噪声的变异识别为可验证的生物学规律。
+
+[六问原文与进度](docs/RESEARCH_QUESTIONS.md#六问与进度) · [接下来先做什么](docs/RESEARCH_QUESTIONS.md#接下来先做什么) · [研究命题索引](propositions/README.md) · [结题报告提纲](docs/REPORT_OUTLINE.md)
+
+## 单项研究与辅助成果
 
 **[修改清单审核工具](link_audit/README.md)**　把拟写入的 ID 修改交给工具抽样，用[离线核验页](link_audit/reviewer.html)独立查源，得到新增、纠正、净增区间和逐条建议。Windows 可双击 [demo.cmd](link_audit/demo.cmd)，也可在仓库根目录运行 `python -X utf8 -m link_audit demo --open`。
 
@@ -48,6 +56,7 @@ AI4Bio-Noise/
 │   ├── queries.json                  # 4 组固定检索式与检索参数（含 OpenAlex include_pulled 开关）
 │   └── taxonomy.json                 # 受控枚举词表（Q1 三层归因、6×6 矩阵坐标、证据与口径标签）
 ├── docs/
+│   ├── RESEARCH_QUESTIONS.md         # 母题、六问、已有证据与下一步工作
 │   ├── SOP.md                        # 检索、初筛、确定性核验、9 栏抽取与质控操作规程
 │   ├── REPORT_OUTLINE.md             # 升级版结题报告蓝图（三层归因 + 原创五步实证 + 5 张核心图）
 │   ├── RESEARCH_MEMO.md              # 12 月 25 日研究备忘录
