@@ -14,7 +14,9 @@ Requires `matplotlib` for rendering (`pip install -r requirements.txt`).
 from __future__ import annotations
 
 import argparse
+import runpy
 from pathlib import Path
+from statistics import median
 from typing import Any
 
 from common import CONFIG_DIR, DATA_DIR, PROJECT_ROOT, load_json
@@ -196,24 +198,53 @@ def plot_fig3_6x6_matrix(
     plt.close(fig)
 
 
-def plot_fig4_policy_gaps(out_path: Path) -> None:
+def retraction_data() -> dict[str, Any]:
+    """Reuse the published offline analyses. Keep each panel's denominator separate."""
+    prop = PROJECT_ROOT / "propositions"
+    h4 = runpy.run_path(str(prop / "H004-publisher-mix/analyze.py"))
+    strata = h4["load"]()
+    reasons = [h4["compare"](strata, "raw", omit) for omit in (None, "Hindawi")]
+
+    h2 = runpy.run_path(str(prop / "H002-citation-retention/analyze.py"))
+    _, controls, _, pairs, *_, citers = h2["compute"]()
+    keep = [(a, c) for a, c in pairs if (a["journal"], a["retracted"]) != (h2["JAIHC"], "2022")]
+    gaps = []
+    for sample in (pairs, keep):
+        delta = [h2["retention"](a) - h2["retention"](c) for a, c in sample]
+        gaps.append((len(delta), *h2["interval"](delta)))
+    pubmed = []
+    for side in (0, 1):
+        group = [p[side] for p in pairs if p[side]["doi"] in controls]
+        shares = h2["citer_shares"](group, controls, citers, "pubmed", "citers")
+        cases, own, diff = zip(*shares)
+        pubmed.append((len(shares), median(cases), median(own), *h2["interval"](diff)))
+
+    context = load_json(DATA_DIR / "processed" / "citation_context_qualitative.json")
+    counts = context["human_verified_audit"]
+    if counts["audited_n"] != len(context["records"]):
+        raise ValueError("引文语境样本数与分类汇总不符")
+    return dict(reasons=reasons, gaps=gaps, pubmed=pubmed, counts=counts, last=h2["LAST"])
+
+
+def plot_fig4_policy_gaps(data: dict[str, Any], out_path: Path) -> None:
     plt, FancyBboxPatch = _configure_matplotlib()
+    n, case, control, *_ = data["pubmed"][0]
 
     rows = [
         (
-            "信息论边界\n未观测阴性空间不可识别\n(Bekker 2020; ProDTI F1=0)",
-            "注册报告（96%→44%阳性率）\n资助合同强制公开阴性结果\n(如Anthropic 6个月公开条款)",
-            "NIH 2024仅管AAM文本且删衍生授权\n缺阴性公共底座；跨企联邦仅联盟内享",
+            "未发表的阴性结果\n单凭已发表的阳性率\n无法推算有多少阴性研究未公开",
+            "在结果揭晓前评审研究设计\n资助方要求报告预先登记的结局\n保留阴性和未完成的研究记录",
+            "Scheel 等（2021）心理学样本\n首个假设获支持的比例\n常规报告 146/152    注册报告 31/71",
         ),
         (
-            "统计不可区分边界\n同分布造假与隐变量缺口\n(Landrum 弃99%仍留噪声)",
-            "仪器直传原始文件（非手工Excel）\nFAIR / OMERO 最小元数据\n按GxP全程可追溯文档化",
-            "FDA-EMA 2026原则仍起自GxP且非强制\n常规湿实验无原库；Tahoe 125TB FASTQ锁IP",
+            "清洗后的一致性\n总体差异缩小也可能来自样本变化\n缺少逐对象计数就难以区分",
+            "给同一对象保留稳定编号\n记录每次清洗排除的对象和原因\n同时报告保留量与一致性",
+            "H005 默认 IC50 比较\n严格清洗后保留 340 / 38,022 个测量点\n无法据此计算保留下来的对象比例",
         ),
         (
-            "激励博弈与跨界验证缺口\n去图像化变异与PubMed外溢\n(NSFC 84.4%被撤基金在生医)",
-            "跨CS/生医出版商DOI强检联防\n破除唯数量指标与事后联合惩戒\n外接湿实验闭环真值校验",
-            "FDA 2025草案明文排除上游药物发现\n国内22部门/科技部108号偏事后撤稿触发\n88%生物AI撤稿施引逃出PubMed警示网",
+            "跨学科引用与撤稿提示\n施引文献是否被 PubMed 收录\n无法说明作者是否看到撤稿提示",
+            "建议期刊跨学科核查 DOI 状态\n在引文所在位置标明撤稿\n抽查正文如何使用已撤稿的结论",
+            f"H002 生物医学 AI 组（{n} 篇）\n施引文献 PubMed 收录比例的中位数\n撤稿组 {case:.1%}    同刊未撤稿对照 {control:.1%}",
         ),
     ]
 
@@ -222,7 +253,7 @@ def plot_fig4_policy_gaps(out_path: Path) -> None:
     ax.set_ylim(0, 4.35)
     ax.axis("off")
 
-    headers = ["算法硬边界（存量数据无解）", "对应制度与基建改革杠杆", "一手政策与实证暴露的覆盖缺口"]
+    headers = ["现有数据的局限", "改进建议", "证据与样本范围"]
     xs = [0.15, 3.52, 6.90]
     colors = ["#FEE2E2", "#DBEAFE", "#FEF3C7"]
     edges = ["#DC2626", "#2563EB", "#D97706"]
@@ -241,155 +272,93 @@ def plot_fig4_policy_gaps(out_path: Path) -> None:
             ax.add_patch(box)
             ax.text(
                 xs[c_idx] + 1.48, y + 0.49, text,
-                ha="center", va="center", fontsize=8.1, color="#0F172A",
+                ha="center", va="center", fontsize=9.2, linespacing=1.5, color="#0F172A",
             )
         ax.annotate("", xy=(3.48, y + 0.49), xytext=(3.14, y + 0.49), arrowprops={"arrowstyle": "->", "lw": 1.5})
         ax.annotate("", xy=(6.86, y + 0.49), xytext=(6.51, y + 0.49), arrowprops={"arrowstyle": "->", "lw": 1.5})
 
-    ax.set_title("Q4 三条算法硬边界 → 制度改革杠杆 → 中欧美一手政策与实证覆盖缺口映射", fontsize=11.8, pad=8)
+    ax.set_title("Q4　数据能回答什么，哪些问题还需补充证据？", fontsize=11.8, pad=8)
     fig.tight_layout()
     fig.savefig(out_path, dpi=300)
     plt.close(fig)
 
 
-def plot_fig5_empirical_anatomy(
-    v2_path: Path, v3_path: Path, mech_path: Path, out_path: Path
-) -> None:
-    if not (v2_path.exists() and v3_path.exists() and mech_path.exists()):
-        print("[SKIP] Missing empirical audit JSONs for fig5; skipping.")
-        return
-
+def plot_fig5_empirical_anatomy(data: dict[str, Any], out_path: Path) -> None:
     plt, _ = _configure_matplotlib()
-    v2 = load_json(v2_path)
-    v3 = load_json(v3_path)
-    mech = load_json(mech_path)
+    fig, panels = plt.subplots(2, 2, figsize=(13.4, 8.6))
+    fig.subplots_adjust(left=0.12, bottom=0.14, right=0.962, top=0.83, wspace=0.47, hspace=0.95)
+    dark, muted, blue, green = "#142D42", "#48647A", "#215C9C", "#007968"
 
-    fig, axes = plt.subplots(1, 3, figsize=(16.5, 5.4))
+    def panel(ax, label, title, note):
+        ax.text(0, 1.17, label + "   " + title, transform=ax.transAxes,
+                fontsize=12, weight="bold", color=dark)
+        ax.text(0, 1.045, note, transform=ax.transAxes, fontsize=9, color=muted)
+        ax.spines[:].set_visible(False)
+        ax.set_axisbelow(True)
+        ax.grid(axis="x", color="#E2E8F0")
+        ax.tick_params(length=0, labelsize=9, pad=6, colors=dark)
 
-    # --- Panel A: Pollution Mutation (Reason Signature Inversion) ---
-    ax = axes[0]
-    ca_r = v2["subfields"]["cancer_preclinical"]["clean_reasons_pct"]
-    ai_r = v3["ai_domain_purity_all_years"]["ai_core_bio_no_iot"]["reasons_pct"]
-    bls_r = v3["ai_domain_purity_all_years"]["ai_bls_molecular_only"]["reasons_pct"]
+    def grouped(ax, rows, groups, legend, xmax):
+        for offset, col, color, name in ((0.17, 0, blue, legend[0]), (-0.17, 1, green, legend[1])):
+            values = [100 * r[col] for r in rows]
+            bars = ax.barh([1 + offset, offset], values, 0.27, color=color, label=name)
+            ax.bar_label(bars, fmt="%.1f%%", padding=5, fontsize=9.5, color=dark)
+        ax.set_yticks([1, 0], groups)
+        ax.set_xlim(0, xmax * 1.18)
+        ax.set_xticks([xmax * i / 5 for i in range(6)], [f"{xmax*i/5:.0f}%" for i in range(6)])
+        ax.legend(frameon=False, ncol=2, loc="upper left", bbox_to_anchor=(0, -0.13),
+                  borderaxespad=0, fontsize=9)
 
-    cats = [
-        ("image_issue", "图像异常"),
-        ("referencing_issue", "引用异常"),
-        ("paper_mill", "论文工厂"),
-        ("computer_generated", "机生文本"),
-        ("fake_peer_review", "虚假审稿"),
-    ]
-    x = list(range(len(cats)))
-    w = 0.26
-    vals_ca = [ca_r.get(k, 0.0) for k, _ in cats]
-    vals_ai = [ai_r.get(k, 0.0) for k, _ in cats]
-    vals_bls = [bls_r.get(k, 0.0) for k, _ in cats]
+    ax = panels[0, 0]
+    panel(ax, "A", "论文工厂标签的比例随出版商范围改变", "H004   全期撤稿记录按标题分组，两组有交集")
+    grouped(ax, data["reasons"], ["全部出版商", "排除 Hindawi\n按出版商字段"], ["生物医学 AI", "肿瘤"], 50)
+    for y, (_, _, sizes) in zip([1, 0], data["reasons"]):
+        ax.text(0, y - 0.46, sizes.replace(" vs ", "    对    "),
+                fontsize=8, color=muted, va="center")
+    ax.set_ylim(-0.57, 1.4)
 
-    b1 = ax.bar([i - w for i in x], vals_ca, width=w, label="肿瘤标题组 (n=7,502)", color="#64748B")
-    b2 = ax.bar(x, vals_ai, width=w, label="核心生物AI (n=872)", color="#DC2626")
-    b3 = ax.bar([i + w for i in x], vals_bls, width=w, label="BLS-AI 子组 (n=163)", color="#D97706")
+    ax = panels[0, 1]
+    panel(ax, "B", "配对后的引用留存比差距", f"H002   AI 减肿瘤，按配对取中位数及 95% 重抽样区间，算至 {data['last']} 年")
+    n, k = (r[0] for r in data["gaps"])
+    ax.axvline(0, lw=1.2, color=muted, ls="--")
+    for y, (_, mid, low, high) in zip([1, 0], data["gaps"]):
+        ax.errorbar(mid, y, xerr=[[mid - low], [high - mid]], fmt="o", ms=8, color=blue,
+                    elinewidth=2.3, capsize=5)
+        ax.text(mid, y + 0.22, f"{mid:+.2f} （{low:+.2f} 至 {high:+.2f}）",
+                color=dark, ha="center", fontsize=10)
+    ax.set_yticks([1, 0], [f"全部 {n} 对", f"剔除集中撤稿组\n余 {k} 对"])
+    ax.set_ylim(-0.5, 1.6)
+    ax.set_xlim(-0.16, 0.43)
+    ax.text(0, -0.25, f"事后剔除同刊 2022 年的 {n-k} 对，保持其余配对不变。", transform=ax.transAxes,
+            fontsize=9, color=muted)
 
-    for bars in (b1, b2, b3):
-        for bar in bars:
-            h = bar.get_height()
-            ax.text(bar.get_x() + bar.get_width() / 2, h + 1.0, f"{h:.1f}%", ha="center", va="bottom", fontsize=7.2)
+    ax = panels[1, 0]
+    panel(ax, "C", "AI 组的施引文献较少被 PubMed 收录",
+          "H002   每篇被引论文先算施引文献的收录比例，再取中位数")
+    ai, cancer = data["pubmed"]
+    grouped(ax, [r[1:3] for r in (ai, cancer)], [f"生物医学 AI\n{ai[0]} 篇", f"肿瘤\n{cancer[0]} 篇"],
+            ["撤稿论文", "同刊未撤稿对照"], 100)
+    ax.text(0, -0.38, f"AI 组逐篇与自身对照相比，中位差 {100*ai[3]:+.1f} 个百分点"
+            f"（{100*ai[4]:+.1f} 至 {100*ai[5]:+.1f}）。", transform=ax.transAxes, fontsize=9, color=muted)
 
-    ax.set_xticks(x)
-    ax.set_xticklabels([lbl for _, lbl in cats], fontsize=9)
-    ax.set_ylabel("占同组撤稿记录的比例（%）")
-    ax.set_ylim(0, 68)
-    ax.set_title("A. 撤稿原因标签占比（分组有重叠）", fontsize=10.5, fontweight="bold")
-    ax.legend(frameon=False, fontsize=8, loc="upper right")
-    ax.spines["top"].set_visible(False)
-    ax.spines["right"].set_visible(False)
-
-    # Panel B uses the original snapshot. The last year was incomplete.
-    ax = axes[1]
-    nh = v3["hindawi_vs_non_hindawi_lag2plus"]
-    bls_d = v3["ai_bls_vs_hsc_lag2plus"]["ai_bls_life_science"]
-    groups_b = [
-        (f"{label}\n{d['n_matched']} / {d['ge5_n']}", d["pooled_decay_ratio"], d["median_ratio_ge5"])
-        for label, d in [
-            ("肿瘤组\n非 Hindawi", nh["cancer_preclinical"]["non_hindawi"]),
-            ("临床药学组\n非 Hindawi", nh["drug_pharma_clinical"]["non_hindawi"]),
-            ("生物 AI 组\n非 Hindawi", nh["ai_core_bio"]["non_hindawi"]),
-            ("BLS-AI\n全部出版商", bls_d),
-        ]
-    ]
-    xb = list(range(len(groups_b)))
-    wb = 0.34
-    pooled_vals = [g[1] for g in groups_b]
-    med_vals = [g[2] for g in groups_b]
-
-    bp1 = ax.bar([i - wb / 2 for i in xb], pooled_vals, width=wb, label="总体年均引用留存比 (post/pre)", color="#2563EB")
-    bp2 = ax.bar([i + wb / 2 for i in xb], med_vals, width=wb, label="单篇中位留存比 (pre≥5)", color="#0F766E")
-    for bars in (bp1, bp2):
-        for bar in bars:
-            h = bar.get_height()
-            ax.text(bar.get_x() + bar.get_width() / 2, h + 0.015, f"{h:.2f}", ha="center", va="bottom", fontsize=8)
-
-    ax.set_xticks(xb)
-    ax.set_xticklabels([g[0] for g in groups_b], fontsize=8.5)
-    ax.set_ylabel("撤稿后与撤稿前年均引用量之比")
-    ax.set_ylim(0, max(0.78, 1.3 * max(pooled_vals + med_vals)))
-    ax.set_title("B. 引用留存比（未配对，最后一年未满）", fontsize=10.5, fontweight="bold")
-    ax.set_xlabel("样本数依次为全部匹配篇数 / 撤稿前至少 5 引的篇数", fontsize=8)
-    ax.legend(frameon=False, fontsize=8, loc="upper left")
-    ax.spines["top"].set_visible(False)
-    ax.spines["right"].set_visible(False)
-
-    # --- Panel C: Post-Retraction Citing Mechanism (1,981 Citers) ---
-    ax = axes[2]
-    g_ai_nh = mech["groups"]["ai_core_bio_non_hindawi"]
-    g_ai_h = mech["groups"]["ai_core_bio_hindawi"]
-    g_ca = mech["groups"]["cancer_wetlab_non_hindawi_control"]
-
-    def _conf_book_pct(g: dict[str, Any]) -> float:
-        tot = g["total_post_retraction_citers_analyzed"] or 1
-        st = dict(g["source_types"])
-        return round((st.get("conference", 0) + st.get("book series", 0)) / tot * 100, 1)
-
-    metrics_c = ["CS/工程/数学\n限已知领域", "PubMed 收录\n施引占比", "会议与丛书\n施引占比", "施引论文\n已撤稿占比"]
-    v_ca_c = [
-        g_ca["field_bucket_pct_of_known"]["CS_Eng_Math"],
-        g_ca["citer_pubmed_indexed_pct"],
-        _conf_book_pct(g_ca),
-        g_ca["citer_themselves_retracted_pct"],
-    ]
-    v_ainh_c = [
-        g_ai_nh["field_bucket_pct_of_known"]["CS_Eng_Math"],
-        g_ai_nh["citer_pubmed_indexed_pct"],
-        _conf_book_pct(g_ai_nh),
-        g_ai_nh["citer_themselves_retracted_pct"],
-    ]
-    v_aih_c = [
-        g_ai_h["field_bucket_pct_of_known"]["CS_Eng_Math"],
-        g_ai_h["citer_pubmed_indexed_pct"],
-        _conf_book_pct(g_ai_h),
-        g_ai_h["citer_themselves_retracted_pct"],
-    ]
-
-    xc = list(range(len(metrics_c)))
-    wc = 0.26
-    bc1 = ax.bar([i - wc for i in xc], v_ca_c, width=wc, label="肿瘤组 非Hindawi (620施引)", color="#64748B")
-    bc2 = ax.bar(xc, v_ainh_c, width=wc, label="生物AI 非Hindawi (691施引)", color="#DC2626")
-    bc3 = ax.bar([i + wc for i in xc], v_aih_c, width=wc, label="生物AI Hindawi (670施引)", color="#F59E0B")
-    for bars in (bc1, bc2, bc3):
-        for bar in bars:
-            h = bar.get_height()
-            ax.text(bar.get_x() + bar.get_width() / 2, h + 1.2, f"{h:.1f}%", ha="center", va="bottom", fontsize=7.2)
-
-    ax.set_xticks(xc)
-    ax.set_xticklabels(metrics_c, fontsize=8.5)
-    ax.set_ylabel("占撤稿后施引关系的比例（%）")
-    ax.set_ylim(0, 96)
-    ax.set_title("C. 施引关系分布（未跨目标去重）", fontsize=10.5, fontweight="bold")
-    ax.legend(frameon=False, fontsize=7.8, loc="upper right")
-    ax.spines["top"].set_visible(False)
-    ax.spines["right"].set_visible(False)
-
-    fig.suptitle(f"撤稿原因、引用留存及施引去向    /    引用快照 {v3['audit_date']}", fontsize=12.2, fontweight="bold", y=0.99)
-    fig.tight_layout(rect=[0, 0, 1, 0.95])
+    ax = panels[1, 1]
+    ctx = data["counts"]
+    total = ctx["audited_n"]
+    panel(ax, "D", "可得全文中，正文很少提示撤稿", f"引文语境审计   从 {total} 篇施引论文的已存分类计数，三行有重叠")
+    for y, key, denom in [(2, "unwarned_total", total), (1, "unwarned_substantive_or_table", total),
+                          (0, "ref_prints_retracted_still_unwarned", ctx["ref_prints_retracted_label_count"])]:
+        count = ctx[key + "_count"]
+        ax.barh(y, 100, height=0.45, color="#E7EEF4")
+        ax.barh(y, count / denom * 100, height=0.45, color=blue if y else green)
+        ax.text(103, y, f"{count}/{denom}", va="center", color=dark, fontsize=10)
+    ax.set_yticks([2, 1, 0], ["正文未提示撤稿", "引用方法、指标\n或用于比较表", "文末已标撤稿\n正文仍未提示"])
+    ax.set_xlim(0, 118)
+    ax.set_xticks(range(0, 101, 20), [f"{i}%" for i in range(0, 101, 20)])
+    ax.text(0, -0.25, "最后一行仅在文末参考文献已标撤稿的论文中计数。", transform=ax.transAxes,
+            fontsize=9, color=muted)
+    fig.text(0.05, 0.945, "撤稿原因与后续引用", color=dark, fontsize=18, weight="bold")
+    fig.text(0.05, 0.905, "各图使用不同样本。留存比为撤稿后与撤稿前的年均引用量之比，排除发表年和撤稿年。",
+             color=muted, fontsize=10)
     fig.savefig(out_path, dpi=300)
     plt.close(fig)
 
@@ -401,14 +370,16 @@ def main() -> int:
     parser.add_argument("--out-dir", type=Path, default=PROJECT_ROOT / "figures")
     parser.add_argument(
         "--check-data", action="store_true",
-        help="Validate figure input JSONs without requiring matplotlib",
+        help="Validate figure inputs without requiring matplotlib",
     )
     args = parser.parse_args()
 
     tax = load_json(args.taxonomy)
     summary = load_json(args.summary) if args.summary.exists() else {}
+    empirical = retraction_data()
 
     if args.check_data:
+        print("[CHECK] H002, H004 and citation contexts:", empirical["gaps"], empirical["counts"]["audited_n"])
         print(
             f"[CHECK] taxonomy v{tax['version']} loaded "
             f"({len(tax['pollution_types'])}x{len(tax['ai_methods'])} matrix)"
@@ -424,13 +395,8 @@ def main() -> int:
     plot_fig1_prisma_qc(summary, args.out_dir / "fig1_prisma_qc.png")
     plot_fig2_q1_attribution(summary, args.out_dir / "fig2_q1_attribution.png")
     plot_fig3_6x6_matrix(tax, summary, args.out_dir / "fig3_6x6_matrix.png")
-    plot_fig4_policy_gaps(args.out_dir / "fig4_policy_gaps.png")
-    plot_fig5_empirical_anatomy(
-        DATA_DIR / "processed" / "ghost_citations_and_sync_gap_v2.json",
-        DATA_DIR / "processed" / "citation_decay_v3_controlled.json",
-        DATA_DIR / "processed" / "citing_venues_mechanism.json",
-        args.out_dir / "fig5_empirical_retraction_anatomy.png",
-    )
+    plot_fig4_policy_gaps(empirical, args.out_dir / "fig4_policy_gaps.png")
+    plot_fig5_empirical_anatomy(empirical, args.out_dir / "fig5_empirical_retraction_anatomy.png")
     print(f"[DONE] Saved 5 figures to {args.out_dir}")
     return 0
 

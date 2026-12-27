@@ -1,6 +1,7 @@
 """Offline checks on the H013 layer arithmetic, using made-up ladders."""
 import runpy
 import unittest
+from collections import defaultdict
 from decimal import Decimal
 from pathlib import Path
 
@@ -84,6 +85,40 @@ class LayerArithmetic(unittest.TestCase):
     def test_directional_ladder_without_perfect(self):
         bare = row(role="corrected", better="", perfect="")
         self.assertTrue(H13["comparisons"]("x-1", {"corrected": [bare]})["directional"])
+
+    def test_metadata_mismatch_prevents_direct_comparison(self):
+        for field, value in (("n", ""), ("n", "11"), ("n_unit", "patients"), ("doi", "another"),
+                             ("dataset", "elsewhere"), ("metric", "another metric")):
+            with self.subTest(field=field):
+                other = {**row(role="corrected", value="0.6"), field: value}
+                got = self.compare(reported=[row()], corrected=[other],
+                                   ceiling=[row(role="ceiling", value="0.8")])
+                self.assertNotIn("inflation", got)
+                self.assertTrue(got["ceilings"][0]["parallel"])
+                self.assertNotIn("masked_share_min", got["ceilings"][0])
+
+    def test_duplicate_baseline_or_derived_reference_never_implies_share(self):
+        got = self.compare(reported=[row(), row()], corrected=[row(role="corrected", value="0.6")],
+                           reference=[row(role="reference", value="0.8")])
+        self.assertNotIn("inflation", got)
+        self.assertEqual(got["ceilings"], [])
+
+    def test_checked_coverage_and_aggregation(self):
+        groups = defaultdict(lambda: defaultdict(list))
+        rows = H13["read"]()
+        for r in rows:
+            groups[r["ladder_id"]][r["role"]].append(r)
+        counts = H13["coverage"](groups)
+        self.assertEqual((len(rows), len(groups)), (102, 37))
+        self.assertEqual(counts["paired"], {"protein-6", "drug-1", "drug-2"} |
+                         {f"preclinical-{i}" for i in range(4, 9)})
+        self.assertEqual(counts["parallel"], {"drug-3", "drug-4"})
+        self.assertFalse(counts["direct"] or counts["share"])
+        self.assertEqual({q["value"] for q in groups["drug-3"]["reference"]}, {"0.33"})
+        for name in ("protein-6", "drug-1"):
+            match = next(v for v in H13["comparisons"](name, groups[name])["rows"]
+                         if v["row"]["method"].startswith("Pafnucy"))
+            self.assertEqual(H13["fmt"](match["inflation"]), "0.3556")
 
 
 if __name__ == "__main__":

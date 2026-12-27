@@ -1,103 +1,76 @@
-"""Draw four representative H013 ladders from data/ladders.csv. Needs matplotlib."""
+"""Draw four examples from the checked table. Requires matplotlib and a CJK font."""
 import csv
 from pathlib import Path
 
 import matplotlib
-
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 HERE = Path(__file__).resolve().parent
-BLUE, ORANGE = "#257de0", "#f47230"
-INK, MUTED, BASE = "#1a1a1a", "#595959", "#c2c2c2"
-
-plt.rcParams["font.sans-serif"] = ["Microsoft YaHei", "SimHei", "Arial"]
-plt.rcParams["axes.unicode_minus"] = False
-
-
-def rows_for(ladder):
-    with (HERE / "data" / "ladders.csv").open(encoding="utf-8-sig", newline="") as f:
-        return [r for r in csv.DictReader(f) if r["ladder_id"] == ladder]
+INK, SUB, GRID = "#142F3F", "#486172", "#DCE6EB"
+BLUE, GOLD, TEAL = "#305FB5", "#BB501E", "#11776D"
+plt.rcParams.update({"font.family": "sans-serif", "font.sans-serif": ["Microsoft YaHei", "Noto Sans CJK SC", "DejaVu Sans"],
+                     "axes.unicode_minus": False, "text.color": INK, "font.size": 10})
 
 
-def tidy(ax, title, ylabel):
-    ax.set_title(title, fontsize=10.5, color=INK, loc="left", pad=10)
-    ax.set_ylabel(ylabel, fontsize=9, color=MUTED)
-    ax.spines[["top", "right"]].set_visible(False)
-    ax.spines[["left", "bottom"]].set_color(BASE)
-    ax.tick_params(colors=MUTED, labelsize=8.5)
-    ax.set_xticks([])
+def value(rows, ladder, role, method="", n=""):
+    found = [r for r in rows if r["ladder_id"] == ladder and r["role"] == role
+             and (not method or r["method"] == method) and (not n or r["n"] == n)]
+    if len(found) != 1:
+        raise ValueError(f"缺少唯一条目 {ladder}, {role}, {method}, {n}")
+    return float(found[0]["value"])
 
 
-def ladder(ax, steps, color, label_side=1.0):
-    """One method's values across evaluation conditions, as a labelled dot path."""
-    xs = range(len(steps))
-    ax.plot(xs, [v for _, v in steps], color=color, lw=2, marker="o", ms=8,
-            mec="#ffffff", mew=2, zorder=3, clip_on=False)
-    for x, (text, v) in zip(xs, steps):
-        ax.annotate(f"{text}\n{v:g}", (x, v), textcoords="offset points",
-                    xytext=(0, 10 * label_side), fontsize=8,
-                    ha="center", va="bottom" if label_side > 0 else "top", color=INK)
-
-
-def refline(ax, y, text, va="bottom"):
-    ax.axhline(y, color=MUTED, lw=1.2, ls=(0, (4, 3)), zorder=1)
-    ax.annotate(text, (1.0, y), xycoords=("axes fraction", "data"), ha="right",
-                va=va, fontsize=8, color=MUTED,
-                xytext=(0, 3 if va == "bottom" else -3), textcoords="offset points")
+def bars(ax, title, units, caption, xmax, ticks, marks, fmt):
+    ax.spines[:].set_visible(False)
+    ax.set_axisbelow(True)
+    ax.tick_params(axis="both", colors=SUB, length=0, pad=7, labelsize=9.5)
+    ax.grid(axis="x", color=GRID)
+    ax.set_xlim(0, xmax)
+    ax.set_xticks(ticks)
+    ax.set_ylim(-.56, len(marks)-.44)
+    ax.invert_yaxis()
+    ax.set_yticks(list(range(len(marks))), [item[0] for item in marks])
+    ax.text(-.32, 1.31, title, transform=ax.transAxes, weight="bold", fontsize=12.2)
+    ax.text(-.32, 1.10, units, transform=ax.transAxes, color=SUB, fontsize=9.6)
+    for i, (_, number, color) in enumerate(marks):
+        ax.barh(i, number, color=color, height=.59 if len(marks) > 2 else .48)
+        ax.text(number + .019*xmax, i, format(number, fmt), va="center", fontsize=10, color=INK)
+    ax.text(-.32, -.39, caption, transform=ax.transAxes, color=SUB, fontsize=9.5)
 
 
 def main():
-    fig, axes = plt.subplots(1, 4, figsize=(13.5, 3.9), dpi=200)
-    fig.subplots_adjust(left=0.05, right=0.985, top=0.78, bottom=0.08, wspace=0.42)
-
-    ax = axes[0]
-    tidy(ax, "对接：水分在评估，不在测量\nPoseBusters，成功率 %", "成功率 %")
-    ladder(ax, [("按原判据", 72), ("加物理检查", 47), ("再去泄漏*", 12)], BLUE)
-    ladder(ax, [("", 58), ("Vina", 56), ("", 58)], ORANGE, label_side=-1.4)
-    refline(ax, 98.8, "晶体自检 98.8（C 级，不同指标）")
-    ax.set_ylim(0, 112)
-    ax.annotate("DiffDock", (0, 72), xytext=(-4, -14), textcoords="offset points",
-                ha="left", va="top", fontsize=8, color=INK)
-
-    ax = axes[1]
-    tidy(ax, "病理切片：站点签名泄漏\nTCGA 祖先-BRCA，AUROC", "AUROC")
-    ladder(ax, [("常规交叉验证", 0.798), ("站点隔离后", 0.507)], BLUE)
-    refline(ax, 0.5, "随机水平 0.5", va="top")
-    ax.set_ylim(0.38, 0.92)
-
-    ax = axes[2]
-    tidy(ax, "单细胞：指标本身饱和\n绝对表达 Pearson 相关", "Pearson r")
-    ax.axhspan(0.915, 0.975, color="#e9eef6", zorder=0)
-    ladder(ax, [("模型报告值", 0.95)], BLUE)
-    ax.annotate("（多数数据集 >0.95）", (0, 0.95), xytext=(0, -16),
-                textcoords="offset points", ha="center", fontsize=8, color=MUTED)
-    refline(ax, 0.975, "重复实验板 0.975")
-    refline(ax, 0.915, "连条件配错的对照也有 0.915", va="top")
-    ax.set_ylim(0.86, 1.0)
-    ax.set_xlim(-0.6, 0.6)
-
-    ax = axes[3]
-    tidy(ax, "亲和力：离测量下限还很远\nCASF2016，RMSE（pK，越低越好）", "RMSE（pK 单位）")
-    for color, name, lo, hi in ((BLUE, "Pafnucy", 1.046, 1.484), (ORANGE, "GEMS", 1.223, 1.308)):
-        ax.plot([0, 1], [lo, hi], color=color, lw=2, marker="o", ms=8,
-                mec="#ffffff", mew=2, zorder=3, clip_on=False)
-    for xy, text, dx, dy, ha, va in (((0, 1.046), "Pafnucy  1.046", 0, -12, "center", "top"),
-                                     ((1, 1.484), "1.484", 0, 10, "center", "bottom"),
-                                     ((0, 1.223), "GEMS  1.223", -8, 8, "right", "bottom"),
-                                     ((1, 1.308), "1.308", 10, -4, "left", "top")):
-        ax.annotate(text, xy, textcoords="offset points", xytext=(dx, dy),
-                    fontsize=8, ha=ha, va=va, color=INK)
-    refline(ax, 0.54, "Ki 对间差 SD 0.54（B 级）", va="top")
-    refline(ax, 0.68, "IC50 对间差 σ 0.68（B 级）")
-    ax.set_ylim(0.3, 1.75)
-    ax.set_xlim(-0.35, 1.35)
-    ax.set_xticks([0, 1], ["标准划分", "去泄漏(CleanSplit)"], fontsize=8.5, color="#595959")
-    fig.text(0.05, 0.015, "* 换无泄漏基准集，与前两步不同样本（B 级，只作并列）。数据与出处见 data/ladders.csv；"
-             "虚线为各自论文报告的测量一致性参考。", fontsize=7.5, color=MUTED)
-    out = HERE / "results" / "ladders.png"
-    fig.savefig(out, facecolor="#ffffff")
-    print(out)
+    with (HERE / "data/ladders.csv").open(encoding="utf-8-sig", newline="") as stream:
+        rows = list(csv.DictReader(stream))
+    fig, axes = plt.subplots(2, 2, figsize=(13.5, 8.25), dpi=170)
+    fig.subplots_adjust(left=.15, right=.968, bottom=.18, top=.765, wspace=.61, hspace=1.15)
+    fig.text(.05, .926, "评估方式、训练集与测量参照各改变了什么？", weight="bold", fontsize=19)
+    fig.text(.05, .866, "H013    /    四个实例按各自的指标和单位解读。图中每根柱子都从零起算。", color=SUB, fontsize=10.7)
+    positions = [("reported", "原判据", BLUE), ("corrected", "加物理检查", GOLD)]
+    marks = [(name + " · " + label, value(rows, "protein-1", role, method, "85"), color)
+             for name, method in [("DiffDock", "DiffDock"), ("Vina", "AutoDock Vina")]
+             for role, label, color in positions]
+    bars(axes[0, 0], "A    改变成功定义  /  Astex，85 例", "成功率，%    越高越好",
+         "新增要求改变了成功事件，不能从降幅推出数据泄漏量。",
+         104, range(0, 101, 20), marks, ".0f")
+    before, after = [value(rows, "preclinical-4", role) for role in ("reported", "corrected")]
+    bars(axes[0, 1], "B    改变验证分折  /  TCGA-BRCA，905 例", "基因组祖先预测 AUROC    越高越好",
+         f"同一任务下降 {before-after:.3f}。站点隔离也会改变数据分布。",
+         1.04, [0, .25, .5, .75, 1], [("标准分折", before, BLUE), ("站点隔离", after, GOLD)], ".3f")
+    before, after = [value(rows, "protein-6", role) for role in ("reported", "corrected")]
+    bars(axes[1, 0], "C    改变训练集  /  CASF2016，285 例", "Pafnucy 五次 RMSE 的均值，pK    越低越好",
+         f"同口径增加 {after-before:.4f}。清理同时改变了训练数量与组成。",
+         1.88, [0, .4, .8, 1.2, 1.6], [("原始划分", before, BLUE), ("CleanSplit", after, GOLD)], ".4f")
+    marks = [(name, value(rows, "drug-3", role, n=n), color) for name, role, n, color in
+             [("FEP+ 预测", "reported", "13732", BLUE), ("跨检测比较", "ceiling", "62", TEAL),
+              ("同检测差值估计", "reference", "350", "#74ABA4")]]
+    bars(axes[1, 1], "D    比较测量参照  /  三组对象不同", "两两 RMSE 或差值估计，kcal/mol    越低越好",
+         "同检测差值由标准差换算。三组数值不能直接分摊预测误差。",
+         1.56, [0, .3, .6, .9, 1.2, 1.5], marks, ".2f")
+    fig.text(.05, .034, "原始资料    Buttenschoen 等  ·  Howard 等  ·  Graber 等  ·  Ross 等"
+             "        数据与定位见 H013 的 ladders.csv 和原文复核记录。", color=SUB, fontsize=9)
+    fig.savefig(HERE / "results/ladders.png", facecolor="white")
+    plt.close(fig)
 
 
 if __name__ == "__main__":

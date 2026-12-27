@@ -6,7 +6,9 @@
 
 ## 可直接检验的研究命题
 
-[一条异常记录的三种去向](propositions/SYNTHESIS.md)汇总清洗、纠错与发现的证据。[H011](propositions/H011-correction-vs-deletion/README.md)复算纠正能多保留多少有复核支持的记录，[H012](propositions/H012-anomaly-followup/README.md)追踪 Genome Gazing 的异常解释和实验支持范围。两组探索材料与正式文献池分开。
+[一条异常记录的三种去向](propositions/SYNTHESIS.md)汇总清洗、纠错与发现的证据。[H011](propositions/H011-correction-vs-deletion/README.md)复算纠正能多保留多少有复核支持的记录，[H012](propositions/H012-anomaly-followup/README.md)追踪 Genome Gazing 的异常解释和实验支持范围。
+
+[H014](propositions/H014-replicate-generalization/README.md) 用重复测量和外部数据检验训练重叠是否改变模型选择。[H013](propositions/H013-layer-separation/README.md) 核对 37 组评估与测量参照的可比性，[H002](propositions/H002-citation-retention/README.md) 检查集中撤稿与配对方式对引用结果的影响。这些探索材料与正式文献池分开。
 
 [2026 年 12 月 26 日数据质量审计](docs/audit/README.md) 汇总候选编号、原文版本、统计分母和引文时间窗的核查结果。引用旧备忘录中的数值前，请先查看[口径更正](docs/audit/anchors.md)。[H005 公开资料复算](propositions/H005-cleaning-coverage/results/audit.md)已区分测量点、实验对、数据集和对象四种计数。
 
@@ -54,9 +56,9 @@ AI4Bio-Noise/
 │   ├── fetch_springer_nature.py      # 官方 Springer Nature OA/Meta API 全文与元数据拉取（读 .env）
 │   ├── fetch_tier1_gaps.py           # Tier 1 缺口文献官方 OA/TDM API 拉取（零 Cloudflare 交互）
 │   ├── analyze_retraction_watch.py   # Retraction Watch 全库（74,876 条）撤稿原因与滞后统计
-│   ├── audit_ghost_citations_and_sync_gap.py # Crossref→OpenAlex 同步率与去图像化变异审计
-│   ├── audit_citation_decay_v3_controlled.py # lag>=2 完整自然年控制混杂引用衰减与置换检验
-│   ├── audit_citing_venues_mechanism.py      # 1,981 篇撤稿后施引文献去向与 PubMed 逃逸机制审计
+│   ├── audit_ghost_citations_and_sync_gap.py # OpenAlex 撤稿标记快照与撤稿原因构成
+│   ├── audit_citation_decay_v3_controlled.py # 旧版未配对引文快照，配对分析见 H002
+│   ├── audit_citing_venues_mechanism.py      # 1,981 条撤稿后施引关系的来源和 PubMed 收录情况
 │   ├── audit_citation_context_qualitative.py # 撤稿后活跃 OA 论文正文/对比表逐字引文语境审计
 │   ├── audit_project.py              # 复核数据快照、跨表对应、候选文件和实证报告
 │   ├── qc_audit.py                   # 强 Schema 校验、Tier 1 锚点检查、双路分歧率与 PRISMA 统计
@@ -73,7 +75,7 @@ AI4Bio-Noise/
 
 复核当前快照时，先在仓库根目录运行 `python -B -X utf8 scripts/audit_project.py --check`。此命令不联网、不改表。下方的检索及抽取命令用于新一轮工作，会写入数据目录。
 
-> 核心检索、核验与审计脚本**无需安装任何第三方包**（标准库即可运行）；仅绘图脚本需要 `matplotlib`。
+> 核心检索、元数据核验和命题小表复算只用 Python 标准库。绘图需要 `matplotlib`，本地 PDF 核查需要 PyMuPDF，H014 外部完整复算需要 NumPy。
 
 ```powershell
 # 1. 试跑检索配置检查（不发网络请求）

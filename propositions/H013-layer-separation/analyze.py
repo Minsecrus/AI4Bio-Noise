@@ -12,7 +12,7 @@ from decimal import Decimal
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-ROLES = ("reported", "corrected", "ceiling", "more_data")
+ROLES = ("reported", "corrected", "ceiling", "more_data", "reference")
 SUBFIELDS = ("protein", "single_cell", "preclinical", "drug")
 NUMBER = r"[+\u2212-]?\d+(?:\.\d+)?"
 FORM = re.compile(rf"^(?P<rel>[<>\u2248]|约)?\s*(?P<a>{NUMBER})(?:\s*[-\u2013~]\s*(?P<b>{NUMBER}))?\s*(?:[（(].*)?$")
@@ -79,6 +79,12 @@ def minus(a, b):
 NO_FALLBACK = {"single_cell-2", "single_cell-11"}
 
 
+def comparable(a, b):
+    """Necessary metadata checks, in addition to the manual same-sample classification."""
+    fields = ("doi", "task", "dataset", "metric", "better", "perfect", "n", "n_unit")
+    return a["level"] == b["level"] == "A" and all(a[k] and a[k] == b[k] for k in fields)
+
+
 def comparisons(name, group):
     """Pair corrected with reported rows of the same method; compare each against the ceilings.
 
@@ -102,7 +108,7 @@ def comparisons(name, group):
         entry = {"compare_role": compare_role, "row": row}
         if compare_role == "corrected":
             pair = [p for p in reported if p["method"] == row["method"] and p["level"] == "A"]
-            if len(pair) == 1 and row["level"] == "A":
+            if len(pair) == 1 and comparable(row, pair[0]):
                 entry["inflation"] = minus(distance(row), distance(pair[0]))
         entry["ceilings"] = []
         for c in group.get("ceiling", []):
@@ -114,13 +120,13 @@ def comparisons(name, group):
                 limit["remaining_gap"] = gap
                 limit["at_limit"] = ("certain" if gap[1] is not None and gap[1] <= 0
                                      else "possible" if gap[0] is None or gap[0] <= 0 else "no")
-                if c["level"] == "B" or row["level"] == "B":
+                if not comparable(row, c):
                     if limit["at_limit"] == "certain":
                         limit["at_limit"] = "possible"
                     limit["parallel"] = True
                 inflation = entry.get("inflation")
-                if (c["level"] == "A" and inflation and limit["at_limit"] == "no"
-                        and inflation[0] is not None and gap[1] is not None):
+                if (not limit.get("parallel") and c["level"] == "A" and inflation and limit["at_limit"] == "no"
+                        and inflation[0] is not None and inflation[0] >= 0 and gap[1] is not None):
                     limit["masked_share_min"] = inflation[0] / gap[1]
             entry["ceilings"].append(limit)
         out["rows"].append(entry)
@@ -132,7 +138,25 @@ def fmt(x):
         lo = fmt(x[0]) if x[0] is not None else "?"
         hi = fmt(x[1]) if x[1] is not None else "?"
         return lo if lo == hi else f"{lo} 至 {hi}"
-    return f"{x:.3f}".rstrip("0").rstrip(".") if isinstance(x, Decimal) else str(x)
+    return f"{x:.4f}".rstrip("0").rstrip(".") if isinstance(x, Decimal) else str(x)
+
+
+def coverage(grouped):
+    """Count distinct ladders, not comparisons, papers or independent replications."""
+    counts = defaultdict(set)
+    for name, group in grouped.items():
+        counts["total"].add(name)
+        if all(group.get(role) for role in ("reported", "corrected", "ceiling", "more_data")):
+            counts["four"].add(name)
+        for entry in comparisons(name, group).get("rows", []):
+            if "inflation" in entry:
+                counts["paired"].add(name)
+            for c in entry["ceilings"]:
+                if "remaining_gap" in c:
+                    counts["parallel" if c.get("parallel") else "direct"].add(name)
+                if "masked_share_min" in c:
+                    counts["share"].add(name)
+    return counts
 
 
 def report():
@@ -140,48 +164,62 @@ def report():
     grouped = defaultdict(lambda: defaultdict(list))
     for r in rows:
         grouped[r["ladder_id"]][r["role"]].append(r)
-    lines = ["# H013 拆层表", "",
-             "由 [analyze.py](../analyze.py) 离线生成，规则见 [protocol.md](../protocol.md)。",
-             "差值的单位是各指标自身的单位，表示到完美值的距离之差；区间值按保守端解读。",
-             "“比较行”为校正值；标 `(报告值)` 的阶梯没有校正行，直接以报告值对上限。", "",
-             "| 阶梯 | 指标 | 方法与比较条件 | 人为水分 | 测量上限条件（级） | 测量限制 | 剩余差距 | 遮住份额下限 |",
-             "| --- | --- | --- | ---: | --- | ---: | ---: | ---: |"]
-    counts, directional = defaultdict(int), []
-    for name in sorted(grouped):
-        group = grouped[name]
+    counts = coverage(grouped)
+    lines = ["# H013 · 同一指标能比较到哪一步", "",
+             "由 [分析脚本](../analyze.py) 根据[合并表](../data/ladders.csv)生成。见[判定规则](../protocol.md)。", "",
+             f"共 {len(rows)} 行、{len(grouped)} 条阶梯。分母按阶梯去重，每条阶梯可含多种方法。同一论文或同一对数值可能复用。", "",
+             "| 检查 | 阶梯数 | 编号 |", "| --- | ---: | --- |"]
+    for label, key in [("四种角色均有登记，暂不论可比性", "four"),
+                       ("可作同方法、同指标 A 级评估差", "paired"),
+                       ("可与重复读数并列，但样本或论文不同", "parallel"),
+                       ("有同口径的 A 级模型与重复读数比较", "direct"),
+                       ("可按原规则计算遮蔽份额下限", "share")]:
+        lines.append(f"| {label} | {len(counts[key])} | {', '.join(sorted(counts[key])) or '—'} |")
+    lines += ["", "## 同方法对照与重复测量", "",
+              "评估差为校正后到理想值的距离减去校正前距离，正值表示校正后表现下降。它也可能包括训练样本量或分布变化。"
+              "重复读数只作参照，不能直接当作预测极限。空格以破折号表示，不能按零处理。", "",
+              "| 阶梯 | 指标 | 方法 | 报告值 | 校正值 | 评估差 | 重复测量参考 | A 级差距 | 遮蔽份额下限 |",
+              "| --- | --- | --- | ---: | ---: | ---: | --- | ---: | ---: |"]
+    refs, missing = [], []
+    for name, group in sorted(grouped.items()):
         keys = {(r["metric"], r["better"], r["perfect"], r["subfield"]) for rs in group.values() for r in rs}
         require(len(keys) == 1, f"阶梯 {name} 的指标、方向或完美值不一致")
-        sample = next(r for rs in group.values() for r in rs)
-        counts[sample["subfield"]] += 1
-        got = comparisons(name, group)
-        if got.get("directional"):
-            directional.append(f"- **{name}**（{sample['subfield']}，{sample['metric']}）：无方向与完美值，只作方向性记录，见数据表各行注释。")
-            continue
-        label = f"{name}<br>({sample['subfield']})"
-        for entry in got["rows"]:
+        for ref in group.get("reference", []):
+            refs.append(f'| {name} | {ref["value"]} | {ref["condition"]} | {ref["note"]} |')
+        shown = False
+        for entry in comparisons(name, group).get("rows", []):
             row = entry["row"]
-            if row is None:
-                who = "（无可比较行）"
-            else:
-                tag = "（报告值）" if entry["compare_role"] == "reported" else ""
-                who = f"{row['method'][:30]}{tag}：{row['condition'][:36]}"
-            inflation = fmt(entry["inflation"]) if "inflation" in entry else "—"
-            if not entry["ceilings"]:
-                lines.append(f"| {label} | {sample['metric'][:24]} | {who} | {inflation} | 未找到 | — | — | — |")
-            for c in entry["ceilings"]:
-                gap = c.get("remaining_gap")
-                parallel_tag = "仅平行读数，" if c.get("parallel") else ""
-                gap_text = ("—" if gap is None else "已到测量上限" if c["at_limit"] == "certain"
-                            else f"{fmt(gap)}（{parallel_tag}可能已到上限）" if c["at_limit"] == "possible"
-                            else f"{fmt(gap)}{'（仅平行读数）' if c.get('parallel') else ''}")
-                share = f"{100 * c['masked_share_min']:.0f}%" if "masked_share_min" in c else "—"
-                lines.append(f"| {label} | {sample['metric'][:24]} | {who} | {inflation} "
-                             f"| {c['condition'][:40]}（{c['level']}） | {fmt(c['measurement_limit'])} "
-                             f"| {gap_text} | {share} |")
-    lines += ["", "每个子领域的阶梯数：" + "，".join(f"{k} {counts.get(k, 0)}" for k in SUBFIELDS) + "。"]
-    if directional:
-        lines += ["", "## 方向性记录", ""] + directional
-    return "\n".join(lines) + "\n"
+            if not row:
+                continue
+            matched = "inflation" in entry
+            if not matched and not any("remaining_gap" in c for c in entry["ceilings"]):
+                continue
+            reported = row["value"] if entry["compare_role"] == "reported" else "—"
+            corrected = row["value"] if entry["compare_role"] == "corrected" else "—"
+            if matched:
+                reported = next(p["value"] for p in group["reported"]
+                                if p["method"] == row["method"] and p["level"] == "A")
+            for c in entry["ceilings"] or [{}]:
+                shown = True
+                ref_text, gap, share = "—", "—", "—"
+                if "remaining_gap" in c:
+                    ref = next(q for q in group["ceiling"] if q["condition"] == c["condition"])
+                    ref_text = f'{ref["value"]}（{ref["level"]}）{ref["condition"]}'
+                    if not c.get("parallel"):
+                        gap = fmt(c["remaining_gap"])
+                if "masked_share_min" in c:
+                    share = f'{100 * c["masked_share_min"]:.1f}%'
+                lines.append(f'| {name} | {row["metric"]} | {row["method"]} | {reported} | {corrected} | '
+                             f'{fmt(entry.get("inflation", "—"))} | {ref_text} | {gap} | {share} |')
+        if not shown:
+            missing.append(name)
+    lines += ["", "protein-6 与 drug-1 中的 Pafnucy 为同一组数值。五项站点隔离分析也来自同一篇研究。", "",
+              "## 估计量与非同口径参照", "", "以下各项单列，不参与上表的差距计算。", "",
+              "| 阶梯 | 数值 | 定义 | 适用范围 |", "| --- | ---: | --- | --- |", *refs,
+              "", "## 尚不能进入主比较的阶梯", "", "、".join(missing) + "。", "",
+              "可逐条查看[数据表](../data/ladders.csv)中的判据、方法、样本量与出处。改变成功定义、切换汇总方式、"
+              "只有重复测量、只有加数据结果或没有方向的效应量，均不能单独支持归因。", ""]
+    return "\n".join(lines)
 
 
 def main():

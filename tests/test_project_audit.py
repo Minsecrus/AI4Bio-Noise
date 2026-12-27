@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import audit_project as project
 from audit_assets import identity
+from make_figures import retraction_data
 from qc_audit import DUAL_COMPARE_FIELDS, audit_dual_passes, audit_tier1, audit_tier2
 
 H005 = runpy.run_path(str(ROOT / "propositions/H005-cleaning-coverage/analyze.py"))
@@ -50,6 +51,33 @@ class TableChecks(unittest.TestCase):
         self.assertEqual(identity({"doi": "https://doi.org/10.1039/D3SC04185A"}),
                          "10.1039/d3sc04185a")
         self.assertFalse(identity({"doi": "NA", "url": ""}))
+
+
+class RetractionFigures(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.data = retraction_data()
+
+    def test_paired_gaps_use_complete_years_and_fixed_pairs(self):
+        self.assertEqual(self.data["last"], 2025)
+        self.assertEqual([tuple(round(v, 2) for v in row) for row in self.data["gaps"]],
+                         [(31, 0.22, 0.03, 0.33), (25, 0.14, -0.08, 0.24)])
+
+    def test_citer_shares_compare_each_paper_to_its_own_controls(self):
+        ai, cancer = self.data["pubmed"]
+        self.assertEqual((ai[0], cancer[0]), (14, 13))
+        self.assertEqual([round(100 * v, 1) for v in ai[1:]], [11.0, 18.4, -1.7, -17.1, 0.2])
+        self.assertEqual([round(100 * v, 1) for v in cancer[1:3]], [100.0, 88.5])
+
+    def test_publisher_and_context_panels_keep_separate_denominators(self):
+        all_rows, omitted = self.data["reasons"]
+        self.assertEqual(all_rows[:2], (359 / 872, 2202 / 7502))
+        self.assertEqual(omitted[:2], (27 / 428, 1504 / 6408))
+        ctx = self.data["counts"]
+        self.assertEqual((ctx["unwarned_total_count"], ctx["unwarned_substantive_or_table_count"],
+                          ctx["audited_n"]), (35, 15, 36))
+        self.assertEqual((ctx["ref_prints_retracted_still_unwarned_count"],
+                          ctx["ref_prints_retracted_label_count"]), (6, 7))
 
 
 class PublishedEvidence(unittest.TestCase):

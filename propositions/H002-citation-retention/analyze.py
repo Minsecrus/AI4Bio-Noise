@@ -214,7 +214,7 @@ def report():
         lines.append(f"| {label} | {len(values)} | {show(values)} | {sum(v > 0 for v in values)} / "
                      f"{sum(v < 0 for v in values)} / {sum(v == 0 for v in values)} |")
     lines += ["", "## 2　与未撤稿对照相比", "",
-              "| 对照与组别 | 论文数 | 撤稿论文留存比 | 对照留存比 | 相对留存 Q | Q 小于 1 的篇数 | 撤稿前末年走势差 |",
+              "| 对照与组别 | 论文数 | 撤稿论文留存比 | 对照留存比 | 相对留存 Q | Q 小于 1 的篇数 | 撤稿前末年与窗口均值之比的差 |",
               "| --- | ---: | ---: | ---: | ---: | ---: | ---: |"]
     for kind, items, own in (("同刊", full, matched), ("同主题", wide, topical)):
         for label, group in (("生物医学 AI", [a for a, _ in items]), ("肿瘤", [c for _, c in items])):
@@ -271,7 +271,7 @@ def report():
     lines.append("| 按 AI 论文的期刊整组重抽样 | " + " | ".join(
         show(v, found=by_journal(items, v), **({} if i == 0 else ratio)) for i, (items, v) in enumerate(results)) + " |")
     lines.append("| 符号检验 p 值 | " + " | ".join(f"{sign_test(v):.3f}" for _, v in results) + " |")
-    lines += ["", "领域走势可以直接比较两组的未撤稿对照。下表为 AI 对照的留存比除以肿瘤对照的留存比。", "",
+    lines += ["", "另比较两组未撤稿对照。下表为 AI 对照的留存比除以肿瘤对照的留存比，后窗口总引文各加 0.5。", "",
               "| 对照 | 配对数 | 中位数 |", "| --- | ---: | ---: |"]
     for label, items, own in (("同刊", full, matched), ("同主题", wide, topical)):
         values = [math.log(mean(retention(r, add=0.5) for r in own[a["doi"]]))
