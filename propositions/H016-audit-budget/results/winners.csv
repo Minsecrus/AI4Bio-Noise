@@ -1,0 +1,13 @@
+panel,seed,scenario,most_found,most_saved,different,orders_found,orders_saved
+prism,1601,uniform,distance,disagreement,1,6,6
+prism,1601,extreme,value,disagreement,1,6,6
+prism,1602,uniform,distance,disagreement,1,6,6
+prism,1602,extreme,value,disagreement,1,6,6
+prism,1603,uniform,distance,disagreement,1,6,6
+prism,1603,extreme,value,disagreement,1,6,6
+prism_mfi,1601,uniform,distance,disagreement,1,6,6
+prism_mfi,1601,extreme,value,disagreement,1,6,4
+prism_mfi,1602,uniform,distance,disagreement,1,6,6
+prism_mfi,1602,extreme,value,disagreement,1,6,4
+prism_mfi,1603,uniform,distance,disagreement,1,6,6
+prism_mfi,1603,extreme,value,disagreement,1,6,4
