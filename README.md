@@ -6,6 +6,8 @@
 
 ## 可直接检验的研究命题
 
+[H017 · 模型参与清洗，为什么越改越准，错链却越来越多？](propositions/H017-feedback-loop/README.md) 在 PRISM 历史读数上模拟十轮复核。分歧优先、复核者有一半概率听从模型时，当前库的拟合误差下降 31.06%，错链率从 10.00% 升到 13.71%。留出板上的旧值重建误差连续八轮回升，末轮仍略低于起点。[逐轮图](propositions/H017-feedback-loop/results/rounds.png)与[听从概率对照](propositions/H017-feedback-loop/results/rates.png)属于单独的探索性分析。
+
 [H016 · 只能复核 1%，应先查哪些记录？](propositions/H016-audit-budget/README.md) PRISM 随机错链一成，每批复核 241 条。按特征距离查，平均找到 76.04 条错误。按两种预测的分歧查，只找到 33.58 条，挽回的预测损失却是前者的 5.33 倍。
 
 [H015 · 同样错一成，为什么模型排名会反转？](propositions/H015-error-structure/README.md) 在 PRISM 再测任务中，随机指错 10% 的旧记录，按标识取回比按特征匹配的均方误差低 3.43%。把同样多的错误集中到旧读数绝对值最大的一成，误差反而高 1.13%。这是固定两套预测规则的错链敏感性检验，真实错链率未知。
@@ -79,7 +81,7 @@ AI4Bio-Noise/
 
 复核当前快照时，先在仓库根目录运行 `python -B -X utf8 scripts/audit_project.py --check`。此命令不联网、不改表。下方的检索及抽取命令用于新一轮工作，会写入数据目录。
 
-> 核心检索、元数据核验和命题小表复算只用 Python 标准库。绘图需要 `matplotlib`，本地 PDF 核查需要 PyMuPDF，H014 至 H016 的原件复算需要 NumPy。
+> 核心检索、元数据核验和命题小表复算只用 Python 标准库。绘图需要 `matplotlib`，本地 PDF 核查需要 PyMuPDF，H014 至 H017 的原件复算需要 NumPy。
 
 ```powershell
 # 1. 试跑检索配置检查（不发网络请求）

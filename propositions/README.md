@@ -22,6 +22,7 @@
 | [H014](H014-replicate-generalization/README.md) | 训练集见过同一组合，会怎样改变对未见组合的判断？ | 十选八，按 80% 重叠验证调权，未见组合 MSE 在三个面板增加 1.50% 至 2.30%，同组合再测时方向相反 | [找回旧记录](H014-replicate-generalization/results/routing.md) · [调权检验](H014-replicate-generalization/results/weights.md) · [PRISM](H014-replicate-generalization/prism/report.md) · [NCI](H014-replicate-generalization/nci60/report.md) · [GDSC](H014-replicate-generalization/external/report.md) · [非均匀重叠](H014-replicate-generalization/heterogeneity/README.md) |
 | [H015](H015-error-structure/README.md) | 同为 10% 的错链率，仅改变哪些记录出错会让模型排名反转吗？ | PRISM 再测时，标识法相对特征法的 MSE 从低 3.43% 变为高 1.13%。同组 MFI 对单板敏感 | [错链曲线](H015-error-structure/results/reversal.png) · [固定总量](H015-error-structure/results/concentration.csv) · [复算与边界](H015-error-structure/data/README.md) |
 | [H016](H016-audit-budget/README.md) | 只能复核 1%，查错最多的策略也能挽回最多预测损失吗？ | PRISM 均匀错链时，距离优先平均查出 76.04 条，分歧优先查出 33.58 条，后者挽回的 MSE 为前者的 5.33 倍 | [复核对照](H016-audit-budget/results/audit.png) · [误改代价](H016-audit-budget/results/misrepair.png) · [汇总表](H016-audit-budget/results/summary.csv) |
+| [H017](H017-feedback-loop/README.md) | 模型参与十轮复核，库内误差会越来越低，错链却越来越多吗？ | 听从概率 50% 的主情景下，连续八步库内误差下降、错链率上升、留出板旧值重建误差上升。末轮重建略差于冻结组，仍略好于起点 | [逐轮变化](H017-feedback-loop/results/rounds.png) · [听从概率](H017-feedback-loop/results/rates.png) · [对照表](H017-feedback-loop/results/feedback.csv) |
 
 ## 增加一个命题
 
@@ -32,7 +33,7 @@
 
 ## 复查已完成的分析
 
-在仓库根目录运行以下命令。以下十一项命题可从仓库小表用 Python 标准库离线复算。各目录另列原文或原始工作簿核查步骤。[全项目审计](../docs/audit/README.md)另列跨表、版本及引文核查。
+在仓库根目录运行以下命令。以下十二项命题可从仓库小表用 Python 标准库离线复算。各目录另列原文或原始工作簿核查步骤。[全项目审计](../docs/audit/README.md)另列跨表、版本及引文核查。
 
 ```powershell
 python -X utf8 propositions/H001-retracted-comparisons/analyze.py --check
@@ -61,4 +62,5 @@ python -X utf8 propositions/H014-replicate-generalization/routing.py --check
 python -X utf8 propositions/H014-replicate-generalization/nci60/weight_partitions.py --check
 python -X utf8 propositions/H015-error-structure/analyze.py --check
 python -X utf8 propositions/H016-audit-budget/analyze.py --check
+python -X utf8 propositions/H017-feedback-loop/analyze.py --check
 ```
