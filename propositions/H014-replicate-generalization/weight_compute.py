@@ -39,6 +39,11 @@ def samples():
     scale = runpy.run_path(str(HERE / "nci60/compute.py"))["SCALE"]
     for j, g in enumerate(groups(M["nci"](), ids, scale), 1):
         yield ("nci", "", str(j)), g[None], scale
+    yield from prism_samples()
+
+
+def prism_samples():
+    """PRISM blocks, including regrouped calibration sets with held-out cells removed."""
     ex = P["EX"]
     panels = ex["inputs"](ex["SOURCE"], check=True)
     for design, name, cells, x in P["data_sets"](panels):

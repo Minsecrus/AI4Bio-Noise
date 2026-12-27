@@ -139,14 +139,19 @@ class Fold(NamedTuple):
     choices: tuple
 
 
-def folds(units, panel):
+def calibration_splits(units, panel):
+    """Yield the calibration and test losses separately, before selecting any weight."""
     tests = main_units(units, panel)
     require(len(tests) == {"prism": 9, "prism_mfi": 9, "gdsc": 71, "nci": 5}[panel], "Held-out units")
     for unit, (n, scores) in tests.items():
         # PRISM recomputes training groups after deleting the scored cells of the held-out plate.
         omit = unit if panel.startswith("prism") else ""
         training = [v for (d, o, name), v in units.items() if d == panel and o == omit and name != unit]
-        count, train = pool(training)
+        yield unit, pool(training), (n, scores)
+
+
+def folds(units, panel):
+    for unit, (count, train), (n, scores) in calibration_splits(units, panel):
         yield Fold(unit, n, count, tuple(r.best() for r in train), scores,
                    tuple(r.winner() for r in train[:2]))
 

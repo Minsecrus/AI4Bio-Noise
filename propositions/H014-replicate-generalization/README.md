@@ -1,10 +1,18 @@
 # H014 · 训练集里见过同一组合，会怎样改变对新组合的判断？
 
-[留出后调权](results/weights.md) · [PRISM](prism/README.md) · [NCI HTS384](nci60/README.md) · [GDSC](external/README.md) · [eLife](results/report.md) · [非均匀重叠](heterogeneity/README.md) · [研究设计](protocol.md) · [数据来源](data/README.md) · [命题索引](../README.md)
+[找回旧记录](results/routing.md) · [留出后调权](results/weights.md) · [PRISM](prism/README.md) · [NCI HTS384](nci60/README.md) · [GDSC](external/README.md) · [eLife](results/report.md) · [非均匀重叠](heterogeneity/README.md) · [研究设计](protocol.md) · [数据来源](data/README.md) · [命题索引](../README.md)
 
 **验证时允许训练集见过同一组合，会改变给单近邻的权重，即使最优方法的名称没变。** 在 PRISM 上，严格留出与允许重叠都选出均值法。若允许把单近邻和均值混合，前者给单近邻的平均权重为 8.09%，后者为 22.51%。用这两套权重预测留出板的未见组合，后者的均方误差（MSE）高 **1.50%**。改为预测已见组合的另一次读数，后者低 **2.67%**。
 
 这是公开数据的探索性重分析。以下误差和排序来自本项目的拆分，不能据此认定原论文有泄漏。四套数据的终点、预处理和重复结构不同，只在各自面板内比较误差。
+
+## 知道测过，能找到旧记录吗？
+
+[分开调权与找回记录](results/routing.md)把 PRISM 的三次重复分别用于训练、查询特征和计分，轮换六种顺序。即使八个训练标签含有待测组合，按其余 25 列找最近邻时也只有 **34.04%** 找回自身。设新组合和再测各占一半，所有方案都知道这个比例。相对按特征匹配、共用权重的方案，仅根据是否见过分别调权，均方误差降低 0.034%，九块板里四块反向。若能按标识取回旧读数，仍共用权重时降低 1.636%，再分别调权时降低 2.314%。
+
+![跨重复测量、两类任务各半时的 PRISM 对照](results/routing.png)
+
+这项事后对照只改变再测时可用的记录和调权方式。若未来全是未见组合，没有旧记录可取回。这时仍应直接看未见组合的误差。
 
 ## 先说清将来要预测什么
 
@@ -92,7 +100,9 @@ NCI 按相同编号、单位及全部五个发布测量点逐一匹配。换一�
 
 ## 可以继续推翻的判断
 
-下一项可证伪的判断是，换到未参与本次分析的独立数据源，在上游归一化也分离、选权和计分不共用药物及细胞系的条件下，严格留出调权能否继续降低未见组合的总体 MSE。仍固定十选八和两种方法间的单一权重。若持平或更高，则这项外推失败。现有结果没有独立机构的前瞻验证，也不涵盖完全缺少辅助读数的新细胞系或完全没有目标标签的新药物。
+换到未参与分析的独立数据源，如果上游归一化也分离，且选权和计分不共用药物及细胞系，严格留出调权能否继续降低未见组合的总体 MSE？仍固定十选八和两种方法间的单一权重。若持平或更高，则这项外推失败。现有结果没有独立机构的前瞻验证，也不涵盖完全缺少辅助读数的新细胞系或完全没有目标标签的新药物。
+
+[均匀错链检验](results/routing.md#如果标识指错了记录)把错指的概率平均分给其他七个对象。若真实错链更容易指向相似对象，或集中发生在读数差距最大的对象，按标识取回还值得吗？可固定相同的错误数量，在独立且有真实匹配记录的数据上比较不同错误构成下的损失。
 
 ## 复算
 
@@ -109,12 +119,14 @@ python -B -X utf8 propositions/H014-replicate-generalization/nci60/analyze.py --
 python -B -X utf8 propositions/H014-replicate-generalization/nci60/partitions.py --check
 python -B -X utf8 propositions/H014-replicate-generalization/prism/analyze.py --check
 python -B -X utf8 propositions/H014-replicate-generalization/weights.py --check
+python -B -X utf8 propositions/H014-replicate-generalization/routing.py --check
 python -B -X utf8 propositions/H014-replicate-generalization/nci60/weight_partitions.py --check
 ```
 
-去掉各分析命令的 `--check` 可重建报告或派生表。多路 AI 实现用不同算法核对，不能替代人工复核。两幅图另需 Matplotlib 和中文字体。
+去掉各分析命令的 `--check` 可重建报告或派生表。多路 AI 实现用不同算法核对，不能替代人工复核。三幅图另需 Matplotlib 和中文字体。
 
 ```powershell
 python -B -X utf8 propositions/H014-replicate-generalization/plot.py
 python -B -X utf8 propositions/H014-replicate-generalization/plot_weights.py
+python -B -X utf8 propositions/H014-replicate-generalization/plot_routing.py
 ```

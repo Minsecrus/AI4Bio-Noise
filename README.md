@@ -8,7 +8,7 @@
 
 [一条异常记录的三种去向](propositions/SYNTHESIS.md)汇总清洗、纠错与发现的证据。[H011](propositions/H011-correction-vs-deletion/README.md)复算纠正能多保留多少有复核支持的记录，[H012](propositions/H012-anomaly-followup/README.md)追踪 Genome Gazing 的异常解释和实验支持范围。
 
-[H014](propositions/H014-replicate-generalization/README.md) 检验同一组合的重复读数如何改变模型选择。[在其他组调权后再测试](propositions/H014-replicate-generalization/results/weights.md)，允许 80% 重叠的验证在 PRISM、NCI HTS384 和 GDSC 都提高了未见组合的预测误差，降低了同组合再测的误差。[H013](propositions/H013-layer-separation/README.md) 核对 37 组评估与测量参照的可比性，[H002](propositions/H002-citation-retention/README.md) 检查集中撤稿与配对方式对引用结果的影响。这些探索材料与正式文献池分开。
+[H014](propositions/H014-replicate-generalization/README.md) 检验同一组合的重复读数如何改变模型选择。[在其他组调权后再测试](propositions/H014-replicate-generalization/results/weights.md)，允许 80% 重叠的验证在 PRISM、NCI HTS384 和 GDSC 都提高了未见组合的预测误差，降低了同组合再测的误差。另在 PRISM [区分是否见过与能否找回旧记录](propositions/H014-replicate-generalization/results/routing.md)。[H013](propositions/H013-layer-separation/README.md) 核对 37 组评估与测量参照的可比性，[H002](propositions/H002-citation-retention/README.md) 检查集中撤稿与配对方式对引用结果的影响。这些探索材料与正式文献池分开。
 
 [2026 年 12 月 26 日数据质量审计](docs/audit/README.md) 汇总候选编号、原文版本、统计分母和引文时间窗的核查结果。引用旧备忘录中的数值前，请先查看[口径更正](docs/audit/anchors.md)。[H005 公开资料复算](propositions/H005-cleaning-coverage/results/audit.md)已区分测量点、实验对、数据集和对象四种计数。
 

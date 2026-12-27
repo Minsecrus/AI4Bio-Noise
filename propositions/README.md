@@ -19,7 +19,7 @@
 | [H011](H011-correction-vs-deletion/README.md) | 对可疑记录，纠正比删除多保住了什么？ | 已算两组改标收益下界，组学删除组结果未明 | [三篇研究的分组比较](H011-correction-vs-deletion/results/comparisons.md) |
 | [H012](H012-anomaly-followup/README.md) | 哪些异常能在新的观察中留下可信信号？ | 筛查 108 条，跟踪 5 条，另查 4 条实验支持的范围 | [逐项证据](H012-anomaly-followup/results/report.md) · [筛查记录](H012-anomaly-followup/results/screening.md) |
 | [H013](H013-layer-separation/README.md) | 评估差、测量限制与剩余难度能否拆开？ | 37 条阶梯中 8 条能算同口径评估差，来自两篇论文。0 条能算遮蔽份额 | [复算表](H013-layer-separation/results/layers.md) · [四图](H013-layer-separation/results/ladders.png) · [源表复核](H013-layer-separation/results/casf.md) |
-| [H014](H014-replicate-generalization/README.md) | 训练集见过同一组合，会怎样改变对未见组合的判断？ | 十选八，按 80% 重叠验证调权，未见组合 MSE 在三个面板增加 1.50% 至 2.30%，同组合再测时方向相反 | [调权检验](H014-replicate-generalization/results/weights.md) · [PRISM](H014-replicate-generalization/prism/report.md) · [NCI](H014-replicate-generalization/nci60/report.md) · [GDSC](H014-replicate-generalization/external/report.md) · [非均匀重叠](H014-replicate-generalization/heterogeneity/README.md) |
+| [H014](H014-replicate-generalization/README.md) | 训练集见过同一组合，会怎样改变对未见组合的判断？ | 十选八，按 80% 重叠验证调权，未见组合 MSE 在三个面板增加 1.50% 至 2.30%，同组合再测时方向相反 | [找回旧记录](H014-replicate-generalization/results/routing.md) · [调权检验](H014-replicate-generalization/results/weights.md) · [PRISM](H014-replicate-generalization/prism/report.md) · [NCI](H014-replicate-generalization/nci60/report.md) · [GDSC](H014-replicate-generalization/external/report.md) · [非均匀重叠](H014-replicate-generalization/heterogeneity/README.md) |
 
 ## 增加一个命题
 
@@ -55,5 +55,6 @@ python -X utf8 propositions/H014-replicate-generalization/nci60/analyze.py --che
 python -X utf8 propositions/H014-replicate-generalization/nci60/partitions.py --check
 python -X utf8 propositions/H014-replicate-generalization/prism/analyze.py --check
 python -X utf8 propositions/H014-replicate-generalization/weights.py --check
+python -X utf8 propositions/H014-replicate-generalization/routing.py --check
 python -X utf8 propositions/H014-replicate-generalization/nci60/weight_partitions.py --check
 ```
