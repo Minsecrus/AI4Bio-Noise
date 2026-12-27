@@ -1,0 +1,12 @@
+path,doi_or_case,sha256,url
+H012/PMC12344493.1.xml,10.1093/molbev/msaf176,976205a4e4fb93dafe104d83766a455b1d654a85eb38ca5e26a1cf0aa4d1948c,https://pmc-oa-opendata.s3.amazonaws.com/PMC12344493.1/PMC12344493.1.xml
+H021/PMC10076423.xml,10.1038/s41467-023-37596-5,6f874390ed6e2570b4ae8ea6618525ad3ad0fa60cc948bb787700b2e96c5376d,https://pmc-oa-opendata.s3.amazonaws.com/PMC10076423.1/PMC10076423.1.xml
+H021/PMC13334186.xml,10.1093/g3journal/jkag076,423d318175e17984598bfe45a6f32943056ac14c37b7924d6dc20e29a319af98,https://pmc-oa-opendata.s3.amazonaws.com/PMC13334186.1/PMC13334186.1.xml
+H021/PMC5722686.xml,10.1016/j.molcel.2017.10.019,f7f73cb1876bf37fd4f76a47b070aaca6327d828c1bcb387b93ae19061a705b1,https://pmc-oa-opendata.s3.amazonaws.com/PMC5722686.1/PMC5722686.1.xml
+H021/PMC6734003.xml,10.1038/s41467-019-11713-9,4dc0c853368c824fc946adf82b6ef40c6e20edc8d86b1c63adb01621bfe06dff,https://pmc-oa-opendata.s3.amazonaws.com/PMC6734003.1/PMC6734003.1.xml
+H021/PMC6851129.xml,10.1038/s41467-019-13146-w,db16f042cb702fdd7a3f36824843c233cc4ff05f510c5b55f2b02c06a5e776ed,https://pmc-oa-opendata.s3.amazonaws.com/PMC6851129.1/PMC6851129.1.xml
+H021/c10.html,10,8b6eeaf110af28af75938efe292ff938081b9ef860f01953f951231cf2e94f3e,https://conjectures.claude.com/genome-gazing/10
+H021/c11.html,11,7d9caf020c3376f6f234f84dba5744022c4be5760a95fabb8eba4a75c09c9c93,https://conjectures.claude.com/genome-gazing/11
+H021/c119.html,119,fdc0f0c22055605438563e9a3bd39fa812e633024e679fc960abbfb3b2e6b20b,https://conjectures.claude.com/genome-gazing/119
+H021/c28.html,28,b0fd0e880063fe85ddc609ebb201afc82d71e01a77fec032ad81ccbf97e2047a,https://conjectures.claude.com/genome-gazing/28
+H021/c5.html,5,ae5a16e1cf6a8488f07cbee57c8e092bd39465ea65d95c67caad0b4befcced81,https://conjectures.claude.com/genome-gazing/5

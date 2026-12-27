@@ -14,6 +14,10 @@
 
 ## 单项研究与辅助成果
 
+**[测量错误里藏着什么信号？](propositions/H022-error-information/README.md)**　对 97 对已知状态的材料，加入识别错误和质量分后，排对两种状态的位置由 49 个增至 96 个。另在 61,163 个酵母位置上，阴性对照也能预测野生型的模型得分，却很难从旧差值预测两组得分的新差值。[状态配对](propositions/H022-error-information/results/pairs.png) · [重复测量](propositions/H022-error-information/results/repeats.png)
+
+[H021 · 可重复的异常能支持多大的科学主张？](propositions/H021-anomaly-evidence/README.md)　重查第 5、10、11、28、119 号猜想，结合独立复核中一个保留的信号与一个由测量偏差解释的现象，区分可复查的差异与尚待裁决的机制。
+
 **[修改清单审核工具](link_audit/README.md)**　把拟写入的 ID 修改交给工具抽样，用[离线核验页](link_audit/reviewer.html)独立查源，得到新增、纠正、净增区间和逐条建议。Windows 可双击 [demo.cmd](link_audit/demo.cmd)，也可在仓库根目录运行 `python -X utf8 -m link_audit demo --open`。
 
 [H020 · 核验预算有限，能判断这批修改该不该写入吗？](propositions/H020-link-audit/README.md) 在主模拟中，按票数比例分层把净增估计的均方根误差降低 3.99%，未观察到暂停或放行判断的改善。[另测接近打平的情况](propositions/H020-link-audit/results/boundary.png)，7,545 条提案若只会多错 3 条，随机核验 500 条后证据不足的概率达到 99.37%。

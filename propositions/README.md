@@ -26,6 +26,8 @@
 | [H018](H018-monitoring/README.md) | 留多少原始记录，才能及时发现错链增加？ | 十轮主情景中，以 90% 检出和至多 5% 误报为要求，全库留档、高分歧留档和逐轮抽查最低已测预算依次为 5%、1%、0.5% | [累计检出](H018-monitoring/results/timing.png) · [预测警报](H018-monitoring/results/proxy.png) · [预算对照](H018-monitoring/results/budgets.csv) |
 | [H019](H019-review-dependence/README.md) | 审核者同样准确、同样常达成一致，多数票能否产生相反后果？ | 可以。同一匿名票簿和个人误放、误拒次数，能对应净减少 3,611 次或净增加 1,455 次错链的两种真值分配 | [错型图](H019-review-dependence/results/overlap.png) · [逐票型反例](H019-review-dependence/results/matched.csv) · [读数回放](H019-review-dependence/results/decisions.png) |
 | [H020](H020-link-audit/README.md) | 按票数分层能让修改审核更准吗？ | 主模拟中比例分层让净增估计的均方根误差降低 3.99%，四种方法均正确暂停。临界清单抽查 500 条仍有超过 99% 的概率证据不足 | [审核工具](../link_audit/README.md) · [主对照](H020-link-audit/results/primary.csv) · [预算压力测试](H020-link-audit/boundary.md) |
+| [H021](H021-anomaly-evidence/README.md) | 测量异常和旧统计遗漏的模式能支持多大的科学主张？ | 回查五条排除例与历史正反例。第 119 号按公布范围相差至少 32 个百分点，五项具体机制均待独立裁决 | [比较表](H021-anomaly-evidence/results/contrasts.csv) · [来源](H021-anomaly-evidence/data/sources.csv) |
+| [H022](H022-error-information/README.md) | 测量错误能否预测真实状态？重复得分能否预测条件差异？ | 已知状态的 97 对中，加入识别信息后由 49 对排对增至 96 对。酵母 61,163 个位置上，沿用组间差在 9 种划分均不及预测零 | [配对图](H022-error-information/results/pairs.png) · [留出对照](H022-error-information/results/repeats.png) · [逐项结果](H022-error-information/results/positions.csv) |
 
 ## 增加一个命题
 
@@ -38,7 +40,7 @@
 
 ## 复查已完成的分析
 
-在仓库根目录运行以下命令。以下十五项命题可从仓库小表用 Python 标准库离线复算。各目录另列原文或原始工作簿核查步骤。[全项目审计](../docs/audit/README.md)另列跨表、版本及引文核查。
+在仓库根目录运行以下命令，用 Python 标准库从小表离线复算。各目录另列原文或原始工作簿核查步骤。[全项目审计](../docs/audit/README.md)另列跨表、版本及引文核查。
 
 ```powershell
 python -X utf8 propositions/H001-retracted-comparisons/analyze.py --check
@@ -72,5 +74,7 @@ python -X utf8 propositions/H018-monitoring/analyze.py --check
 python -X utf8 propositions/H019-review-dependence/analyze.py --check
 python -X utf8 propositions/H020-link-audit/analyze.py --check
 python -X utf8 propositions/H020-link-audit/boundary.py --check
+python -X utf8 propositions/H021-anomaly-evidence/analyze.py --check
+python -X utf8 propositions/H022-error-information/analyze.py --check
 python -X utf8 link_audit/examples/second_reader/verify.py --check
 ```

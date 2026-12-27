@@ -1,0 +1,6 @@
+case,europe_pmc_query,hits,first_25_ids
+5,"TITLE_ABS:(""huxleyi"" AND (""strand bias"" OR ""sense strand"") AND (modification OR methylation)) AND FIRST_PDATE:[2026-12-17 TO 2026-12-27]",0,
+10,"TITLE_ABS:(""protist"" AND (""U-to-G"" OR ""T-to-G"") AND ""mitochondrial"" AND ""editing"") AND FIRST_PDATE:[2026-12-17 TO 2026-12-27]",0,
+11,"TITLE_ABS:(""Bacteroides"" AND ""DNA modification"" AND ""RGATCY"") AND FIRST_PDATE:[2026-12-17 TO 2026-12-27]",0,
+28,"TITLE_ABS:(""landfill"" AND ""modified adenine"" AND (virus OR phage)) AND FIRST_PDATE:[2026-12-17 TO 2026-12-27]",0,
+119,"TITLE_ABS:(""Naegleria"" AND ""methylation"" AND (""upstream guanine"" OR ""gapped palindrome"")) AND FIRST_PDATE:[2026-12-17 TO 2026-12-27]",0,

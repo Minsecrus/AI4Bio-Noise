@@ -59,6 +59,7 @@
 
 * **2.4 存量污染下的算法去噪边界、原始库断层与闭环突破（答 Q2 & Q3）**
   - 按[第一问至第四问](RESEARCH_QUESTIONS.md#第一问)追踪旧知识纠错、底层观测的增益、规律发现和知识修订。用同一案例说明每一步得到了什么独立证据，在哪里中断。
+  - **探索性案例**　[H021](../propositions/H021-anomaly-evidence/README.md) 将仍待检验的五条猜想与历史上具体信号获支持、广泛富集被技术因素解释的案例并读。[H022](../propositions/H022-error-information/README.md) 在已知状态上测量[识别信息的增益](../propositions/H022-error-information/results/pairs.png)，在天然样本上区分[位置得分与组间差的可预测性](../propositions/H022-error-information/results/repeats.png)。后者还缺独立逐位置标签。原文核验和项目复算分列，不用这些数据估计整个领域的噪声比例。
   - **6 类污染 × 6 类 AI 方法边界矩阵**：逐格界定有效区 / 窄假设区 / 存量无解区。
     - `M1` 异常筛查盲区：`Chaturvedi 2025`（ASM Imagetwin 全年 2,627 篇试点）证实审图工具仅覆盖半色调图像、无法查折线图/AI 改图。2.2 节中生物医学 AI 撤稿很少涉及图像问题，图像筛查对这类论文能帮上的忙有限；*The BMJ*（2026.01）BERT 分类器在假设真实占比 10% 时 PPV≈0.70，被标记论文中约 30% 可能误报；
     - `M2` 抗噪与 PU 学习窄假设：`Northcutt 2021` 依赖数据无关类条件噪声与无错输入 `x`；`Kiryo 2017` `nnPU` 假定类先验 `π_p` 已知与 SCAR 采样；`Wang 2026`（`ProDTI`）实测在全标注 `Davis` 稀疏态（`c=0.1`）下标准监督与两类纯深度 PU 基线 `F1` 全部崩塌至 `0.000`；

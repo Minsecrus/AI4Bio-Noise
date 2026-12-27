@@ -1,0 +1,11 @@
+case,source,unit,n_a,d_a,n_b,d_b,anchor,label
+5,c5,per_100k,157,100000,6.6,100000,Summary Fig 1b,两条链的异常插入率
+5,c5,per_1000,138,1000,52,1000,Supporting evidence 3 Fig 3a,第一条链的两组错误率
+5,c5,per_1000,109,1000,82,1000,Supporting evidence 3 Fig 3a,另一条链的两组错误率
+10,c10,calls,73,170,2,436,Supporting evidence 2 Fig 2,两条链的错读数
+11,c11,percent,2.55,100,0.23,100,Summary,与所列参照范围上端比较
+28,c28,percent,37,100,13,100,Summary Fig 1b,两类位置错读率
+119,c119,fraction,0.40,1,0.08,1,Supporting evidence 1 Fig 2b,用两组跨次范围最近的端点界定下界
+119,c119,fraction,0.83,1,0.06,1,Supporting evidence 1 Fig 2b,入选位置内的条件比较
+history,PMC10076423,percent,52.79,100,9.21,100,Results Fig 3c,Tombo 阴性对照重现与随机重合
+history,PMC10076423,percent,28.68,100,4.52,100,Results Fig 3c,Nanom6A 阴性对照重现与随机重合

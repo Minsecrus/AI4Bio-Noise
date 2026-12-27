@@ -1,0 +1,2 @@
+n,subset_size,sse_reduction,min_improving_sites,min_outside_share,min_remaining_mse_reduction,improving_sites,largest_subset_gain,sharp_min_outside_share,sharp_min_remaining_mse_reduction
+61163,363,1399.473047,1400,0.7406166551,0.01704725406,36605,103.0066693,0.9263961035,0.02132346016
