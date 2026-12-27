@@ -45,12 +45,13 @@
 * **2.3 三层归因与反例分离：自然复杂度、观测约束还是人为污染？（答 Q1）**
   - [H013 的同口径复核](../propositions/H013-layer-separation/results/layers.md)中，37 条阶梯仅 8 条能比较评估差，均来自两篇论文。0 条能计算遮蔽份额。改训练集同时改变覆盖，换成功判据改变评价任务，重复测量也不能直接充当预测极限。
   - [H014](../propositions/H014-replicate-generalization/README.md)另在相同对象上比较同组合重叠与标签扩充。主面板 10 选 8 时三近邻 MSE 低估 28.7%，外部 GDSC 发布表 716 选 8 时只低估 0.128%。[跨面板模型选择](../propositions/H014-replicate-generalization/results/selection.md)在看过两套结果后增加。区分未测组合与再测同一组合，保留外部排名未反转的反例。
+  - [留板和留组调权检验](../propositions/H014-replicate-generalization/results/weights.md)单列验证目标对预测权重的影响。PRISM 的两种验证均选均值法，允许连续调权后出现 1.50% 的未见组合误差差异。并读 [NCI 分组反例](../propositions/H014-replicate-generalization/nci60/weight_partitions.md)和[非均匀重叠边界](../propositions/H014-replicate-generalization/heterogeneity/README.md)。新材料属于事后探索。
   - 四大递进子领域横向对照（物理约束由强到弱、尺度由分子到人体）：
     1. 静态蛋白结构与对接（`PoseBusters` 暴露加物理校验后 TankBind `59%→5.9%`、低同源 `<30%` 几乎零有效；`AF3` 自承 4.4% 手性违规与静态 apo/holo 坍缩；`Masters 2025` 对抗破坏口袋后 >50% AF3 仍原位放置配体而漏斗元动力学结合概率为 `0.00`；`Flock` 揭露 Negatome v2 7 类非造假策展腐烂 + 无泄漏补负例骤降）；
     2. 单细胞扰动与虚拟细胞（`Ahlmann-Eltze 2025` 证明静态大库预训练不如干预数据线性基线；`Kedzierska 2025` 零样本评测 3,300 万细胞 `scGPT` 不敌简单基线；`Tahoe-100M` 伪批量相关 `0.975` 下衍生表型板间仅 `0.29–0.56` 且 125TB FASTQ 受商业 IP 锁死；`Virtual Cell Challenge` 退守少样本；`Li 2026` *Sci. Adv.* 跨 25 数据集×24 指标发现多数数据集绝对表达 Pearson `>0.95`，可能主要反映基底态相似，并揭露微调 FM 方差压缩及破坏性 scRNA-seq 观测硬约束；`VCBench` 证实嵌入引导 OOD 使 Top-50 DE 骤降 `21%` 而 MSE 反降、简单线性加和排综合第 3）；
     3. 肿瘤分子与临床前研究（RP:CB 仅完成 26% 实验、效应量缩水 85%、复现率 46%；*BMJ* 2026 在假设真实占比 10% 时筛查 PPV≈0.70；*PNAS* 2025 六个 RNA 子领域勘误率持平而撤稿率差 40 倍；`Bik 2016` 的已发表论文重图率为 782/20,621（3.8%），实行发表前审图的 *JCB* 为 0.3%。`Chaturvedi 2025` 按全部接收稿计为 248/6,416（3.87%），原文分母有冲突，两者不能连成时间趋势）；
     4. AI 制药临床 II/III 期转化（`Landrum 2024` 证实 ChEMBL 跨文献合并 `IC50` 有 64% 偏 >0.3 log，最大清洗须弃 99% 数据且 `Ki` 靠人工才揪出单通讯作者 239 个异常 assay；`MELLODDY` 26 亿点跨终点联邦有效但跨化合物融合失败；`Jayatunga 2024` 极小分母 `21/24` 与 `4/10` 及 BCG 背景祛魅；`Rentosertib` IIa 期仅 71 例/12 周/100% 亚裔/高剂量 33% 停药；`Bender 2026` 揭示 TDC 四库仅 0.1% 化合物重合）。
-  - **【图 2 / 表 1】四个子领域可以核实的差值与尚未识别的来源**。候选图见 [H013 的四项对照](../propositions/H013-layer-separation/results/ladders.png) 和 [H014 的重叠概率比较](../propositions/H014-replicate-generalization/results/overlap.png)。
+  - **【图 2 / 表 1】四个子领域可以核实的差值与尚未识别的来源**。候选图见 [H013 的四项对照](../propositions/H013-layer-separation/results/ladders.png)、[H014 的重叠概率比较](../propositions/H014-replicate-generalization/results/overlap.png)和[三个面板的调权结果](../propositions/H014-replicate-generalization/results/weights.png)。
 
 * **2.4 存量污染下的算法去噪边界、原始库断层与闭环突破（答 Q2 & Q3）**
   - **6 类污染 × 6 类 AI 方法边界矩阵**：逐格界定有效区 / 窄假设区 / 存量无解区。

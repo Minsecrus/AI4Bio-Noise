@@ -183,7 +183,7 @@ def report():
         v = values(data, t, "all")[m, 8]
         lines.append(f"| {t} | {m} | {v['clean']:.6f} | {v['random']:.6f} | {v['forced80']:.6f} | "
                      f"{1-v['random']/v['clean']:.3%} | {1-v['forced80']/v['clean']:.2%} |")
-    lines += ["", "按 [Sanger 数据说明](https://depmap.sanger.ac.uk/faqs/)，两个平台分别处理，各平台内共同拟合。"
+    lines += ["", "按 [Sanger 数据说明](https://depmap.sanger.ac.uk/documentation/datasets/drug-sensitivity/)，两个平台分别处理，各平台内共同拟合。"
               "本项目只在拟合结果表上留出，不能保证上游参数排除了目标记录。", "",
               "同组合在另一平台的读数仍携带信息，但检测与拟合条件会变。跨平台读数差不能直接当成测量噪声，"
               "因此不照搬主面板的三批误差分解。", ""]

@@ -1,0 +1,10 @@
+heldout,mixed,count
+3NN,3NN,0
+3NN,1NN,9996
+3NN,mean,0
+1NN,3NN,0
+1NN,1NN,3
+1NN,mean,0
+mean,3NN,0
+mean,1NN,1
+mean,mean,0

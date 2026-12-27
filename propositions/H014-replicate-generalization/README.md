@@ -1,10 +1,10 @@
 # H014 · 训练集里见过同一组合，会怎样改变对新组合的判断？
 
-[主结果](results/report.md) · [外部检验](external/README.md) · [跨面板选模型](results/selection.md) · [异批查询](results/cross_profiles.md) · [板间方差](results/plate_variation.md) · [研究设计](protocol.md) · [数据来源](data/README.md) · [命题索引](../README.md)
+[留出后调权](results/weights.md) · [PRISM](prism/README.md) · [NCI HTS384](nci60/README.md) · [GDSC](external/README.md) · [eLife](results/report.md) · [非均匀重叠](heterogeneity/README.md) · [研究设计](protocol.md) · [数据来源](data/README.md) · [命题索引](../README.md)
 
-**预测未测过的组合时，把同一组合在另一批次的读数放进训练集，可能会让人选错方法。** 在 8 个标签的主分析里，允许重叠选出单近邻，严格留出选出均值基线。把两种选择移到另一个面板，重新在各自的训练数据上预测，单近邻对未见组合的均方误差高 **20.89%**。若目的是预测已测组合的另一次读数，单近邻反而低 **1.99%**。
+**验证时允许训练集见过同一组合，会改变给单近邻的权重，即使最优方法的名称没变。** 在 PRISM 上，严格留出与允许重叠都选出均值法。若允许把单近邻和均值混合，前者给单近邻的平均权重为 8.09%，后者为 22.51%。用这两套权重预测留出板的未见组合，后者的均方误差（MSE）高 **1.50%**。改为预测已见组合的另一次读数，后者低 **2.67%**。
 
-这是基于公开数据的探索性重分析。选模型这项比较在看过两套结果后增加。以下误差和排序来自本项目的模拟拆分，不能据此认定原论文有泄漏。
+这是公开数据的探索性重分析。以下误差和排序来自本项目的拆分，不能据此认定原论文有泄漏。四套数据的终点、预处理和重复结构不同，只在各自面板内比较误差。
 
 ## 先说清将来要预测什么
 
@@ -15,6 +15,36 @@
 - 强制重叠时，训练集一定含有该组合的另一次测量。适用于评估再测预测。
 
 [Wang 等的 eLife 附件 3](https://doi.org/10.7554/eLife.60352)覆盖 26 种药物、10 个细胞系、3 个名义批次，共 86 块板。先在每块板上作归一化，再对同一批的重复板等权平均。终点为本项目定义的相对信号。枚举全部训练子集，轮换三个批次，每次用另两批逐一计分。
+
+## 在其他组调好权重，再看留出组
+
+用八个标签。权重为零时，预测值等于训练标签均值。权重为一时，直接采用单近邻。各折分别按两种验证目标选权，统一在留出的对象上计分。下表给出按 80% 重叠验证选权，相对按严格留出验证选权的变化。正值表示误差升高。
+
+| 测试面板 | 每次从调权数据中排除什么 | 未见组合 MSE | 其中升高 | 已见组合再测 MSE |
+| --- | --- | ---: | ---: | ---: |
+| [PRISM 发布终点](prism/report.md) | 一块来源板及其计分细胞系 | +1.50% | 8/9 板 | −2.67% |
+| [NCI HTS384](nci60/report.md) | 一组十个细胞系 | +1.59% | 3/5 组 | −16.17% |
+| [GDSC 的 LN_IC50](external/report.md) | 一组十个细胞系 | +2.30% | 58/71 组 | −4.47% |
+
+![三个面板上单近邻权重与两类测试误差的变化](results/weights.png)
+
+[调权验证](results/weights.md)是在看到单独方法的结果后提出的。[方案](weight_protocol.md)先固定 PRISM 为这次比较的主判断。九折共 93 个十细胞系组、24,180 个组合。发布终点在重复合并前已做联合校正。随后改用同一批组合的同板对照归一化，未见组合的增幅为 1.55%。NCI 和 GDSC 选权与计分仍共享药物。各折复用材料，不能把它们当作独立研究。
+
+NCI 主分组里有两折方向相反。把 51 个细胞系[随机重分组并逐折重选权重](nci60/weight_partitions.md) 10,000 次，总体未见组合误差有 9,861 次升高，139 次降低。仅 1,064 次五折全部升高。这是固定面板的分组差异。NCI 上即使按严格留出调权，混合方法仍输给三近邻。
+
+**为什么再测也未必该照搬上次的读数？** 当单近邻必然找回自身时，设 V 为训练读数的组内方差，T 为两次读数的组内协方差，均先逐药、逐组、逐方向计算，再等权汇总。八标签下，直接沿用读数相对均值法的再测 MSE 差恰为 7(V−2T)/8。PRISM 的 T/V 只有 0.262，NCI 为 0.816，分处 0.5 的两侧。这个判据只适用于给定条件下均匀抽取、评价同组合再测的情况。见[推导及四套原表核对](results/weights.md)。
+
+## 把 eLife 选出的两个方法直接带到别处
+
+这是另一项比较。先在 eLife 选定方法，再在目标面板用当地的八个训练标签预测。eLife 严格留出选均值法，均匀抽取选单近邻。下表比较这两种固定方法，同时列出各面板重新选方法的结果。GDSC 的比较在看过分数后增加，随后对 [NCI](nci60/protocol.md) 和 [PRISM](prism/protocol.md) 分别在计算预测前固定了主判断，均未做公开预注册。
+
+| 外部面板 | 固定单近邻相对均值的未见 MSE | 固定单近邻相对均值的再测 MSE | 在其余组严格留出 / 允许重叠选出的单独方法 |
+| --- | ---: | ---: | --- |
+| [GDSC](results/selection.md) | +20.89% | −1.99% | 均值 / 三近邻 |
+| [NCI HTS384](nci60/report.md) | +2.54% | −41.57% | 三近邻 / 单近邻 |
+| [PRISM](prism/report.md) | +58.19% | +39.79% | 均值 / 均值 |
+
+NCI 按相同编号、单位及全部五个发布测量点逐一匹配。换一个固定分组，未见组合上的 +2.54% 变为 −2.09%。对[所有分组的 MSE 精确求期望](nci60/partitions.md)再取比，结果为 +2.27%。10,000 次重分组有 2,745 次单近邻胜过均值。因此，固定两种方法的差距比在同一面板内调权的结果更依赖分组。PRISM 的 +58.19% 则是两种外来选择的差距。在 PRISM 内重新从三种方法中选择，两种验证都选均值法，离散选择的代价为零。
 
 ## 同样多的标签，两种评估给出不同结论
 
@@ -29,11 +59,13 @@
 
 在 8 个标签时，单近邻与三近邻的平均误差在 57.4% 重叠概率处打平。**总体排序反转只在 73/260 个组合上逐一成立**，按药物平均为 19/26，按细胞系平均为 8/10。逐个删除药物、细胞系或批次后的 39 次重算都保留总体反转。这些计算共用大量数据。
 
+[非均匀重叠检验](heterogeneity/README.md)表明，57.4% 依赖每个组合等概率命中。固定平均重叠率为 80%，若每个查询分别抽取训练集，单近邻减三近邻的 MSE 差可从 −0.004316 到 +0.003462。若十个查询共享一套训练集，则能用测试结果构造出三种方法分别第一的例子。四种只根据其他药物特征选样的规则在八标签时都保留了单近邻领先。
+
 主设计里，两次完全相同的特征会让单近邻找回自己。为检查这件事，[把训练特征、查询特征和测试标签分到三批](results/cross_profiles.md)后，同细胞系仍有 1,447/1,560 次在全部候选中最相似，六种批次顺序均保留反转。此时打平点为 53.1%。
 
 [随机排名对照](results/ranking.md)把另一种解释也分开了。保留自身优先，打乱所有其他候选的相似度顺序后，主面板仍出现反转。严格留出时，真实相似度排序相对随机单邻居和随机三邻居分别降低 MSE 16.83% 和 12.47%。相似度确实有用，但在这三个候选方法中，8 个标签全部取平均仍略胜。
 
-## 外部数据限定了这个结论
+## GDSC 中，候选池大小改变误差低估幅度
 
 [GDSC1 和 GDSC2](external/README.md) 双向预测排除了主面板的 10 个细胞系。两表对齐后取覆盖高的 26 种药物，共 716 个完整细胞系。主终点为发布的 LN_IC50，另查 AUC。在全部 72,077 对可匹配记录中，放宽相对容差至 10% 仍无一对量程上下限同时匹配。跨平台读数差可能包含检测和拟合差别，无法直接复现主面板的测量噪声估计。
 
@@ -43,7 +75,7 @@
 | 全部 716 个候选，均匀抽取 | 1.12% | 0.128% | 否 |
 | 同一 716 个候选，人为提高重叠率 | 80% | 9.16% | 是 |
 
-严格留出针对已发布的数值表。按 [Sanger 的说明](https://depmap.sanger.ac.uk/faqs/)，每个平台内部共同拟合曲线，两个平台分开处理。我们没有从原始读数重新拟合，不能保证上游参数也排除了目标记录。
+严格留出针对已发布的数值表。按 [Sanger 的说明](https://depmap.sanger.ac.uk/documentation/datasets/drug-sensitivity/)，每个平台内部共同拟合曲线，两个平台分开处理。我们没有从原始读数重新拟合，不能保证上游参数也排除了目标记录。
 
 这里有两个容易混淆的问题。
 
@@ -60,11 +92,11 @@
 
 ## 可以继续推翻的判断
 
-在一份尚未看过的、有同组合重复且量程一致的面板上，先固定十个候选、八个标签、同样三种方法，再检验严格留出选择对新组合是否有较低的外部 MSE。如果持平或更高，就要收窄关于选模型收益的判断。现有研究没有独立机构的前瞻验证，也不涵盖全新药物或全新细胞系。
+下一项可证伪的判断是，换到未参与本次分析的独立数据源，在上游归一化也分离、选权和计分不共用药物及细胞系的条件下，严格留出调权能否继续降低未见组合的总体 MSE。仍固定十选八和两种方法间的单一权重。若持平或更高，则这项外推失败。现有结果没有独立机构的前瞻验证，也不涵盖完全缺少辅助读数的新细胞系或完全没有目标标签的新药物。
 
 ## 复算
 
-在仓库根目录执行。前五条可直接使用仓库中的小表和 Python 标准库。最后两条核对本地原始附件，未缓存时可给提取命令加 `--download`。另见[外部原件和完整复算](external/README.md)。
+在仓库根目录执行。以下分析只需要仓库中的小表和 Python 标准库。原件核对另见 [eLife](data/README.md)、[GDSC](external/README.md)、[NCI](nci60/README.md)、[PRISM](prism/README.md) 及[连续调权](results/weights.md)。完整复算另需 NumPy。
 
 ```powershell
 python -B -X utf8 propositions/H014-replicate-generalization/analyze.py --check
@@ -72,8 +104,17 @@ python -B -X utf8 propositions/H014-replicate-generalization/plate_variation.py 
 python -B -X utf8 propositions/H014-replicate-generalization/external/analyze.py --check
 python -B -X utf8 propositions/H014-replicate-generalization/selection.py --check
 python -B -X utf8 propositions/H014-replicate-generalization/ranking.py --check
-python -B -X utf8 propositions/H014-replicate-generalization/extract.py --check
-python -B -X utf8 propositions/H014-replicate-generalization/verify_independent.py
+python -B -X utf8 propositions/H014-replicate-generalization/heterogeneity/analyze.py --check
+python -B -X utf8 propositions/H014-replicate-generalization/nci60/analyze.py --check
+python -B -X utf8 propositions/H014-replicate-generalization/nci60/partitions.py --check
+python -B -X utf8 propositions/H014-replicate-generalization/prism/analyze.py --check
+python -B -X utf8 propositions/H014-replicate-generalization/weights.py --check
+python -B -X utf8 propositions/H014-replicate-generalization/nci60/weight_partitions.py --check
 ```
 
-去掉各分析命令的 `--check` 可重建报告。用 `python -B -X utf8 propositions/H014-replicate-generalization/plot.py` 重画图，需要 Matplotlib 和中文字体。独立脚本由另一名 AI 编写，从原附件重新读取并穷举，不能替代人工复核。
+去掉各分析命令的 `--check` 可重建报告或派生表。多路 AI 实现用不同算法核对，不能替代人工复核。两幅图另需 Matplotlib 和中文字体。
+
+```powershell
+python -B -X utf8 propositions/H014-replicate-generalization/plot.py
+python -B -X utf8 propositions/H014-replicate-generalization/plot_weights.py
+```
