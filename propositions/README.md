@@ -7,7 +7,7 @@
 | 编号 | 要检验的问题 | 状态 | 当前可读材料 |
 | --- | --- | --- | --- |
 | [H001](H001-retracted-comparisons/README.md) | 移除撤稿来源后，作者分数相对表内最高对照的高低关系会改变吗？ | 已做首轮复算 | [逐表结果与原文入口](H001-retracted-comparisons/results/report.md) |
-| [H002](H002-citation-retention/README.md) | 对齐撤稿年份和论文年龄后，生物医学 AI 论文的引用留存比仍高于肿瘤组吗？ | 候选已复核，缺逐年引文 | [年份分层](../docs/audit/citations.csv) |
+| [H002](H002-citation-retention/README.md) | 对齐撤稿年份和论文年龄后，生物医学 AI 论文的引用留存比仍高于肿瘤组吗？ | 已配对 31 对，差距仍在但集中于一本期刊，归因未定 | [结果与解释](H002-citation-retention/README.md) · [全部数值](H002-citation-retention/results/report.md) |
 | [H003](H003-evaluation-criteria/README.md) | 固定基准样本后，追加物理有效性要求会改变方法间的相对排序吗？ | 找到一对逆转，未穷举 | [原文定位与比较规则](H003-evaluation-criteria/README.md) |
 | [H004](H004-publisher-mix/README.md) | 撤稿原因的学科差异有多依赖出版商构成？ | 已做首轮复算 | [分层数据](H004-publisher-mix/strata.csv) · [计算脚本](H004-publisher-mix/analyze.py) |
 | [H005](H005-cleaning-coverage/README.md) | 清洗改善了一致性，还是筛掉了难以测准的对象？ | 总体已核，缺逐对象误差计数 | [公开资料核查与图表](H005-cleaning-coverage/results/audit.md) |
@@ -18,6 +18,7 @@
 | [H010](H010-rechecking-evidence/README.md) | 回到观测数据重查，能纠正哪些错误，找回哪些信号？ | 已复算两篇，缺纠正与删除的直接比较 | [候选复核、清单交集与外部支持](H010-rechecking-evidence/results/counts.md) |
 | [H011](H011-correction-vs-deletion/README.md) | 对可疑记录，纠正比删除多保住了什么？ | 已算两组改标收益下界，组学删除组结果未明 | [三篇研究的分组比较](H011-correction-vs-deletion/results/comparisons.md) |
 | [H012](H012-anomaly-followup/README.md) | 哪些异常能在新的观察中留下可信信号？ | 筛查 108 条，跟踪 5 条，另查 4 条实验支持的范围 | [逐项证据](H012-anomaly-followup/results/report.md) · [筛查记录](H012-anomaly-followup/results/screening.md) |
+| [H013](H013-layer-separation/README.md) | 报告值、去水分值、测量上限、增数据效应——四层拆开后，人为水分和自然复杂度各占多少？ | 四子领域 37 阶梯已拆层；结构预测可能接近上限（B 级），单细胞指标饱和，对接水分存在但无法定量遮蔽份额，亲和力/药物响应差距未分 | [拆层表](H013-layer-separation/results/layers.md) · [四面板图](H013-layer-separation/results/ladders.png) · [正文](H013-layer-separation/README.md) |
 
 ## 增加一个命题
 
@@ -28,13 +29,15 @@
 
 ## 复查已完成的分析
 
-在仓库根目录运行以下命令。六项分析均使用 Python 标准库，可以离线复算。[全项目审计](../docs/audit/README.md)另列跨表、版本及引文核查。
+在仓库根目录运行以下命令。八项分析均使用 Python 标准库，可以离线复算。[全项目审计](../docs/audit/README.md)另列跨表、版本及引文核查。
 
 ```powershell
 python -X utf8 propositions/H001-retracted-comparisons/analyze.py --check
+python -X utf8 propositions/H002-citation-retention/analyze.py --check
 python -X utf8 propositions/H004-publisher-mix/analyze.py
 python -X utf8 propositions/H005-cleaning-coverage/analyze.py --check
 python -X utf8 propositions/H010-rechecking-evidence/analyze.py --check
 python -X utf8 propositions/H011-correction-vs-deletion/analyze.py --check
 python -X utf8 propositions/H012-anomaly-followup/analyze.py --check
+python -X utf8 propositions/H013-layer-separation/analyze.py --check
 ```
