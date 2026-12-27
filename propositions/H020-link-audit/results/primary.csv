@@ -1,0 +1,4 @@
+panel,seed,scenario,budget,method,baseline,primary,rmse_gain,rmse_gain_se,rmse_result,correct_gain,correct_gain_se,correct_result,both_better
+prism,1701,gap50,500,proportional,srs,1,61.0973012136,16.6227498412,better,0.0000000000,0.0000000000,unresolved,0
+prism,1701,gap50,500,balanced,srs,0,-205.6272971354,17.9766448357,worse,0.0000000000,0.0000000000,unresolved,0
+prism,1701,gap50,500,adaptive,srs,0,-88.9984894767,17.3728921065,worse,0.0000000000,0.0000000000,unresolved,0

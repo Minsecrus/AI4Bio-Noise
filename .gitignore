@@ -28,3 +28,6 @@ data/raw/policies/*.html
 Thumbs.db
 *.tmp
 ~$*.docx
+
+# Private change lists, review sheets, and local demo runs
+/audit_runs/

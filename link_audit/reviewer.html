@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>查源核验 · 离线工作页</title>
+<style>
+@font-face{font-family:Wen;src:local("LXGW WenKai Regular"),local("LXGWWenKai-Regular"),local("霞鹜文楷 Regular")}
+@font-face{font-family:Wen;font-weight:600 900;src:local("LXGW WenKai Medium"),local("LXGWWenKai-Medium"),local("霞鹜文楷 Medium")}
+@font-face{font-family:Numbers;src:local("STIX Two Text Regular"),local("STIXTwoText-Regular");unicode-range:U+0030-0039}
+:root{--ink:#173932;--teal:#126455;--soft:#deeee5;--paper:#fffef8;--line:#abc0b4;--rust:#993d25;--gold:#fff0ce}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{background:#f7f5ec;color:var(--ink);font:18px/1.6 Numbers,Wen,"LXGW WenKai",KaiTi,serif;margin:0 auto;max-width:1120px;padding:24px 30px}
+button,input,textarea{font:inherit;color:inherit}
+button{padding:7px 15px;border:1px solid var(--ink);border-radius:7px;cursor:pointer;background:var(--paper)}
+button:hover{background:var(--soft)}
+button:disabled{opacity:.48;cursor:default}
+button:focus-visible,textarea:focus-visible{outline:3px solid #bd701a;outline-offset:3px}
+.primary{background:var(--teal);color:white;border-color:var(--teal);font-weight:600}
+.primary:hover{background:#15483e}
+.row,header,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.between,header{justify-content:space-between}
+header{border-bottom:2px solid var(--ink);padding-bottom:16px}
+h1,h2,h3,p{margin:0}h1{font-size:30px;letter-spacing:.06em}
+.seal{display:inline-grid;place-items:center;color:#fffdf6;background:var(--rust);height:38px;width:38px;border-radius:8px;transform:rotate(-5deg);border:3px double #fffdf6;font-size:24px}
+.hint,footer{color:#425e54;font-size:16px}
+#intro{display:grid;grid-template-columns:1fr 290px;align-items:center;padding:48px 6%;gap:20px;background:var(--paper);border:1px solid var(--ink);border-radius:12px;margin:35px 0 24px;box-shadow:4px 5px 0 #dce6dd}
+#intro h2{font-size:36px;line-height:1.4;margin:8px 0 17px}
+#intro p{max-width:29em}
+#intro button{margin-top:23px;padding:11px 22px;font-size:20px}
+#intro svg{width:100%;height:auto}
+.kicker{color:var(--rust);font-weight:600;letter-spacing:.07em}
+#status{padding:11px 16px;background:var(--soft);border-left:4px solid var(--teal);margin-top:18px;overflow-wrap:anywhere}
+#status.error,#invalid{background:#ffe6dc;color:#842c17;border-color:var(--rust)}
+#status:empty,#invalid:empty{display:none}
+#summary{padding:20px 0}
+#counter{font-size:25px}
+#meter{display:flex;overflow:hidden;border-radius:5px;margin-top:8px;height:9px;background:#dce2d9}
+#decided{background:var(--teal)}#waiting{background:#c68629}
+#panes{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:22px;align-items:start}
+section,aside{border:1px solid var(--ink);border-radius:10px;overflow:hidden;background:var(--paper)}
+section{padding:23px 26px}
+#sheet{overflow-wrap:anywhere;max-width:28ch}
+#flag{color:var(--rust)}
+nav,.pages{padding:12px 16px}
+nav{background:#e7eee5;border-bottom:1px solid var(--ink)}
+input[type=checkbox]{width:17px;height:17px;accent-color:var(--teal)}
+#list button{width:100%;border:0;border-bottom:1px solid #ccd5ca;border-radius:0;display:flex;align-items:center;gap:11px;text-align:left;padding:9px 15px}
+#list button[aria-current=true]{background:var(--soft);box-shadow:inset 4px 0 var(--teal)}
+.num{min-width:2ch;color:#486053}
+.short{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1}
+.tag{font-size:16px;color:#415c53}
+.ok{color:var(--teal)}.pending{color:#865411}.bad{color:var(--rust)}
+#record{background:#eaf0e8;border-block:1px solid var(--line);padding:12px 15px;font-size:26px;line-height:1.4;overflow-wrap:anywhere;white-space:pre-wrap;margin:12px 0 20px;max-height:160px;overflow:auto;user-select:all}
+textarea{resize:vertical;width:100%;background:white;display:block;border:1px solid var(--teal);padding:10px 13px;border-radius:6px;min-height:56px;margin:7px 0 10px;font-size:21px}
+#invalid{padding:5px 10px;margin-bottom:7px}
+#unknown{background:var(--gold);border-color:#966829}
+#actions{border-top:1px solid var(--line);margin-top:20px;padding-top:18px}
+.small{padding:3px 10px;font-size:16px}
+footer{border-top:1px solid var(--line);padding-top:15px;margin-top:22px;justify-content:space-between}
+kbd{font:inherit;background:#fffef8;border:1px solid var(--line);border-radius:4px;padding:0 5px}
+@media(max-width:780px){body{padding:14px}#intro,#panes{grid-template-columns:100%}#intro{padding:26px 20px}#intro h2{font-size:28px}#intro svg{display:none}section{grid-row:1;padding:17px}header h1{font-size:24px}#sheet{max-width:18ch}#record{font-size:22px}button{padding:7px 10px}}
+</style>
+<header>
+ <div class="row"><span class="seal" aria-hidden="true">核</span><h1>查源核验</h1></div>
+ <div class="row" id="tools" hidden><span id="flag"></span><button id="replace">换一份表</button><button class="primary" id="save">导出草稿</button></div>
+ <span id="local">离线工作页 · 仅在本机处理</span>
+</header>
+<input type="file" id="file" accept=".csv,text/csv" hidden>
+<div id="status" role="status"></div>
+<main>
+<div id="intro">
+ <div><p class="kicker">身份核对</p>
+ <h2>查原始记录，填入对应 ID</h2>
+ <p>打开分配给你的 review.csv，或上次导出的草稿。逐条核对独立来源，证据不足时填问号。完成后导出整张表。</p>
+ <button id="open" class="primary">选择核验表　↗</button></div>
+ <svg viewBox="0 0 300 232" fill="none" stroke="#21483e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+ <path fill="#e2ede0" stroke="none" d="M14 129C1 45 146 6 233 34s78 156-23 170S26 204 14 129Z"/>
+ <g transform="rotate(-9 134 116)"><rect x="55" y="27" width="157" height="181" rx="6" fill="#c7dcd0"/><rect x="69" y="22" width="157" height="181" rx="6" fill="#fffdf4"/>
+ <path d="M89 49h67m-67 9h46M88 77h116M88 109h116M88 141h116M88 173h116M114 77v96"/>
+ <path stroke="#a4442a" stroke-width="3.4" d="m93 92 6 6 10-13m-16 39 6 6 10-13"/><path d="M128 93h48m-48 32h61m-61 31h45"/></g>
+ <path d="m228 165 42 42" stroke-width="13"/><path d="m230 167 40 40" stroke="#d49e55" stroke-width="8"/>
+ <circle cx="208" cy="145" r="44" fill="#fdf5d7"/><circle cx="208" cy="145" r="37" fill="#fffef8"/><path stroke="#126455" stroke-width="5" d="m190 145 13 12 24-26"/>
+ </svg>
+</div>
+<div id="work" hidden>
+ <div id="summary">
+  <div class="row between"><div class="row"><b id="sheet"></b><span id="counter"></span></div><div id="counts"></div></div>
+  <div id="meter"><div id="decided"></div><div id="waiting"></div></div>
+ </div>
+ <div id="panes">
+  <aside>
+   <nav class="row between"><b>记录清单</b><label><input id="filter" type="checkbox"> 只看未填</label></nav>
+   <div id="list"></div>
+   <div class="pages row between"><button class="small" id="back">上一页</button><span id="page"></span><button class="small" id="forward">下一页</button></div>
+  </aside>
+  <section>
+   <div class="row between"><h2 id="position"></h2><button class="small" id="copy">复制记录 ID</button></div>
+   <div id="record" dir="auto"></div>
+   <label for="answer"><b>来源核实的 ID</b></label>
+   <textarea id="answer" rows="1" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off" placeholder="按原件填写，保留前导零"></textarea>
+   <div id="invalid" role="alert"></div>
+   <div class="row between"><span class="hint">查不到或有冲突时填半角问号。</span><button id="unknown">标为未决 ?</button></div>
+   <div id="actions" class="row between"><div class="row"><button id="prev">上一条</button><button id="next">下一条</button></div><button class="primary" id="advance">下一条未填 ↵</button></div>
+  </section>
+ </div>
+ <p class="hint" style="margin-top:16px"><kbd>Enter</kbd> 下一条未填　<kbd>Alt</kbd> + <kbd>↑ / ↓</kbd> 切换记录　<kbd>Ctrl</kbd> + <kbd>S</kbd> 导出当前表</p>
+</div>
+</main>
+<footer><span>页面不联网，不自动保存。离开前请导出并确认下载成功。</span><span>UTF-8 · CSV</span></footer>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const PAGE = 8;
+let rows = [], current = 0, visible = [], dirty = false, busy = false, missing = 0, invalid = 0;
+function say(message, error=false) {
+  $("status").className = error ? "error" : "";
+  $("status").textContent = message;
+}
+function problem(value, record=false) {
+  if (!value) return record ? "记录 ID 为空。" : "";
+  if (value === "？") return "请用半角 ? 表示未决。";
+  if (value === "?" && record) return "记录 ID 不能是问号。";
+  if (/^[=+\-@＝＋－＠]/u.test(value)) return "ID 不能以等号、加减号或 @ 开头，包括全角形式。";
+  if (value !== value.trim()) return "请去掉首尾空白。";
+  if (/[\p{C}\p{Z}]/u.test(value.replaceAll(" ", ""))) return "ID 中有换行、控制符或特殊空白。";
+  return value.length > 131072 && Array.from(value).length > 131072 ? "ID 超过 131072 个字符。" : "";
+}
+// Quoted fields preserve doubled quotes and commas. No ID may contain a line break.
+function parseCSV(text) {
+  const result = [], seen = new Set();
+  const lines = text.split(/\r\n|\n|\r/);
+  if (lines.at(-1) === "") lines.pop();
+  for (let i=0; i<lines.length; ++i) {
+    const line = lines[i], fields = [];
+    function fail(msg) { throw Error("第 " + (i+1) + " 行　" + msg); }
+    let cell="", mode="start";
+    for (const ch of line) {
+      if (mode === "quote") {
+        if (ch === '"') mode="end"; else cell+=ch;
+      } else if (ch === ",") {
+        fields.push(cell); cell=""; mode="start";
+      } else if (ch === '"' && mode !== "plain") {
+        if (mode === "end") cell+='"';
+        mode="quote";
+      } else {
+        if (mode === "end" || ch === '"') fail("引号格式错误。");
+        cell+=ch; mode="plain";
+      }
+    }
+    if (mode === "quote") fail("引号未闭合，或字段含换行。");
+    fields.push(cell);
+    const [id, ref] = fields;
+    if (i === 0) {
+      if (fields.length !== 2 || id!=="record_id" || ref!=="reference_id")
+        fail("请只导入核验表。表头必须为 record_id,reference_id。");
+      continue;
+    }
+    if (fields.length !== 2) fail("每行必须恰有两列。");
+    const reason=problem(id,true) || problem(ref);
+    if (reason) fail(reason);
+    if (seen.has(id)) fail("记录 ID 重复。");
+    seen.add(id);
+    result.push({id,ref,issue:""});
+  }
+  if (!result.length) throw Error("未找到核验记录。");
+  return result;
+}
+function pick() { if (!busy) $("file").click(); }
+$("open").onclick = $("replace").onclick = pick;
+$("file").onchange = async () => {
+  const file=$("file").files[0];
+  $("file").value="";
+  if (!file || busy) return;
+  busy=true;
+  try {
+    const data=await file.arrayBuffer();
+    const incoming=parseCSV(new TextDecoder("utf-8",{fatal:true}).decode(data));
+    if (dirty && !confirm("当前填写内容尚未确认保存。要放弃当前内容，换成另一份表吗？")) return;
+    rows=incoming;
+    dirty=false;
+    $("filter").checked=false;
+    $("intro").hidden=$("local").hidden=true;
+    $("work").hidden=$("tools").hidden=false;
+    $("sheet").textContent=file.name;
+    say("");
+    go(Math.max(0,rows.findIndex(r=>!r.ref)));
+  } catch(e) {
+    say(e instanceof TypeError ? "无法按 UTF-8 解码，请检查文件编码。" : e.message, true);
+  } finally { busy=false; }
+};
+function refresh() {
+  let count=0, unknown=0;
+  visible=[]; missing=0; invalid=0;
+  rows.forEach((r,i)=>{
+    if (r.issue) invalid++;
+    else if (!r.ref) missing++;
+    else if (r.ref==="?") unknown++;
+    else count++;
+    // Keep the active row in view until the reviewer moves on.
+    if (!$("filter").checked || !r.ref || r.issue || i===current) visible.push(i);
+  });
+  const n=rows.length, pos=visible.indexOf(current), offset=PAGE*Math.floor(pos/PAGE);
+  const done=count+unknown;
+  $("flag").textContent=dirty?"有更改待导出":"";
+  $("counter").textContent=done+" / "+n;
+  $("counts").textContent="已填 ID "+count+"　未决 "+unknown+"　未填 "+missing+(invalid?"　需修正 "+invalid:"");
+  $("decided").style.width=(100*count/n)+"%";
+  $("waiting").style.width=(100*unknown/n)+"%";
+  $("save").disabled=!!invalid;
+  $("save").textContent=invalid?"请先修正":missing?"导出草稿":"导出完整表";
+  $("invalid").textContent=rows[current].issue;
+  $("answer").setAttribute("aria-invalid",String(!!rows[current].issue));
+  $("list").replaceChildren();
+  for (const i of visible.slice(offset,offset+PAGE)) {
+    const r=rows[i], b=document.createElement("button");
+    const state=r.issue?["需修正","bad"]:!r.ref?["未填",""]:r.ref==="?"?["未决","pending"]:["已填","ok"];
+    for (const [text,cls] of [[i+1,"num"],[r.id,"short"],[state[0],"tag "+state[1]]]) {
+      const el=document.createElement("span");
+      el.className=cls; el.textContent=text; b.append(el);
+    }
+    b.setAttribute("aria-current", String(i===current));
+    b.onclick=()=>go(i);
+    $("list").append(b);
+  }
+  $("page").textContent=(offset/PAGE+1)+" / "+Math.ceil(visible.length/PAGE)+" 页";
+  $("back").disabled=offset===0;
+  $("forward").disabled=offset+PAGE>=visible.length;
+  $("prev").disabled=pos===0;
+  $("next").disabled=pos===visible.length-1;
+  $("advance").textContent=missing||invalid?"下一条未填 ↵":"核对进度 ↵";
+}
+function go(i) {
+  if (i===undefined) return;
+  current=i;
+  $("position").textContent="记录 "+(i+1);
+  $("record").textContent=rows[i].id;
+  $("answer").value=rows[i].ref;
+  refresh();
+  $("answer").focus({preventScroll:true});
+  $("answer").select();
+}
+function change() {
+  const r=rows[current];
+  if (r.ref===$("answer").value) return;
+  r.ref=$("answer").value;
+  r.issue=problem(r.ref);
+  dirty=true;
+  say("");
+  refresh();
+}
+$("answer").oninput=change;
+$("unknown").onclick=()=>{
+  $("answer").value="?";
+  change();
+  $("answer").focus(); $("answer").select();
+};
+function move(by) { go(visible[visible.indexOf(current)+by]); }
+$("prev").onclick=()=>move(-1);
+$("next").onclick=()=>move(1);
+$("back").onclick=()=>go(visible[Math.floor(visible.indexOf(current)/PAGE)*PAGE-PAGE]);
+$("forward").onclick=()=>go(visible[Math.floor(visible.indexOf(current)/PAGE)*PAGE+PAGE]);
+$("filter").onchange=()=>{
+  if ($("filter").checked) {
+    const i=rows.findIndex(r=>!r.ref||r.issue);
+    if (i>=0) return go(i);
+    $("filter").checked=false;
+    say("没有未填或需要修正的记录。未决条目已标为问号。");
+  }
+  refresh();
+};
+function advance(){
+  for (let step=1;step<=rows.length;step++) {
+    const i=(current+step)%rows.length;
+    if (!rows[i].ref || rows[i].issue) {
+      if (i===current) say("只剩当前记录需要填写或修正。",true);
+      return go(i);
+    }
+  }
+  $("filter").checked=false;
+  refresh();
+  say("整表已填完，含 "+rows.filter(r=>r.ref==="?").length+" 条未决。请核对后导出完整表。");
+  $("save").focus();
+}
+$("advance").onclick=advance;
+$("copy").onclick=async ()=>{
+  try { await navigator.clipboard.writeText(rows[current].id); say("记录 ID 已复制。"); }
+  catch {
+    const range=document.createRange();
+    range.selectNodeContents($("record"));
+    const selection=getSelection(); selection.removeAllRanges(); selection.addRange(range);
+    say("浏览器未允许直接复制。已选中记录 ID，请按 Ctrl+C。");
+  }
+};
+function encode(value) {
+  return /[",]/.test(value) ? '"'+value.replaceAll('"','""')+'"' : value;
+}
+function download() {
+  if (!rows.length || invalid) return;
+  const content=["\ufeffrecord_id,reference_id\r\n"];
+  for (const {id,ref} of rows) content.push(encode(id)+","+encode(ref)+"\r\n");
+  const url=URL.createObjectURL(new Blob(content,{type:"text/csv;charset=utf-8"}));
+  const a=document.createElement("a");
+  a.href=url;
+  a.download=missing?"review-draft.csv":"review-complete.csv";
+  document.body.append(a); a.click(); a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),60000);
+  say("已请求下载 "+a.download+"。"+(missing?"尚有 "+missing+" 条空白，请重新导入草稿继续填写。":"请核对下载文件后交回。"));
+  if (dirty) {
+    $("flag").textContent="待确认保存";
+    const b=document.createElement("button");
+    b.className="small";
+    b.textContent="已确认保存";
+    b.onclick=()=>{dirty=false; refresh(); say("已确认保存本次导出。");};
+    $("status").append(b);
+  }
+}
+$("save").onclick=download;
+addEventListener("beforeunload",e=>{
+  if (dirty) {e.preventDefault(); e.returnValue=true;}
+});
+addEventListener("keydown",e=>{
+  if (!rows.length || e.isComposing || e.keyCode===229) return;
+  if (e.key==="Enter" && e.target===$("answer")) {
+    e.preventDefault(); advance();
+  } else if (e.altKey && ["ArrowUp","ArrowDown"].includes(e.key)) {
+    e.preventDefault(); move(e.key==="ArrowUp"?-1:1);
+  } else if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase()==="s") {
+    e.preventDefault();
+    if (invalid) go(rows.findIndex(r=>r.issue)); else download();
+  }
+});
+</script>
+</html>

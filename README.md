@@ -6,6 +6,10 @@
 
 ## 可直接检验的研究命题
 
+**[修改清单审核工具](link_audit/README.md)**　把拟写入的 ID 修改交给工具抽样，用[离线核验页](link_audit/reviewer.html)独立查源，得到新增、纠正、净增区间和逐条建议。Windows 可双击 [demo.cmd](link_audit/demo.cmd)，也可在仓库根目录运行 `python -X utf8 -m link_audit demo --open`。
+
+[H020 · 核验预算有限，能判断这批修改该不该写入吗？](propositions/H020-link-audit/README.md) 在主模拟中，按票数比例分层把净增估计的均方根误差降低 3.99%，未观察到暂停或放行判断的改善。[另测接近打平的情况](propositions/H020-link-audit/results/boundary.png)，7,545 条提案若只会多错 3 条，随机核验 500 条后证据不足的概率达到 99.37%。
+
 [H019 · 审核者同样准确、同样常达成一致，多数票能否产生相反后果？](propositions/H019-review-dependence/README.md) 即使每张票和每个人的误拒、误放次数都相同，两种可能的真值分配也能让多数票分别减少 3,611 次、增加 1,455 次错链。另用 PRISM 历史读数[重放三张规则票](propositions/H019-review-dependence/results/decisions.png)，比较查分歧与同额随机查源。
 
 [H018 · 留多少原始记录，才能及时发现错链增加？](propositions/H018-monitoring/README.md) 在十轮复核的主模拟中，独立核验预算上限同为工作库的 1%。随机留档的十轮检出率为 22.62%，从实际复核名单抽查为 99.997%。另测[多快能报出](propositions/H018-monitoring/results/timing.png)和[按预测误差报警会误拦多少正确修改](propositions/H018-monitoring/results/proxy.png)。
@@ -75,6 +79,7 @@ AI4Bio-Noise/
 │   └── make_figures.py               # 从封库与实证数据一键生成 5 张核心图表
 ├── figures/                          # 自动导出的高分辨率图表
 ├── propositions/                     # 每项可检验命题及其证据、分析与结果
+├── link_audit/                       # 探索性工具，离线抽样、查源核验、批次报告
 └── report/
     └── final_report_template.md      # 中科大官方结题报告 Markdown 模板
 ```

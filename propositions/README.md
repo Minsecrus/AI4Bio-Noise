@@ -25,6 +25,7 @@
 | [H017](H017-feedback-loop/README.md) | 模型参与十轮复核，库内误差会越来越低，错链却越来越多吗？ | 听从概率 50% 的主情景下，连续八步库内误差下降、错链率上升、留出板旧值重建误差上升。末轮重建略差于冻结组，仍略好于起点 | [逐轮变化](H017-feedback-loop/results/rounds.png) · [听从概率](H017-feedback-loop/results/rates.png) · [对照表](H017-feedback-loop/results/feedback.csv) |
 | [H018](H018-monitoring/README.md) | 留多少原始记录，才能及时发现错链增加？ | 十轮主情景中，以 90% 检出和至多 5% 误报为要求，全库留档、高分歧留档和逐轮抽查最低已测预算依次为 5%、1%、0.5% | [累计检出](H018-monitoring/results/timing.png) · [预测警报](H018-monitoring/results/proxy.png) · [预算对照](H018-monitoring/results/budgets.csv) |
 | [H019](H019-review-dependence/README.md) | 审核者同样准确、同样常达成一致，多数票能否产生相反后果？ | 可以。同一匿名票簿和个人误放、误拒次数，能对应净减少 3,611 次或净增加 1,455 次错链的两种真值分配 | [错型图](H019-review-dependence/results/overlap.png) · [逐票型反例](H019-review-dependence/results/matched.csv) · [读数回放](H019-review-dependence/results/decisions.png) |
+| [H020](H020-link-audit/README.md) | 按票数分层能让修改审核更准吗？ | 主模拟中比例分层让净增估计的均方根误差降低 3.99%，四种方法均正确暂停。临界清单抽查 500 条仍有超过 99% 的概率证据不足 | [审核工具](../link_audit/README.md) · [主对照](H020-link-audit/results/primary.csv) · [预算压力测试](H020-link-audit/boundary.md) |
 
 ## 增加一个命题
 
@@ -35,7 +36,7 @@
 
 ## 复查已完成的分析
 
-在仓库根目录运行以下命令。以下十四项命题可从仓库小表用 Python 标准库离线复算。各目录另列原文或原始工作簿核查步骤。[全项目审计](../docs/audit/README.md)另列跨表、版本及引文核查。
+在仓库根目录运行以下命令。以下十五项命题可从仓库小表用 Python 标准库离线复算。各目录另列原文或原始工作簿核查步骤。[全项目审计](../docs/audit/README.md)另列跨表、版本及引文核查。
 
 ```powershell
 python -X utf8 propositions/H001-retracted-comparisons/analyze.py --check
@@ -67,4 +68,7 @@ python -X utf8 propositions/H016-audit-budget/analyze.py --check
 python -X utf8 propositions/H017-feedback-loop/analyze.py --check
 python -X utf8 propositions/H018-monitoring/analyze.py --check
 python -X utf8 propositions/H019-review-dependence/analyze.py --check
+python -X utf8 propositions/H020-link-audit/analyze.py --check
+python -X utf8 propositions/H020-link-audit/boundary.py --check
+python -X utf8 link_audit/examples/second_reader/verify.py --check
 ```
