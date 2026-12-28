@@ -1,0 +1,4 @@
+group,protein_states,seen_later,seen_twice,conflicts_later,proteins_with_later
+common,91,60,32,11,60
+minor,61,18,7,15,14
+unseen,212,2,1,2,2

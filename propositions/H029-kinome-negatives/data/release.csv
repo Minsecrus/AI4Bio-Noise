@@ -1,0 +1,7 @@
+species,taxid,files,kinases,complete_prefix_rows,prefix_scores
+human,9606,2,372,34,12648
+mouse,10090,2,338,38,12844
+fruit_fly,7227,2,166,75,12450
+worm,6239,2,191,67,12797
+byeast,559292,2,127,99,12573
+fyeast,284812,2,109,115,12535

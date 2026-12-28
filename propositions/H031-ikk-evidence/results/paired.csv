@@ -1,0 +1,13 @@
+cut,missing_sa,n,s92,rows
+15,exclude,0,0,
+15,treat_as_below,7,0,25|63|66|73|84|93|98
+20,exclude,1,1,87
+20,treat_as_below,6,1,25|63|66|73|84|87
+40,exclude,1,1,87
+40,treat_as_below,3,1,25|84|87
+50,exclude,1,1,87
+50,treat_as_below,3,1,25|84|87
+52,exclude,0,0,
+52,treat_as_below,2,0,25|84
+60,exclude,1,0,26
+60,treat_as_below,3,0,25|26|84

@@ -1,0 +1,5 @@
+site,row,modification,wt,sa,pct,candidate,review_assay,final_7L,signor,direct,old_site,later_ikbkb,afk_rank,phosllps_prob
+T8,25,T8,78.3,,100.0,1,reported_similar_to_non_detection,0,SIGNOR-277861,t,0,1,,0.8002
+S92,87,S92,51.19,15.7,87.8,1,supported,1,SIGNOR-277860,t,1,1,36,0.8501
+S180,84,S180|S183,62.15,,100.0,1,reported_not_detected,0,,,0,0,39,0.9431
+S183,26,S183,77.33,59.74,100.0,0,no_site_specific_result_located,0,,,1,0,47,0.9421

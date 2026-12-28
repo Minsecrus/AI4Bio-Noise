@@ -1,0 +1,11 @@
+scope,rows,sites,position_in_prefix,literal_match,normalized_string_match,matching_source_string
+all,326,299,326,2,326,314
+human_label,262,241,262,2,262,254
+human_single,260,239,260,0,260,254
+CDC2,177,177,177,0,177,171
+CDK-family,2,2,2,2,2,0
+CRK7,7,7,7,0,7,7
+p38a,43,43,43,0,43,43
+p38b,6,6,6,0,6,6
+p38d,11,11,11,0,11,11
+p38g,16,16,16,0,16,16

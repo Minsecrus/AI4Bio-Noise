@@ -1,0 +1,21 @@
+id,site,name,scope,pmid,read,evidence,time,rank,old_ranks,anchor
+A007,O15525_S124,BRAF,targeted,25219500,full,upstream,prior,57,27,Fig 3J–K
+A043,P17812_S575,GSK3B,signor,17681942,abstract,unresolved,prior,28,12,摘要
+A052,P20749_S122,IKBKB,signor,28689659,full,unresolved,prior,13,6,IKK phosphorylates Bcl3 Ser446
+A053,P20749_S122,CHUK,signor,28689659,full,unresolved,prior,43,6,IKK phosphorylates Bcl3 Ser446
+A070,P27694_S135,PAK1,signor,33704464,full,partial,prior,119,251|2|11,Fig 5C–D and S5A
+A078,P35236_S246,PRKD1,signor,16479000,abstract,unresolved,prior,68,6,摘要
+A079,P35579_S1943,RIOK1,signor,39488790,full,partial,later_only,134,1,Fig 4D and 4J
+A080,P35659_T67,GSK3B,signor,21282377,full,partial,prior,92,1,Fig 6A–C
+A093,P53004_S230,AKT1,signor,15870194,abstract,unresolved,prior,5,8|190|6|12,摘要
+A095,P54132_T171,CDK2,signor,26028025,abstract,unresolved,prior,2,42,摘要
+A096,P54132_S175,GSK3B,signor,26028025,abstract,unresolved,prior,42,5,摘要
+A102,P67809_S176,PLK1,signor,36805592,full,partial,prior,13,5,Fig 5E
+A117,Q13148_S92,IKBKB,signor,38197897,full,direct,later_only,36,1|3,Fig 4D and 7L
+A141,Q16695_S11,CDK8,signor,18418385,abstract,unresolved,prior,,,摘要
+A151,Q92974_S960,AURKA,signor,17488622,abstract,unresolved,prior,112,7|195,摘要
+A152,Q92974_S960,AURKB,signor,17488622,abstract,unresolved,prior,144,7|195,摘要
+A155,Q96PH1_S544,CAMK2A,signor,21642394,abstract,unresolved,prior,,,摘要
+A161,Q99801_S185,LIMK2,signor,34066036,full,direct,prior,251,3|248,Fig 4A
+A164,Q9BXL7_S559,MAP4K1,signor,19706536,abstract,unresolved,prior,1,11|7,摘要
+A178,Q9Y6K1_S393,PLK1,signor,34051063,full,direct,prior,2,3,Fig 6C–E

@@ -1,0 +1,8 @@
+scope,sites_with_additions,proteins,additions,possible_pairs,additions_per_million,prior,later_only,no_pmid,also_gps5_pair,gps6_position
+same_family,72,49,93,71706,1296.963,75,2,16,0,71
+within_group,22,20,23,359495,63.979,23,0,0,0,18
+between_groups,56,48,63,2040381,30.877,54,2,7,0,48
+cross,78,65,86,2399876,35.835,77,2,7,0,66
+cross_signor,17,16,19,2399876,7.917,17,2,0,0,13
+cross_other_sources,61,50,67,2399876,27.918,60,0,7,0,53
+cross_all_old_retained,74,62,82,2381317,34.435,73,2,7,0,63

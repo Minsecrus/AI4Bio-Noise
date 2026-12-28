@@ -1,0 +1,3 @@
+site,signor,kinase,substrate,pmid,direct,effect,cell,score,phosphosignor,sentence_sha256
+T8,SIGNOR-277861,O14920,Q13148,38197897,t,down-regulates quantity by destabilization,BTO:0002181,0.2,1,f661c6a73edd090df216a224daa0e512c729615654c4d943fb9b341d4988e1e9
+S92,SIGNOR-277860,O14920,Q13148,38197897,t,down-regulates quantity by destabilization,BTO:0002181,0.2,1,f661c6a73edd090df216a224daa0e512c729615654c4d943fb9b341d4988e1e9

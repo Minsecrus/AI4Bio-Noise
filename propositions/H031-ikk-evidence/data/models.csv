@@ -1,0 +1,5 @@
+site,afk_score,afk_rank,afk_n,afk_within,afk_protein_n,ck1a_rank,etd10,phosllps_label,phosllps_prob
+T8,,,,,36,,,func,0.8002
+S92,0.023493,36,372,24,36,1,2.760474,func,0.8501
+S180,0.018497,39,372,26,36,1,1.351338,func,0.9431
+S183,0.009437,47,372,31,36,1,2.772253,func,0.9421

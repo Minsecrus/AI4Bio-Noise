@@ -1,0 +1,365 @@
+protein,gene,model,state,group,history_papers,old,later,conflict,best_pdb,best_resolution,later_pdb
+O14733,MAP2K7,codi,cidi,common,4,4,1,1,7OVI,1.95,7OVI 7OVK 7OVJ
+O14733,MAP2K7,codi,cido,minor,4,1,0,1,,,
+O14733,MAP2K7,codi,codi,unseen,4,0,0,0,,,
+O14733,MAP2K7,codi,codo,unseen,4,0,0,1,,,
+O14757,CHEK1,cidi,cidi,common,34,34,4,0,7SUF,1.48,7SUF 7SUG 8E80 8SIX 8E81 10HZ 10IA 8SIV 8SIW 10HY 7SUI 7SUJ 7SUH
+O14757,CHEK1,cidi,cido,unseen,34,0,0,1,,,
+O14757,CHEK1,cidi,codi,unseen,34,0,0,1,,,
+O14757,CHEK1,cidi,codo,unseen,34,0,0,1,,,
+O14936,CASK,cidi,cidi,common,4,4,0,0,,,
+O14936,CASK,cidi,cido,minor,4,1,1,1,9M6G,1.7,9M6G 9M5Y 8Y68
+O14936,CASK,cidi,codi,unseen,4,0,0,1,,,
+O14936,CASK,cidi,codo,unseen,4,0,0,1,,,
+O14965,AURKA,cidi,cidi,common,27,25,4,0,9RVK,1.789,9RVK 9BZG 7ZTL 8C1F 8C14 8C1G 9S14 9S0W 8C1D 9SV0 8C1H 9S7T 9S1G 9S0K 9S61 8C15 8C1K
+O14965,AURKA,cidi,cido,minor,27,3,0,1,,,
+O14965,AURKA,cidi,codi,unseen,27,0,0,1,,,
+O14965,AURKA,cidi,codo,unseen,27,0,0,1,,,
+O14976,GAK,cidi,cidi,common,3,3,0,0,,,
+O14976,GAK,cidi,cido,unseen,3,0,0,1,,,
+O14976,GAK,cidi,codi,unseen,3,0,0,1,,,
+O14976,GAK,cidi,codo,unseen,3,0,0,1,,,
+O15075,DCLK1,cidi,cidi,common,4,4,0,0,,,
+O15075,DCLK1,cidi,cido,unseen,4,0,0,1,,,
+O15075,DCLK1,cidi,codi,unseen,4,0,0,1,,,
+O15075,DCLK1,cidi,codo,unseen,4,0,0,1,,,
+O15530,PDPK1,cidi,cidi,common,27,25,1,0,8DQT,1.31,8DQT
+O15530,PDPK1,cidi,cido,unseen,27,0,0,1,,,
+O15530,PDPK1,cidi,codi,unseen,27,0,0,1,,,
+O15530,PDPK1,cidi,codo,minor,27,2,0,1,,,
+O43293,DAPK3,cidi,cidi,common,4,4,0,0,,,
+O43293,DAPK3,cidi,cido,unseen,4,0,0,1,,,
+O43293,DAPK3,cidi,codi,unseen,4,0,0,1,,,
+O43293,DAPK3,cidi,codo,unseen,4,0,0,1,,,
+O43353,RIPK2,cidi,cidi,common,3,2,1,0,8X2O,2.26,8X2O
+O43353,RIPK2,cidi,cido,minor,3,1,0,1,,,
+O43353,RIPK2,cidi,codi,unseen,3,0,0,1,,,
+O43353,RIPK2,cidi,codo,unseen,3,0,0,1,,,
+O75385,ULK1,cidi,cidi,common,4,4,1,0,8SV9,2.3,8SV9
+O75385,ULK1,cidi,cido,unseen,4,0,0,1,,,
+O75385,ULK1,cidi,codi,unseen,4,0,0,1,,,
+O75385,ULK1,cidi,codo,unseen,4,0,0,1,,,
+O75460,ERN1,cidi,cidi,common,6,6,0,0,,,
+O75460,ERN1,cidi,cido,unseen,6,0,0,1,,,
+O75460,ERN1,cidi,codi,unseen,6,0,0,1,,,
+O75460,ERN1,cidi,codo,unseen,6,0,0,1,,,
+O96013,PAK4,cidi,cidi,common,12,12,4,0,8AHG,1.885,8AHG 7S48 8AHH 7S46 9WDF 9D53
+O96013,PAK4,cidi,cido,unseen,12,0,0,1,,,
+O96013,PAK4,cidi,codi,unseen,12,0,0,1,,,
+O96013,PAK4,cidi,codo,unseen,12,0,0,1,,,
+O96017,CHEK2,codi,cidi,common,9,9,0,1,,,
+O96017,CHEK2,codi,cido,unseen,9,0,0,1,,,
+O96017,CHEK2,codi,codi,unseen,9,0,0,0,,,
+O96017,CHEK2,codi,codo,unseen,9,0,0,1,,,
+P00519,ABL1,cidi,cidi,minor,14,4,1,0,9YUB,2.1,9YUB
+P00519,ABL1,cidi,cido,common,14,9,0,1,,,
+P00519,ABL1,cidi,codi,minor,14,1,0,1,,,
+P00519,ABL1,cidi,codo,unseen,14,0,0,1,,,
+P00533,EGFR,codi,cidi,minor,34,13,19,1,9MSR,1.93,9MSR 8SC7 9MSS 9OU9 8D73 7T4J 8HV4 8HV5 8HV6 9NIS 9NJN 7ZYN 8F1X 9D3V 9KL4 9PMZ 9WR8 7A6I 7KXZ 7UKV 8D76 8F1Z 8HV1 8HV3 8HV8 9NGP 7VRA 9Q0S 7B85 7U99 7ZYM 8G63 8HV9 9DF2
+P00533,EGFR,codi,cido,unseen,34,0,0,1,,,
+P00533,EGFR,codi,codi,common,34,20,8,0,8A27,1.07,8A27 8A2D 8A2A 8A2B 9GC6 9GC5 7A6J 7A6K 7ZYQ 8FV3 8FV4 9GDV 7LTX 9GC4 9EWS 8TO3
+P00533,EGFR,codi,codo,minor,34,3,0,1,,,
+P04629,NTRK1,cido,cidi,minor,15,4,0,1,,,
+P04629,NTRK1,cido,cido,common,15,12,1,0,8J5X,2.09192247704,8J5X 8J5W
+P04629,NTRK1,cido,codi,unseen,15,0,0,1,,,
+P04629,NTRK1,cido,codo,minor,15,2,0,1,,,
+P06213,INSR,cidi,cidi,common,10,8,0,0,,,
+P06213,INSR,cidi,cido,unseen,10,0,0,1,,,
+P06213,INSR,cidi,codi,minor,10,1,0,1,,,
+P06213,INSR,cidi,codo,minor,10,1,0,1,,,
+P06239,LCK,codi,cidi,common,13,10,0,1,,,
+P06239,LCK,codi,cido,minor,13,2,0,1,,,
+P06239,LCK,codi,codi,unseen,13,0,0,0,,,
+P06239,LCK,codi,codo,minor,13,1,0,1,,,
+P06493,CDK1,codi,cidi,common,3,3,0,1,,,
+P06493,CDK1,codi,cido,unseen,3,0,0,1,,,
+P06493,CDK1,codi,codi,minor,3,1,0,0,,,
+P06493,CDK1,codi,codo,unseen,3,0,0,1,,,
+P07332,FES,cidi,cidi,common,3,3,1,0,8XKP,2.05,8XKP
+P07332,FES,cidi,cido,unseen,3,0,0,1,,,
+P07332,FES,cidi,codi,unseen,3,0,0,1,,,
+P07332,FES,cidi,codo,unseen,3,0,0,1,,,
+P07333,CSF1R,cidi,cidi,minor,5,1,0,0,,,
+P07333,CSF1R,cidi,cido,common,5,4,2,1,8JOT,1.69,8JOT 8CGC
+P07333,CSF1R,cidi,codi,unseen,5,0,0,1,,,
+P07333,CSF1R,cidi,codo,unseen,5,0,0,1,,,
+P07949,RET,cidi,cidi,common,8,8,1,0,7NZN,2.39,7NZN
+P07949,RET,cidi,cido,unseen,8,0,0,1,,,
+P07949,RET,cidi,codi,unseen,8,0,0,1,,,
+P07949,RET,cidi,codo,unseen,8,0,0,1,,,
+P08069,IGF1R,cidi,cidi,common,12,10,0,0,,,
+P08069,IGF1R,cidi,cido,minor,12,2,0,1,,,
+P08069,IGF1R,cidi,codi,unseen,12,0,0,1,,,
+P08069,IGF1R,cidi,codo,unseen,12,0,0,1,,,
+P08581,MET,cidi,cidi,minor,38,3,1,0,9IVB,2.35,9IVB
+P08581,MET,cidi,cido,minor,38,10,5,1,9T08,1.462,9T08 9C1R 7V3R 7V3S 8OV7 8ANS 8AN8
+P08581,MET,cidi,codi,common,38,25,2,1,8AW1,2.14,8AW1 7Y4T 7Y4U 8AU3
+P08581,MET,cidi,codo,minor,38,1,1,1,8OUU,1.77,8OUU 8OUV 8OVZ 8OW3
+P08631,HCK,codi,cidi,minor,6,1,0,1,,,
+P08631,HCK,codi,cido,unseen,6,0,0,1,,,
+P08631,HCK,codi,codi,common,6,5,1,0,9BYJ,1.8,9BYJ
+P08631,HCK,codi,codo,unseen,6,0,0,1,,,
+P10721,KIT,cido,cidi,minor,9,1,1,1,8PQD,1.5,8PQD 8PQA 8PQ9 8PQC 8PQB 8PQF 8PQG
+P10721,KIT,cido,cido,common,9,9,2,0,7ZW8,2.119,7ZW8 35UA
+P10721,KIT,cido,codi,unseen,9,0,0,1,,,
+P10721,KIT,cido,codo,unseen,9,0,0,1,,,
+P11309,PIM1,cidi,cidi,common,54,54,3,0,8R18,1.89,8R18 7QFM 8R1T 8AFR 8R10 8R1N 7Z6U 8R1P 7ZUN
+P11309,PIM1,cidi,cido,unseen,54,0,0,1,,,
+P11309,PIM1,cidi,codi,unseen,54,0,0,1,,,
+P11309,PIM1,cidi,codo,unseen,54,0,0,1,,,
+P11362,FGFR1,cidi,cidi,common,24,23,4,0,9UHI,1.76,9UHI 9VLJ 9UHC 8JMZ 7WCL
+P11362,FGFR1,cidi,cido,minor,24,1,0,1,,,
+P11362,FGFR1,cidi,codi,unseen,24,0,0,1,,,
+P11362,FGFR1,cidi,codo,unseen,24,0,0,1,,,
+P15056,BRAF,codi,cidi,minor,12,1,1,1,9TWB,2.45,9TWB
+P15056,BRAF,codi,cido,common,12,6,1,1,8C7Y,1.65,8C7Y
+P15056,BRAF,codi,codi,minor,12,5,1,0,9BFB,1.92,9BFB
+P15056,BRAF,codi,codo,minor,12,1,1,1,8C7X,1.65,8C7X
+P17612,PRKACA,cidi,cidi,common,12,12,1,0,7Y1G,2.3,7Y1G
+P17612,PRKACA,cidi,cido,unseen,12,0,0,1,,,
+P17612,PRKACA,cidi,codi,unseen,12,0,0,1,,,
+P17612,PRKACA,cidi,codo,unseen,12,0,0,1,,,
+P19784,CSNK2A2,cidi,cidi,common,8,8,6,0,8QCD,1.03,8QCD 8QCG 9R5C 8QBU 9R57 9FBI 9IHI 8Q77 8QF1 8Q9S 9HK5 7XYH
+P19784,CSNK2A2,cidi,cido,unseen,8,0,0,1,,,
+P19784,CSNK2A2,cidi,codi,unseen,8,0,0,1,,,
+P19784,CSNK2A2,cidi,codo,unseen,8,0,0,1,,,
+P21802,FGFR2,cidi,cidi,common,9,9,4,0,10OO,1.85,10OO 8W3D 8W3B 8SWE 9VLM
+P21802,FGFR2,cidi,cido,unseen,9,0,0,1,,,
+P21802,FGFR2,cidi,codi,unseen,9,0,0,1,,,
+P21802,FGFR2,cidi,codo,unseen,9,0,0,1,,,
+P22455,FGFR4,cidi,cidi,common,13,11,6,0,8KH9,1.42,8KH9 8KH8 8KH7 8KH6 7V29 7YC3 9K0J 7WCT 7WCX 7YBX 9K0I 7YBP 7F3M 8W5C 7YBO 7WCW
+P22455,FGFR4,cidi,cido,minor,13,4,0,1,,,
+P22455,FGFR4,cidi,codi,unseen,13,0,0,1,,,
+P22455,FGFR4,cidi,codo,unseen,13,0,0,1,,,
+P24941,CDK2,codi,cidi,minor,124,41,8,1,11GV,1.59,11GV 7QHL 9OB3 7UXI 9GLA 9ET7 9ESJ 9ET2 9ESQ 9ESW 9ESP 9ESL 9ESN 9ESY 9ET1 9ESO 9ESU 9ESK 9ESZ 8H6P 9ESS 9GP3 9ETP
+P24941,CDK2,codi,cido,minor,124,1,0,1,,,
+P24941,CDK2,codi,codi,common,124,88,9,0,7RXO,1.38,7RXO 7ZPC 13GK 7RWF 8RU8 7VDU 8UV0 8FOW 8FP0 7S7A 8FP5 8YPW 7S4T 7S85 7S84 8CUR
+P24941,CDK2,codi,codo,unseen,124,0,0,1,,,
+P25098,GRK2,cidi,cidi,common,5,5,0,0,,,
+P25098,GRK2,cidi,cido,unseen,5,0,0,1,,,
+P25098,GRK2,cidi,codi,unseen,5,0,0,1,,,
+P25098,GRK2,cidi,codo,unseen,5,0,0,1,,,
+P27361,MAPK3,cidi,cidi,common,3,3,1,0,9TU0,2.17,9TU0
+P27361,MAPK3,cidi,cido,unseen,3,0,0,1,,,
+P27361,MAPK3,cidi,codi,unseen,3,0,0,1,,,
+P27361,MAPK3,cidi,codo,unseen,3,0,0,1,,,
+P28482,MAPK1,cidi,cidi,common,30,30,6,0,8AOJ,1.12,8AOJ 8AO5 8AOH 8AOI 8AOG 8AO7 8AOF 8AOA 8AOC 8AOD 8AOB 8AO9 8PT0 8AOE 8AO8 8AO3 8AO2 8PT1 8PT3 8AO6 8AO4 8PSR 8PST 8PT5 8PSW 8U8J 8U8K 7E73 7W5O 7OPM 7E75
+P28482,MAPK1,cidi,cido,unseen,30,0,0,1,,,
+P28482,MAPK1,cidi,codi,unseen,30,0,0,1,,,
+P28482,MAPK1,cidi,codo,unseen,30,0,0,1,,,
+P29317,EPHA2,cidi,cidi,common,5,5,2,0,8BIN,1.5,8BIN 8BIO 8QQY
+P29317,EPHA2,cidi,cido,minor,5,2,1,1,8BOM,1.12,8BOM 8BOH 8BOG 8BOD 8BOI 8BOF 8BOC 8BOK
+P29317,EPHA2,cidi,codi,unseen,5,0,0,1,,,
+P29317,EPHA2,cidi,codo,unseen,5,0,0,1,,,
+P29320,EPHA3,cidi,cidi,common,6,6,0,0,,,
+P29320,EPHA3,cidi,cido,minor,6,2,0,1,,,
+P29320,EPHA3,cidi,codi,unseen,6,0,0,1,,,
+P29320,EPHA3,cidi,codo,unseen,6,0,0,1,,,
+P30291,WEE1,cidi,cidi,common,4,4,2,0,8BJU,1.53,8BJU 9D0S 9D0Q 9D0R
+P30291,WEE1,cidi,cido,unseen,4,0,0,1,,,
+P30291,WEE1,cidi,codi,unseen,4,0,0,1,,,
+P30291,WEE1,cidi,codo,unseen,4,0,0,1,,,
+P31749,AKT1,cidi,cidi,common,9,7,0,0,,,
+P31749,AKT1,cidi,cido,unseen,9,0,0,1,,,
+P31749,AKT1,cidi,codi,unseen,9,0,0,1,,,
+P31749,AKT1,cidi,codo,minor,9,2,2,1,9TMV,1.9,9TMV 8UW7 9TMW 9TMT 9TMY 9TMZ 9TN1 9TN2 9TMU 9TN0 9TN3 9TN4
+P31751,AKT2,cidi,cidi,common,7,6,0,0,,,
+P31751,AKT2,cidi,cido,minor,7,1,0,1,,,
+P31751,AKT2,cidi,codi,unseen,7,0,0,1,,,
+P31751,AKT2,cidi,codo,unseen,7,0,2,1,9C1W,2.0,9C1W 8Q61
+P33981,TTK,cidi,cidi,common,14,14,1,0,7LQD,1.95,7LQD
+P33981,TTK,cidi,cido,unseen,14,0,0,1,,,
+P33981,TTK,cidi,codi,unseen,14,0,0,1,,,
+P33981,TTK,cidi,codo,unseen,14,0,0,1,,,
+P35968,KDR,cidi,cidi,minor,18,2,0,0,,,
+P35968,KDR,cidi,cido,common,18,17,0,1,,,
+P35968,KDR,cidi,codi,minor,18,1,0,1,,,
+P35968,KDR,cidi,codo,unseen,18,0,0,1,,,
+P36897,TGFBR1,cidi,cidi,common,11,11,0,0,,,
+P36897,TGFBR1,cidi,cido,unseen,11,0,0,1,,,
+P36897,TGFBR1,cidi,codi,unseen,11,0,0,1,,,
+P36897,TGFBR1,cidi,codo,unseen,11,0,0,1,,,
+P37173,TGFBR2,cidi,cidi,common,3,3,0,0,,,
+P37173,TGFBR2,cidi,cido,unseen,3,0,0,1,,,
+P37173,TGFBR2,cidi,codi,unseen,3,0,0,1,,,
+P37173,TGFBR2,cidi,codo,unseen,3,0,0,1,,,
+P43405,SYK,codi,cidi,common,25,24,1,1,8BI2,1.508,8BI2
+P43405,SYK,codi,cido,minor,25,1,0,1,,,
+P43405,SYK,codi,codi,minor,25,2,0,0,,,
+P43405,SYK,codi,codo,minor,25,1,0,1,,,
+P45983,MAPK8,cidi,cidi,common,12,12,3,0,12CV,1.5,12CV 11ZL 9FT9 8PTA
+P45983,MAPK8,cidi,cido,unseen,12,0,0,1,,,
+P45983,MAPK8,cidi,codi,unseen,12,0,0,1,,,
+P45983,MAPK8,cidi,codo,unseen,12,0,0,1,,,
+P48730,CSNK1D,cidi,cidi,common,15,15,5,0,8D7O,1.65,8D7O 8D7N 7P7G 7NZY 7P7F 8D7M 8D7P 7QR9 7P7H 7QRA 9B3S
+P48730,CSNK1D,cidi,cido,unseen,15,0,0,1,,,
+P48730,CSNK1D,cidi,codi,unseen,15,0,0,1,,,
+P48730,CSNK1D,cidi,codo,unseen,15,0,0,1,,,
+P49336,CDK8,cidi,cidi,common,10,8,0,0,,,
+P49336,CDK8,cidi,cido,minor,10,3,0,1,,,
+P49336,CDK8,cidi,codi,unseen,10,0,0,1,,,
+P49336,CDK8,cidi,codo,unseen,10,0,0,1,,,
+P49759,CLK1,cido,cidi,common,13,13,1,1,8P08,2.4,8P08
+P49759,CLK1,cido,cido,unseen,13,0,0,0,,,
+P49759,CLK1,cido,codi,unseen,13,0,0,1,,,
+P49759,CLK1,cido,codo,unseen,13,0,0,1,,,
+P49761,CLK3,cidi,cidi,common,5,5,1,0,29MO,2.1,29MO 29MP
+P49761,CLK3,cidi,cido,unseen,5,0,0,1,,,
+P49761,CLK3,cidi,codi,unseen,5,0,0,1,,,
+P49761,CLK3,cidi,codo,unseen,5,0,0,1,,,
+P49841,GSK3B,cidi,cidi,common,22,22,8,0,9X2V,1.39,9X2V 9X2Q 9X2X 7SXJ 9X2W 9X2Y 9X2U 7SXH 8AV1 8DJD 7U2Z 9FR5 9FR6 9FR7 9FR8 8FF8 8DJE 7U31 8DJC
+P49841,GSK3B,cidi,cido,unseen,22,0,0,1,,,
+P49841,GSK3B,cidi,codi,unseen,22,0,0,1,,,
+P49841,GSK3B,cidi,codo,unseen,22,0,0,1,,,
+P51955,NEK2,codi,cidi,unseen,7,0,0,1,,,
+P51955,NEK2,codi,cido,unseen,7,0,0,1,,,
+P51955,NEK2,codi,codi,minor,7,4,0,0,,,
+P51955,NEK2,codi,codo,common,7,5,0,1,,,
+P53350,PLK1,cidi,cidi,common,10,10,1,0,8BJT,2.188,8BJT
+P53350,PLK1,cidi,cido,unseen,10,0,0,1,,,
+P53350,PLK1,cidi,codi,unseen,10,0,0,1,,,
+P53350,PLK1,cidi,codo,unseen,10,0,0,1,,,
+P53355,DAPK1,cidi,cidi,common,11,11,2,0,9INW,1.52,9INW 9INV 8IE6 9INX 8IE8 8IE5 8IE7
+P53355,DAPK1,cidi,cido,unseen,11,0,0,1,,,
+P53355,DAPK1,cidi,codi,unseen,11,0,0,1,,,
+P53355,DAPK1,cidi,codo,unseen,11,0,0,1,,,
+P53779,MAPK10,cidi,cidi,common,30,30,2,0,8BZP,1.86,8BZP 8VNX
+P53779,MAPK10,cidi,cido,unseen,30,0,0,1,,,
+P53779,MAPK10,cidi,codi,unseen,30,0,0,1,,,
+P53779,MAPK10,cidi,codo,unseen,30,0,0,1,,,
+P54760,EPHB4,cidi,cidi,common,9,9,0,0,,,
+P54760,EPHB4,cidi,cido,minor,9,1,0,1,,,
+P54760,EPHB4,cidi,codi,unseen,9,0,0,1,,,
+P54760,EPHB4,cidi,codo,unseen,9,0,0,1,,,
+P54762,EPHB1,cidi,cidi,common,3,3,0,0,,,
+P54762,EPHB1,cidi,cido,unseen,3,0,0,1,,,
+P54762,EPHB1,cidi,codi,unseen,3,0,0,1,,,
+P54762,EPHB1,cidi,codo,unseen,3,0,0,1,,,
+P68400,CSNK2A1,cidi,cidi,common,53,53,17,0,8AEC,1.09,8AEC 7I8N 8AE7 7ZWG 7ZYK 7ZYD 7A4Q 7I85 7ZY0 7ZWE 7ZY2 7ZYO 7Z39 8AEM 8AEK 9H97 7PSU 7X4H 7ZY5 7ZY8 7ZYR 9GCW 9HYH 9FBM 9FBL 8PVO 9RCX 7QGE 7QGD 9QRI 9RCY 8P06 8P07 8P05 8C5Q
+P68400,CSNK2A1,cidi,cido,unseen,53,0,0,1,,,
+P68400,CSNK2A1,cidi,codi,unseen,53,0,0,1,,,
+P68400,CSNK2A1,cidi,codo,unseen,53,0,0,1,,,
+Q00534,CDK6,codi,cidi,unseen,4,0,0,1,,,
+Q00534,CDK6,codi,cido,unseen,4,0,0,1,,,
+Q00534,CDK6,codi,codi,common,4,4,2,0,9D8U,2.0,9D8U 9PE7
+Q00534,CDK6,codi,codo,unseen,4,0,0,1,,,
+Q00535,CDK5,cidi,cidi,common,3,3,1,0,7VDP,2.09,7VDP
+Q00535,CDK5,cidi,cido,unseen,3,0,0,1,,,
+Q00535,CDK5,cidi,codi,unseen,3,0,0,1,,,
+Q00535,CDK5,cidi,codo,unseen,3,0,0,1,,,
+Q02750,MAP2K1,codi,cidi,unseen,9,0,0,1,,,
+Q02750,MAP2K1,codi,cido,unseen,9,0,0,1,,,
+Q02750,MAP2K1,codi,codi,common,9,9,3,0,7XLP,2.1,7XLP 7XNC 7PQV 9TWB
+Q02750,MAP2K1,codi,codo,unseen,9,0,0,1,,,
+Q02763,TEK,cidi,cidi,unseen,3,0,0,0,,,
+Q02763,TEK,cidi,cido,common,3,2,0,1,,,
+Q02763,TEK,cidi,codi,unseen,3,0,0,1,,,
+Q02763,TEK,cidi,codo,minor,3,1,0,1,,,
+Q04771,ACVR1,cidi,cidi,common,10,10,3,0,8R7G,2.09,8R7G 8C7Z 9L04 8C7W
+Q04771,ACVR1,cidi,cido,unseen,10,0,0,1,,,
+Q04771,ACVR1,cidi,codi,unseen,10,0,0,1,,,
+Q04771,ACVR1,cidi,codo,unseen,10,0,0,1,,,
+Q05397,PTK2,cidi,cidi,common,7,5,0,0,,,
+Q05397,PTK2,cidi,cido,minor,7,3,0,1,,,
+Q05397,PTK2,cidi,codi,unseen,7,0,0,1,,,
+Q05397,PTK2,cidi,codo,unseen,7,0,0,1,,,
+Q06187,BTK,codi,cidi,minor,39,5,2,1,8GC8,1.75,8GC8 9YT9
+Q06187,BTK,codi,cido,unseen,39,0,0,1,,,
+Q06187,BTK,codi,codi,common,39,37,11,0,8FLV,1.3,8FLV 8FLN 9Y57 8FLL 7N4Q 9ZQV 7LTZ 8FLH 8EJB 8TU4 9Y56 7N4R 7LTY 8TU3 8GC7 8U2E 8E2M 9Y5B 8U2D 7N4S 8TU5 8FLG
+Q06187,BTK,codi,codo,unseen,39,0,0,1,,,
+Q07912,TNK2,codi,cidi,common,5,4,1,1,7KP6,1.79,7KP6
+Q07912,TNK2,codi,cido,minor,5,1,0,1,,,
+Q07912,TNK2,codi,codi,unseen,5,0,0,0,,,
+Q07912,TNK2,codi,codo,unseen,5,0,0,1,,,
+Q08345,DDR1,cido,cidi,unseen,8,0,0,1,,,
+Q08345,DDR1,cido,cido,common,8,8,1,0,7FEH,1.61,7FEH
+Q08345,DDR1,cido,codi,unseen,8,0,0,1,,,
+Q08345,DDR1,cido,codo,minor,8,1,0,1,,,
+Q08881,ITK,codi,cidi,common,12,7,0,1,,,
+Q08881,ITK,codi,cido,unseen,12,0,0,1,,,
+Q08881,ITK,codi,codi,minor,12,6,0,0,,,
+Q08881,ITK,codi,codo,unseen,12,0,0,1,,,
+Q12866,MERTK,cidi,cidi,unseen,7,0,0,0,,,
+Q12866,MERTK,cidi,cido,minor,7,1,2,1,7XHY,2.16,7XHY 9KRY
+Q12866,MERTK,cidi,codi,common,7,7,1,1,9BHI,2.07,9BHI
+Q12866,MERTK,cidi,codo,minor,7,2,0,1,,,
+Q13153,PAK1,cidi,cidi,common,10,8,0,0,,,
+Q13153,PAK1,cidi,cido,unseen,10,0,0,1,,,
+Q13153,PAK1,cidi,codi,minor,10,1,0,1,,,
+Q13153,PAK1,cidi,codo,minor,10,1,0,1,,,
+Q13164,MAPK7,cidi,cidi,common,3,3,1,0,9LTA,2.33,9LTA
+Q13164,MAPK7,cidi,cido,unseen,3,0,0,1,,,
+Q13164,MAPK7,cidi,codi,unseen,3,0,0,1,,,
+Q13164,MAPK7,cidi,codo,unseen,3,0,0,1,,,
+Q13546,RIPK1,codi,cidi,unseen,4,0,0,1,,,
+Q13546,RIPK1,codi,cido,unseen,4,0,0,1,,,
+Q13546,RIPK1,codi,codi,unseen,4,0,0,0,,,
+Q13546,RIPK1,codi,codo,common,4,4,5,1,7FD0,2.0,7FD0 9GTY 7FCZ 9GTG 8I2N 7XMK 9Q32
+Q13627,DYRK1A,cidi,cidi,common,10,10,3,0,8YEV,2.25152331476,8YEV 7ZH8 7FHS
+Q13627,DYRK1A,cidi,cido,unseen,10,0,0,1,,,
+Q13627,DYRK1A,cidi,codi,unseen,10,0,0,1,,,
+Q13627,DYRK1A,cidi,codo,unseen,10,0,0,1,,,
+Q13882,PTK6,cidi,cidi,unseen,3,0,0,0,,,
+Q13882,PTK6,cidi,cido,unseen,3,0,0,1,,,
+Q13882,PTK6,cidi,codi,common,3,3,0,1,,,
+Q13882,PTK6,cidi,codo,minor,3,1,0,1,,,
+Q14680,MELK,cidi,cidi,common,7,6,0,0,,,
+Q14680,MELK,cidi,cido,minor,7,1,0,1,,,
+Q14680,MELK,cidi,codi,minor,7,1,1,1,9F31,2.0,9F31
+Q14680,MELK,cidi,codo,unseen,7,0,0,1,,,
+Q16539,MAPK14,cidi,cidi,common,85,63,1,0,8X3M,1.85,8X3M
+Q16539,MAPK14,cidi,cido,minor,85,28,1,1,9CJ4,1.8,9CJ4
+Q16539,MAPK14,cidi,codi,minor,85,2,0,1,,,
+Q16539,MAPK14,cidi,codo,unseen,85,0,0,1,,,
+Q16644,MAPKAPK3,cidi,cidi,common,3,3,1,0,7NRB,1.9,7NRB
+Q16644,MAPKAPK3,cidi,cido,unseen,3,0,0,1,,,
+Q16644,MAPKAPK3,cidi,codi,unseen,3,0,0,1,,,
+Q16644,MAPKAPK3,cidi,codo,unseen,3,0,0,1,,,
+Q5TCY1,TTBK1,cidi,cidi,common,3,3,2,0,7ZHP,1.8,7ZHP 7ZHQ 7ZHN 7Q8W 7ZHO 7Q8V
+Q5TCY1,TTBK1,cidi,cido,unseen,3,0,0,1,,,
+Q5TCY1,TTBK1,cidi,codi,unseen,3,0,0,1,,,
+Q5TCY1,TTBK1,cidi,codo,unseen,3,0,0,1,,,
+Q8NB16,MLKL,codi,cidi,common,6,4,1,1,8SLZ,2.3,8SLZ
+Q8NB16,MLKL,codi,cido,unseen,6,0,0,1,,,
+Q8NB16,MLKL,codi,codi,minor,6,2,0,0,,,
+Q8NB16,MLKL,codi,codo,unseen,6,0,0,1,,,
+Q92918,MAP4K1,codi,cidi,minor,4,2,4,1,9CZX,1.464,9CZX 7R9N 9NC2 9CZW 9CZT 8FH4 8FJZ 9D00 7R9T 8FKO 7R9P
+Q92918,MAP4K1,codi,cido,unseen,4,0,0,1,,,
+Q92918,MAP4K1,codi,codi,common,4,3,1,0,7R9L,2.332,7R9L
+Q92918,MAP4K1,codi,codo,unseen,4,0,0,1,,,
+Q96RR4,CAMKK2,cidi,cidi,common,4,4,1,0,8TUC,1.5,8TUC
+Q96RR4,CAMKK2,cidi,cido,unseen,4,0,0,1,,,
+Q96RR4,CAMKK2,cidi,codi,unseen,4,0,0,1,,,
+Q96RR4,CAMKK2,cidi,codo,unseen,4,0,0,1,,,
+Q96SB4,SRPK1,cidi,cidi,common,6,6,1,0,7ZKS,2.28,7ZKS
+Q96SB4,SRPK1,cidi,cido,unseen,6,0,0,1,,,
+Q96SB4,SRPK1,cidi,codi,unseen,6,0,0,1,,,
+Q96SB4,SRPK1,cidi,codo,unseen,6,0,0,1,,,
+Q99683,MAP3K5,cidi,cidi,common,6,6,0,0,,,
+Q99683,MAP3K5,cidi,cido,unseen,6,0,0,1,,,
+Q99683,MAP3K5,cidi,codi,unseen,6,0,0,1,,,
+Q99683,MAP3K5,cidi,codo,unseen,6,0,0,1,,,
+Q9H4A3,WNK1,codi,cidi,unseen,3,0,0,1,,,
+Q9H4A3,WNK1,codi,cido,unseen,3,0,0,1,,,
+Q9H4A3,WNK1,codi,codi,common,3,3,0,0,,,
+Q9H4A3,WNK1,codi,codo,unseen,3,0,0,1,,,
+Q9NWZ3,IRAK4,cidi,cidi,common,18,18,9,0,8UCC,1.8,8UCC 8UCB 9R9K 9R9G 9PSS 8TVN 9NA2 8TX0 7QG1 8V2F 8TVM 7QG3 9PST 9NA6 7QG5 9R9J 8V2L 9PSU 8DKS
+Q9NWZ3,IRAK4,cidi,cido,minor,18,1,0,1,,,
+Q9NWZ3,IRAK4,cidi,codi,unseen,18,0,0,1,,,
+Q9NWZ3,IRAK4,cidi,codo,unseen,18,0,0,1,,,
+Q9NYL2,MAP3K20,cidi,cidi,unseen,3,0,0,0,,,
+Q9NYL2,MAP3K20,cidi,cido,unseen,3,0,0,1,,,
+Q9NYL2,MAP3K20,cidi,codi,common,3,3,1,1,7YAW,2.1,7YAW
+Q9NYL2,MAP3K20,cidi,codo,unseen,3,0,0,1,,,
+Q9UM73,ALK,cidi,cidi,common,20,20,2,0,8ARJ,1.645,8ARJ 7R7K 7R7R
+Q9UM73,ALK,cidi,cido,minor,20,2,0,1,,,
+Q9UM73,ALK,cidi,codi,unseen,20,0,0,1,,,
+Q9UM73,ALK,cidi,codo,unseen,20,0,0,1,,,
+Q9Y5S2,CDC42BPB,cidi,cidi,common,3,3,0,0,,,
+Q9Y5S2,CDC42BPB,cidi,cido,unseen,3,0,0,1,,,
+Q9Y5S2,CDC42BPB,cidi,codi,unseen,3,0,0,1,,,
+Q9Y5S2,CDC42BPB,cidi,codo,unseen,3,0,0,1,,,
+Q9Y6E0,STK24,cidi,cidi,common,4,4,2,0,8QLT,1.47,8QLT 8QLS 8BZI 8QLR
+Q9Y6E0,STK24,cidi,cido,unseen,4,0,0,1,,,
+Q9Y6E0,STK24,cidi,codi,unseen,4,0,1,1,8QLQ,1.64,8QLQ
+Q9Y6E0,STK24,cidi,codo,unseen,4,0,0,1,,,

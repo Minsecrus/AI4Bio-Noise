@@ -14,6 +14,16 @@
 
 ## 单项研究与辅助成果
 
+**[IKKβ 的两个直接关系标签，实验依据一样吗？](propositions/H031-ikk-evidence/README.md)**　H031 找到审稿中并列的三个检测。S92 有直接体外支持，T8 和 S180 未获同等支持，T8 与 S92 在 SIGNOR 的直接关系字段却相同。另从补表复算 3,984 条背景肽段，核对图注和方法段的细胞来源出入。[证据图](propositions/H031-ikk-evidence/results/evidence.png) · [审稿时间线](propositions/H031-ikk-evidence/evidence.md) · [背景核对](propositions/H031-ikk-evidence/results/background.csv)
+
+**[找到了旧激酶，还会漏掉哪一种？](propositions/H030-kinome-cases/README.md)**　H030 追查第 2、36、251 名的三条关系。AFK 前十在三处都找到旧酶，仅一处找到跨家族增录酶。追到一次审稿后补做的直接实验、一张依赖比较背景的定量图，以及一处选点理由与参考序列的差异。[比较图](propositions/H030-kinome-cases/results/cases.png) · [三条证据](propositions/H030-kinome-cases/evidence.md) · [70 个位点](propositions/H030-kinome-cases/results/coverage.csv)
+
+**[Gemini 筛掉的 1,689 个 AFK 候选负例里，有多少是真的？](propositions/H029-kinome-negatives/README.md)**　H029 核查预印本和公开图谱，仍缺逐项删留决定。另在两版 OmniPath 中找到 86 条跨家族增录，核到直接证据的三条在 AFK 中排第 2、36、251。它们的筛选身份未知。[分母与排名图](propositions/H029-kinome-negatives/results/families.png) · [公开资料边界](propositions/H029-kinome-negatives/availability.md) · [逐项判读](propositions/H029-kinome-negatives/data/review.csv)
+
+**[同一种蛋白出现不同构象，补上条件能预测哪一种吗？](propositions/H028-conditions/README.md)**　H028 复算 31 种激酶的 264 条后期结构。蛋白等权时，加入构建体和结晶记录，四类概率误差从 0.518 到 0.526。再加测后的晶格信息，降到 0.458。逐条区分的收益集中在少数蛋白。[比较图](propositions/H028-conditions/results/conditions.png) · [Gemini 与 AlphaFold 的四项合作证据](propositions/H028-conditions/deepmind.md) · [CASP17 成对估读](propositions/H028-conditions/results/casp.png)
+
+**[用一个模型预测查错，会不会误伤少数状态？](propositions/H027-rare-states/README.md)**　H027 在 10 种人类激酶中各选两种后来再现的构象。单个预测与历史少数状态分歧 10/10，与历史多数状态分歧 3/10。收紧历史分类条件后有两例反向。真实纠错工具的分组误报率仍未知。[逐对比较图](propositions/H027-rare-states/results/pairs.png) · [局部拟合](propositions/H027-rare-states/results/density.csv) · [实际警报核对](propositions/H027-rare-states/data/crosswalk.csv)
+
 **[当模型不同意训练基准，后来哪边得到支持？](propositions/H026-training-labels/README.md)**　H026 追踪 1,233 个可唯一定位的酵母训练负例。按公开程序推定的行序，模型判阳组后来同位置入表 12/333，判阴组 0/900。另有 5 个旧表外位置获直接验证，后来名单仅指到其中 1 个。[对照图](propositions/H026-training-labels/results/labels.png) · [行序限制](propositions/H026-training-labels/data/README.md) · [四个旧正例的直接复核](propositions/H026-training-labels/history.md)
 
 **[旧表优先，能多找到什么，又会漏掉什么？](propositions/H025-old-labels/README.md)**　H025 固定 206 个复查名额。优先旧标记让后续总命中从 50 增至 79，来自旧表外的命中从 31 降至 13。若只找表外线索，筛掉一类复算误报再等额补齐，命中从 33 降至 16，随机换出同量再补齐的期望为 19.10。[名额比较图](propositions/H025-old-labels/results/budget.png) · [历史证据与局限](propositions/H025-old-labels/data/README.md)

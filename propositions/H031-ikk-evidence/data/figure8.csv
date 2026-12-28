@@ -1,0 +1,7 @@
+panel,group,object,positive,n,printed_pct
+A,control,nuclear,0,56,0
+C,ALS_motor,skein,28,70,40
+D,ALS_motor,dot,6,8,75
+E,ALS_motor,round,29,34,85
+F,ALS_motor,granular,0,27,0
+G,ALS_glia,GCI,44,55,80

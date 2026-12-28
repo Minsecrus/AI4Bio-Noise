@@ -1,0 +1,21 @@
+id,pmid,scope,read,anchor,evidence,note
+A007,25219500,targeted,full,Fig 3J–K,upstream,作者把 BRAF 放在上游。直接作用于 MAFG S124 的证据给了 ERK1。没有据此否定 BRAF 的一切可能作用。
+A043,17681942,signor,abstract,摘要,unresolved,摘要将 S575 描述为 S571 磷酸化的前提。直接归于 GSK3 的主要位置是 S571。
+A052,28689659,signor,full,IKK phosphorylates Bcl3 Ser446,unresolved,正文把 IKK 与 S446 联系起来。S122 对应关系和激酶亚型未核准。
+A053,28689659,signor,full,IKK phosphorylates Bcl3 Ser446,unresolved,同篇。正文讨论了 IKK1 与 IKK2 归属的不确定性。未核准 S122。
+A070,33704464,signor,full,Fig 5C–D and S5A,partial,体外支持 PAK1 对 RPA1 的作用。直接对照是两处一起改变。细胞内有单位置证据。
+A078,16479000,signor,abstract,摘要,unresolved,摘要指向 PKC theta 和 S225。未核实 PRKD1 与 S246 的精确归属及编号换算。
+A079,39488790,signor,full,Fig 4D and 4J,partial,细胞内 MYH9 S1943 信号依赖 RIOK1 活性。未据此认定该酶单独直接作用。
+A080,21282377,signor,full,Fig 6A–C,partial,有 GSK3 相关证据及包含 T67 的两处共同改变。未单独分离 T67。
+A093,15870194,signor,abstract,摘要,unresolved,摘要涉及多项磷酸化与自磷酸化。未核准 AKT1 对 S230 的直接作用。
+A095,26028025,signor,abstract,摘要,unresolved,两种激酶与两处位置在同一句中。未核准 CDK2 对 T171 的单独作用。
+A096,26028025,signor,abstract,摘要,unresolved,同篇。未核准 GSK3B 对 S175 的单独作用。
+A102,36805592,signor,full,Fig 5E,partial,作者主张直接作用。细胞内 S174 与 S176 均变化。未据此确认单酶与单位置直接对照。
+A117,38197897,signor,full,Fig 4D and 7L,direct,作者报告 IKKβ 对 TDP-43 S92 的直接体外作用。另有细胞证据且受定位限制。
+A141,18418385,signor,abstract,摘要,unresolved,摘要指向组蛋白 H3 的 S10。尚未核准特定变体与起始残基编号。
+A151,17488622,signor,abstract,摘要,unresolved,摘要列多种激酶。未核准 AURKA 对 S960 的精确归属。有勘误且未确认内容。
+A152,17488622,signor,abstract,摘要,unresolved,同篇。未核准 AURKB 对 S960 的精确归属。有勘误且未确认内容。
+A155,21642394,signor,abstract,摘要,unresolved,摘要列多个位置。未核准 S544 与原文编号和异构体对应。
+A161,34066036,signor,full,Fig 4A,direct,作者报告 LIMK2 体外对照支持 NKX3.1 S185。2026 年勘误列出的分图不含 4A。
+A164,19706536,signor,abstract,摘要,unresolved,摘要给出一组其他编号。未核准 S559 与其精确对应。
+A178,34051063,signor,full,Fig 6C–E,direct,作者报告 PLK1 直接作用于 DNMT3A 片段并定位 S393。2022 年勘误修正作者名。

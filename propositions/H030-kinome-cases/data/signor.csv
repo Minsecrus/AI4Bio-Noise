@@ -1,0 +1,4 @@
+id,signor,kinase,site,pmid,human_window_matches,organism,cell_line
+A178,SIGNOR-279552,P53350,Q9Y6K1_S393,34051063,1,Homo sapiens,
+A117,SIGNOR-277860,O14920,Q13148_S92,38197897,1,Homo sapiens,HEK-293T Cell
+A161,SIGNOR-278951,P53671,Q99801_S185,34066036,1,Homo sapiens,

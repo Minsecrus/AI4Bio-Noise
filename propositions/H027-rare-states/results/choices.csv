@@ -1,0 +1,6 @@
+method,pairs,common,minor,gap
+least_frequent,10,0.3,1.0,0.7
+minimum,10,0.3,0.8,0.5
+maximum,10,0.3,1.0,0.7
+equal,10,0.3,0.93333333,0.63333333
+papers,10,0.3,0.95238095,0.65238095

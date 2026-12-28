@@ -1,0 +1,7 @@
+scope,drop_one,distinct,min_record_pct,max_record_pct,all_missing_fail_pct,all_missing_hit_pct
+all,kinase,54,63.2266,65.3359,20.9302,30.2326
+all,substrate,59,63.032,65.3525,20.9302,30.2326
+signor_1,kinase,13,48.7393,61.9231,21.0526,31.5789
+signor_1,substrate,14,48.7393,64.5337,21.0526,31.5789
+signor_0,kinase,47,63.602,66.1477,20.8955,29.8507
+signor_0,substrate,46,63.5436,66.1477,20.8955,29.8507

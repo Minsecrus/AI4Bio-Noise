@@ -1,0 +1,217 @@
+pdb,s1_rows,event,date,version,successor,ordinal,provider,type,description,atom_site
+1BE3,3,major,2026-08-12,2.0,,5,repository,Remediation,Metalloprotein remediation,0
+1BGY,5,major,2026-08-12,2.0,,6,repository,Remediation,Metalloprotein remediation,0
+1FFT,2,major,2026-08-12,2.0,,7,repository,Remediation,Metalloprotein remediation,0
+1LKX,4,major,2026-08-12,2.0,,6,repository,Remediation,Metalloprotein remediation,0
+1S5L,7,major,2024-12-25,3.0,,6,,,,0
+1S5L,7,major,2026-08-12,4.0,,7,repository,Remediation,Metalloprotein remediation,0
+1SQQ,1,major,2026-08-12,3.0,,7,repository,Remediation,Metalloprotein remediation,0
+1VF5,1,major,2025-12-24,3.0,,6,,,,1
+1VF5,1,major,2026-08-12,4.0,,7,repository,Remediation,Metalloprotein remediation,0
+1ZRT,6,major,2026-08-12,3.0,,7,repository,Remediation,Metalloprotein remediation,0
+2BCC,1,major,2026-09-30,3.0,,10,,,,1
+2D2C,1,major,2024-10-23,2.0,,5,,,,0
+2D2C,1,major,2025-12-24,3.0,,6,,,,1
+2D2C,1,major,2026-08-12,4.0,,7,repository,Remediation,Metalloprotein remediation,0
+2O01,1,major,2024-12-25,3.0,,6,,,,1
+2UU9,1,major,2026-06-24,3.0,,7,,,,1
+2UUC,1,major,2026-06-24,3.0,,7,,,,1
+2V6E,2,major,2026-09-02,2.0,,5,repository,Remediation,Metalloprotein remediation,0
+2WSC,2,major,2025-04-09,3.0,,6,,,,0
+2WSC,2,major,2025-10-01,4.0,,7,,,,1
+2WSE,1,major,2025-04-09,6.0,,11,,,,0
+2WSE,1,major,2025-10-01,7.0,,12,,,,1
+2WSF,3,major,2025-04-09,5.0,,7,,,,0
+2WSF,3,major,2025-10-01,6.0,,8,,,,1
+3J9Y,3,major,2026-07-01,3.0,,8,,,,1
+3KQ4,3,major,2026-08-12,3.0,,7,repository,Remediation,Metalloprotein remediation,0
+3M3Y,1,major,2026-08-12,2.0,,5,repository,Remediation,Metalloprotein remediation,0
+3PMQ,5,major,2026-08-12,2.0,,5,repository,Remediation,Metalloprotein remediation,0
+3PTO,5,major,2026-08-12,2.0,,4,repository,Remediation,Metalloprotein remediation,0
+3PTX,5,major,2026-08-12,2.0,,4,repository,Remediation,Metalloprotein remediation,0
+3PU0,5,major,2026-08-12,2.0,,6,repository,Remediation,Metalloprotein remediation,0
+3PU1,5,major,2026-08-12,2.0,,6,repository,Remediation,Metalloprotein remediation,0
+3PU4,5,major,2026-08-12,2.0,,6,repository,Remediation,Metalloprotein remediation,0
+3U5Z,2,major,2026-08-12,2.0,,3,repository,Remediation,Metalloprotein remediation,0
+4D6T,1,major,2026-09-02,3.0,,5,repository,Remediation,Metalloprotein remediation,0
+4D6U,1,major,2026-09-02,3.0,,7,repository,Remediation,Metalloprotein remediation,0
+4FXG,4,obsolete,2023-03-01,,5JPM,,,,,
+4FXK,2,obsolete,2023-03-01,,5JPN,,,,,
+4MMX,1,major,2025-03-26,3.0,,7,author,Coordinate replacement,Ligand geometry,1
+4P6V,5,obsolete,2023-07-12,,8ACY,,,,,
+4U3N,6,major,2025-12-17,2.0,,7,,,,1
+4WGV,2,obsolete,2023-02-22,,5M94,,,,,
+4WGW,2,obsolete,2023-02-22,,5M95,,,,,
+4XAM,2,obsolete,2023-03-15,,5JTW,,,,,
+4XE5,1,major,2026-08-26,2.0,,8,repository,Remediation,Metalloprotein remediation,1
+4YD9,2,major,2025-09-17,3.0,,6,,,,1
+5DOX,2,major,2024-12-25,2.0,,8,,,,1
+5EL5,15,major,2026-09-23,2.0,,5,repository,Remediation,Metalloprotein remediation,1
+5ESY,1,obsolete,2023-01-18,,8F9Y,,,,,
+5GM6,4,major,2024-11-13,2.0,,4,,,,0
+5GUP,7,major,2025-04-09,2.0,,8,,,,1
+5GUP,7,major,2026-08-12,3.0,,10,repository,Remediation,Metalloprotein remediation,0
+5IQR,2,major,2026-06-24,4.0,,38,,,,1
+5IT7,4,major,2025-10-01,2.0,,49,,,,1
+5IT8,1,major,2026-07-01,3.0,,8,,,,1
+5J7L,1,major,2026-07-01,4.0,,8,,,,1
+5J88,1,major,2025-02-12,2.0,,5,,,,0
+5J88,1,major,2026-07-01,3.0,,7,,,,1
+5J8A,1,major,2025-02-12,2.0,,4,,,,0
+5J8A,1,major,2026-07-01,3.0,,6,,,,1
+5JC9,1,major,2025-02-12,2.0,,4,,,,0
+5JC9,1,major,2026-07-01,3.0,,6,,,,1
+5JTE,1,major,2026-06-24,3.0,,20,,,,1
+5JU8,1,major,2026-06-24,3.0,,20,,,,1
+5KCR,2,major,2026-07-01,3.0,,20,,,,1
+5KCS,3,major,2026-07-01,3.0,,17,,,,1
+5L3P,2,major,2026-06-24,3.0,,23,,,,1
+5LKS,4,major,2025-10-01,2.0,,16,,,,1
+5LMO,1,major,2025-12-17,2.0,,25,,,,1
+5LZA,2,major,2026-06-24,3.0,,32,,,,1
+5LZC,3,major,2026-06-24,3.0,,38,,,,1
+5LZD,3,major,2026-06-24,3.0,,38,,,,1
+5LZE,2,major,2026-06-24,3.0,,50,,,,1
+5LZF,1,major,2026-06-24,3.0,,38,,,,1
+5M32,11,major,2025-04-09,2.0,,14,,,,1
+5MDW,1,major,2026-06-24,3.0,,37,,,,1
+5MDY,1,major,2026-06-24,3.0,,34,,,,1
+5MDZ,1,major,2026-06-24,3.0,,44,,,,1
+5N61,6,major,2025-12-17,2.0,,35,,,,0
+5NP6,2,major,2026-06-24,3.0,,7,,,,1
+5OT7,10,major,2025-10-01,2.0,,28,,,,1
+5T89,1,major,2025-10-01,3.0,,7,,,,1
+5TGA,3,major,2025-12-17,2.0,,4,,,,1
+5TX1,15,obsolete,2025-09-03,,7TAU,,,,,
+5VJH,1,major,2024-12-25,3.0,,4,,,,1
+5VN8,3,major,2024-12-25,3.0,,7,,,,1
+5VYA,1,major,2024-12-25,3.0,,4,,,,1
+5WDT,2,major,2026-07-01,3.0,,73,,,,1
+5WE4,2,major,2026-07-01,3.0,,65,,,,1
+5WE6,1,major,2026-07-01,3.0,,65,,,,1
+5WF0,2,major,2026-07-01,3.0,,64,,,,1
+5WFK,2,major,2026-07-01,3.0,,57,,,,1
+5WFS,2,major,2026-07-01,3.0,,65,,,,1
+5XTC,1,major,2025-04-09,2.0,,5,,,,1
+5XTD,4,major,2025-04-09,2.0,,6,,,,1
+5XTE,1,major,2025-04-09,2.0,,6,,,,1
+5XTE,1,major,2026-08-12,3.0,,7,repository,Remediation,Metalloprotein remediation,0
+5XTH,5,major,2025-04-09,2.0,,5,,,,1
+5XTH,5,major,2026-08-12,3.0,,7,repository,Remediation,Metalloprotein remediation,0
+5Y6P,2,major,2025-09-17,2.0,,3,,,,1
+5YQ7,1,major,2025-06-25,2.0,,3,,,,1
+5ZGB,1,major,2024-11-06,2.0,,17,,,,0
+5ZGB,1,major,2026-08-12,3.0,,23,repository,Remediation,Metalloprotein remediation,0
+5ZGH,1,major,2024-11-06,2.0,,6,,,,0
+5ZGH,1,major,2026-08-12,3.0,,8,repository,Remediation,Metalloprotein remediation,0
+6ADQ,4,major,2026-08-12,2.0,,27,repository,Remediation,Metalloprotein remediation,0
+6AGU,1,obsolete,2023-08-02,,7YM5,,,,,
+6BJY,5,major,2026-08-12,2.0,,4,repository,Remediation,Metalloprotein remediation,0
+6BTM,1,major,2026-08-12,4.0,,8,repository,Remediation,Metalloprotein remediation,0
+6C4I,1,major,2026-07-01,3.0,,26,,,,1
+6CNJ,3,major,2024-12-25,3.0,,10,,,,1
+6CNK,2,major,2024-12-25,3.0,,10,,,,1
+6E1P,4,major,2024-12-25,2.0,,4,,,,1
+6EDU,3,major,2024-12-25,3.0,,5,,,,1
+6F0K,2,major,2026-08-26,3.0,,19,repository,Remediation,Metalloprotein remediation,0
+6FOS,3,major,2025-04-09,2.0,,3,,,,0
+6FRK,2,major,2025-10-01,2.0,,19,,,,1
+6FTI,5,major,2025-10-01,4.0,,39,,,,1
+6G90,4,major,2024-10-23,2.0,,2,,,,0
+6GAW,2,major,2026-06-24,2.0,,29,,,,1
+6GIQ,4,major,2026-08-26,3.0,,6,repository,Remediation,Metalloprotein remediation,0
+6GSL,18,major,2025-03-19,2.0,,3,,,,0
+6GZ3,5,major,2025-10-01,2.0,,11,,,,1
+6HU9,2,major,2026-08-26,2.0,,7,repository,Remediation,Metalloprotein remediation,0
+6HWH,2,major,2026-08-26,2.0,,22,repository,Remediation,Metalloprotein remediation,0
+6KAF,2,major,2025-04-09,2.0,,17,,,,0
+6KAF,2,major,2026-08-12,3.0,,21,repository,Remediation,Metalloprotein remediation,0
+6KLS,2,major,2026-08-12,3.0,,16,repository,Remediation,Metalloprotein remediation,0
+6LQM,1,major,2026-07-01,2.0,,9,,,,1
+6LSR,4,major,2026-07-01,2.0,,10,,,,1
+6LSS,1,major,2026-07-01,2.0,,9,,,,1
+6LU8,1,major,2026-07-01,2.0,,9,,,,1
+6N1D,19,major,2026-07-01,3.0,,8,,,,1
+6O3V,9,major,2026-07-01,2.0,,4,,,,1
+6OLF,1,major,2026-07-01,2.0,,5,,,,1
+6OM0,1,major,2026-07-01,2.0,,4,,,,1
+6OM6,1,major,2026-07-01,2.0,,33,,,,1
+6ORL,1,major,2026-07-01,2.0,,16,,,,1
+6OSK,1,major,2026-07-01,2.0,,13,,,,1
+6OSQ,1,major,2026-07-01,2.0,,11,,,,1
+6OST,1,major,2026-07-01,2.0,,16,,,,1
+6OT3,1,major,2026-07-01,2.0,,16,,,,1
+6OUO,1,major,2026-07-01,2.0,,17,,,,1
+6Q97,3,major,2025-10-01,2.0,,8,,,,1
+6Q97,3,major,2026-06-24,3.0,,10,,,,1
+6Q98,1,major,2026-06-24,2.0,,8,,,,1
+6Q9A,3,major,2026-06-24,2.0,,10,,,,1
+6QBX,2,major,2026-09-16,2.0,,39,repository,Remediation,Metalloprotein remediation,0
+6QC2,1,major,2026-09-02,2.0,,36,repository,Remediation,Metalloprotein remediation,0
+6QC3,1,major,2026-09-16,2.0,,46,repository,Remediation,Metalloprotein remediation,0
+6QPH,1,major,2026-09-16,3.0,,5,repository,Remediation,Metalloprotein remediation,0
+6QPW,2,major,2025-10-01,2.0,,18,,,,1
+6QSK,4,major,2026-06-24,2.0,,4,,,,1
+6T15,2,major,2026-09-02,2.0,,5,repository,Remediation,Metalloprotein remediation,0
+6TJV,3,major,2025-04-09,2.0,,6,,,,0
+6V4D,1,obsolete,2023-05-03,,8SBE,,,,,
+6VU3,1,major,2024-11-13,2.0,,4,author,Coordinate replacement,Atomic clashes,1
+6WI0,2,major,2024-12-25,3.0,,4,,,,1
+6X6T,1,major,2024-11-06,2.0,,4,author,Coordinate replacement,Polymer geometry,1
+6XDR,1,major,2024-11-06,2.0,,4,author,Coordinate replacement,Polymer geometry,1
+6XI0,2,major,2026-08-12,2.0,,5,repository,Remediation,Metalloprotein remediation,0
+6XKT,2,major,2026-08-12,2.0,,5,repository,Remediation,Metalloprotein remediation,0
+6XKU,2,major,2026-08-12,2.0,,5,repository,Remediation,Metalloprotein remediation,0
+6XKV,2,major,2026-08-12,2.0,,5,repository,Remediation,Metalloprotein remediation,0
+6YDP,1,major,2026-06-24,2.0,,20,,,,1
+6YDW,1,major,2026-06-24,2.0,,20,,,,1
+6YSR,1,major,2026-06-24,2.0,,27,,,,1
+6YST,1,major,2026-06-24,2.0,,25,,,,1
+6YSU,1,major,2026-06-24,3.0,,32,,,,1
+6ZJ3,1,major,2026-06-24,2.0,,40,,,,1
+6ZTJ,1,major,2026-06-24,2.0,,70,,,,1
+6ZTL,1,major,2026-06-24,2.0,,46,,,,1
+6ZTM,1,major,2026-06-24,2.0,,64,,,,1
+6ZTN,1,major,2026-06-24,2.0,,46,,,,1
+6ZTO,1,major,2026-06-24,2.0,,74,,,,1
+6ZTP,1,major,2026-06-24,2.0,,34,,,,1
+6ZU1,1,major,2026-06-24,2.0,,34,,,,1
+6ZZY,1,major,2026-09-16,2.0,,6,repository,Remediation,Metalloprotein remediation,0
+7A4P,1,major,2025-01-29,2.0,,7,,,,1
+7A4P,1,major,2026-09-16,3.0,,8,repository,Remediation,Metalloprotein remediation,0
+7ABZ,3,major,2026-06-24,2.0,,37,,,,1
+7AC7,3,major,2026-06-24,2.0,,30,,,,1
+7BLZ,1,major,2026-09-16,2.0,,4,repository,Remediation,Metalloprotein remediation,0
+7COS,1,obsolete,2023-07-12,,8IGW,,,,,
+7CPJ,3,major,2026-07-01,2.0,,22,,,,1
+7D0J,1,major,2024-10-23,2.0,,3,,,,0
+7D0J,1,major,2026-08-12,3.0,,4,repository,Remediation,Metalloprotein remediation,0
+7D91,1,major,2026-08-12,2.0,,4,repository,Remediation,Metalloprotein remediation,1
+7DE4,1,major,2026-08-12,2.0,,5,repository,Remediation,Metalloprotein remediation,1
+7EVW,1,obsolete,2024-04-24,,8YY8,,,,,
+7F9O,10,major,2026-08-12,2.0,,5,repository,Remediation,Metalloprotein remediation,0
+7LS1,1,major,2026-07-01,2.0,,12,,,,1
+7LS2,1,major,2026-07-01,2.0,,20,,,,1
+7MSZ,1,major,2026-08-12,2.0,,4,repository,Remediation,Metalloprotein remediation,0
+7NQH,1,major,2026-06-24,2.0,,26,,,,1
+7NQL,2,major,2026-06-24,2.0,,26,,,,1
+7NSI,2,major,2026-06-24,2.0,,29,,,,1
+7NSJ,1,major,2026-06-24,2.0,,29,,,,1
+7NWW,1,major,2026-06-24,2.0,,28,,,,1
+7O37,1,major,2026-09-02,2.0,,6,repository,Remediation,Metalloprotein remediation,0
+7OIF,1,major,2026-06-24,2.0,,36,,,,1
+7OIG,1,major,2026-06-24,2.0,,34,,,,1
+7OII,1,major,2026-06-24,3.0,,28,,,,1
+7OJ0,2,major,2026-06-24,2.0,,16,,,,1
+7PJV,1,major,2026-06-24,2.0,,25,,,,1
+7PJW,2,major,2026-06-24,2.0,,25,,,,1
+7PJY,1,major,2026-06-24,3.0,,25,,,,1
+7RH5,4,major,2026-08-12,3.0,,13,repository,Remediation,Metalloprotein remediation,0
+7RH6,3,major,2026-08-12,3.0,,5,repository,Remediation,Metalloprotein remediation,0
+7RH7,4,major,2026-08-12,3.0,,13,repository,Remediation,Metalloprotein remediation,0
+7RJA,2,major,2026-08-12,2.0,,20,repository,Remediation,Metalloprotein remediation,0
+7RJB,1,major,2026-08-12,2.0,,6,repository,Remediation,Metalloprotein remediation,0
+7RJC,1,major,2026-08-12,2.0,,6,repository,Remediation,Metalloprotein remediation,0
+7RJD,1,major,2026-08-12,2.0,,6,repository,Remediation,Metalloprotein remediation,0
+7RJE,2,major,2026-08-12,2.0,,6,repository,Remediation,Metalloprotein remediation,0
+7WG5,3,major,2026-08-12,2.0,,4,repository,Remediation,Metalloprotein remediation,0

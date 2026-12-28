@@ -1,0 +1,8 @@
+scenario,protein,gene,model,common,common_old,common_later,common_conflict,common_best_pdb,common_best_resolution,minor,minor_old,minor_later,minor_conflict,minor_best_pdb,minor_best_resolution,direction
+agreement,P00533,EGFR,codi,codi,19,8,0,8A27,1.07,cidi,12,19,1,9MSR,1.93,1
+agreement,P08581,MET,cidi,codi,25,2,1,8AW1,2.14,cidi,2,1,0,9IVB,2.35,-1
+agreement,P24941,CDK2,codi,codi,83,9,0,7RXO,1.38,cidi,39,8,1,11GV,1.59,1
+agreement,P29317,EPHA2,cidi,cidi,5,2,0,8BIN,1.5,cido,2,1,1,8BOM,1.12,1
+agreement,Q06187,BTK,codi,codi,36,11,0,8FLV,1.3,cidi,4,2,1,8GC8,1.75,1
+agreement,Q16539,MAPK14,cidi,cidi,61,1,0,8X3M,1.85,cido,19,1,1,9CJ4,1.8,1
+agreement,Q92918,MAP4K1,codi,cidi,2,4,1,9CZX,1.464,codi,1,1,0,7R9L,2.332,-1

@@ -1,0 +1,5 @@
+row,assigned,printed_wt,printed_sa,printed_pct,role,wt,sa,sa_blank
+25,T8,78,0,100,candidate,78.3,,1
+26,S183,77,60,100,comparison,77.33,59.74,0
+84,S180|S183,62,0,100,candidate_with_S183,62.15,,1
+87,S92,51,16,87.8,candidate,51.19,15.7,0

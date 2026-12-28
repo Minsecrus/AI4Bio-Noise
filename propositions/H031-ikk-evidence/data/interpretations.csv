@@ -1,0 +1,5 @@
+site,row,in_results_candidates,review_assay,review_pdf,final_7L,functional_evidence
+T8,25,1,reported_similar_to_non_detection,15-16,0,图5B和5L–M中两种替换背景的结果不同
+S92,87,1,supported,10|16,1,图5B–G报告蛋白降低和周转加快及转录本升高
+S180,84,1,reported_not_detected,15-16,0,图5L–M与S183联合替换后两组仍有差异
+S183,26,0,no_site_specific_result_located,,0,图4D单修饰两组都有评分且另有双修饰

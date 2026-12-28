@@ -32,6 +32,11 @@
 | [H024](H024-later-evidence/README.md) | 旧表外的模型分数能预测后来的独立观测吗？ | 206 个候选有 33 个后来同位置入表，加权对照折合 3.11 个。缺逐位置真值和归因于模型的知识修订 | [比较图](H024-later-evidence/results/later.png) · [复算表](H024-later-evidence/results/comparisons.csv) · [证据来源](H024-later-evidence/data/README.md) |
 | [H025](H025-old-labels/README.md) | 同样的复查名额，旧表优先对复现已知和寻找遗漏各有什么影响？ | 旧表优先让总命中从 50 增至 79，表外命中从 31 降至 13。另在表外排除复算误报再补齐，命中从 33 降至 16。历史优先权未决 | [名额比较](H025-old-labels/results/budget.png) · [等额替换](H025-old-labels/results/changes.csv) · [历史记录](H025-old-labels/data/README.md) |
 | [H026](H026-training-labels/README.md) | 留出时与旧训练标签相冲突的模型判别，后来得到支持了吗？ | 按推定行序，旧负例判阳组入表 12/333，判阴组 0/900。逐行身份和知识修订归因未决 | [对照图](H026-training-labels/results/labels.png) · [直接复核](H026-training-labels/history.md) · [顺序核对](H026-training-labels/data/README.md) |
+| [H027](H027-rare-states/README.md) | 单一预测与后来再现的少数状态是否更常冲突？ | 10 对中少数侧分歧 10 对，多数侧 3 对。要求两套历史分类相符后为 5/7 对 2/7。实际工具的误报率未决 | [配对图](H027-rare-states/results/pairs.png) · [条件变化](H027-rare-states/results/sensitivity.csv) · [原件与口径](H027-rare-states/data/README.md) |
+| [H028](H028-conditions/README.md) | 增添条件记录和测量摘要，能否辨认同一蛋白的不同状态？ | 31 种蛋白等权，四类概率误差依次为 0.518、0.526、0.458。改变权重可逆转补条件的方向。另核查 Gemini 与 AlphaFold 的四项合作 | [比较图](H028-conditions/results/conditions.png) · [逐条预测](H028-conditions/results/predictions.csv) · [Google 原文与复算](H028-conditions/deepmind.md) |
+| [H029](H029-kinome-negatives/README.md) | 能将 AFK 的筛选收益追到具体误标吗？ | 1,689 条的删留明细仍缺。另核 86 条跨家族历史增录，78 条可评分，18 条进前十。三条有直接证据的增录排第 2、36、251 | [档案核查](H029-kinome-negatives/availability.md) · [证据图](H029-kinome-negatives/results/families.png) · [分母和复现](H029-kinome-negatives/data/README.md) |
+| [H030](H030-kinome-cases/README.md) | 同位点已有一条命中，会漏掉其他有证据的激酶吗？ | 三例仅一条增录进前十。新旧各一条的 34 个位置中旧酶命中 22 次，增录酶 9 次。按同残基分位重排后为 15 对 5。训练来源仍未核实 | [原图、补表与审稿](H030-kinome-cases/evidence.md) · [比较图](H030-kinome-cases/results/cases.png) · [数据和复现](H030-kinome-cases/data/README.md) |
+| [H031](H031-ikk-evidence/README.md) | IKKβ 的 S92 和 T8 都标作直接关系，原始证据相同吗？ | S92 有片段直接支持，另两处检测未给同等支持。读补表可核查细胞来源出入，定位门槛升到 90% 却会漏掉 S92 | [审稿与转引](H031-ikk-evidence/evidence.md) · [比较图](H031-ikk-evidence/results/evidence.png) · [数据和复现](H031-ikk-evidence/data/README.md) |
 
 ## 增加一个命题
 
@@ -84,5 +89,10 @@ python -X utf8 propositions/H023-known-sites/analyze.py --check
 python -X utf8 propositions/H024-later-evidence/analyze.py --check
 python -X utf8 propositions/H025-old-labels/analyze.py --check
 python -X utf8 propositions/H026-training-labels/analyze.py --check
+python -X utf8 propositions/H027-rare-states/analyze.py --check
+python -X utf8 propositions/H028-conditions/analyze.py --check
+python -X utf8 propositions/H029-kinome-negatives/analyze.py --check
+python -X utf8 propositions/H030-kinome-cases/analyze.py --check
+python -X utf8 propositions/H031-ikk-evidence/analyze.py --check
 python -X utf8 link_audit/examples/second_reader/verify.py --check
 ```

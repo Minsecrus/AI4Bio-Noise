@@ -1,0 +1,15 @@
+group,cutoff,sites,both,only_old,only_added,neither,hit_either,hit_old,hit_added,old_pairs,old_pairs_hit,added_pairs,added_pairs_hit,old_median_best,added_median_best,either_median_best,ranking,old_ahead,tied,added_ahead
+all,10,70,14,41,4,11,59,55,18,143,82,78,18,3.0,35.0,2.0,raw_rank,54,0,16
+all,10,70,2,32,8,28,42,34,10,143,49,78,10,11.0,119.5,7.0,scaled_last,55,0,15
+one_each,10,34,5,17,4,8,26,22,9,34,22,34,9,5.0,49.5,2.0,raw_rank,24,0,10
+one_each,10,34,1,14,4,15,19,15,5,34,15,34,5,17.0,155.0,8.5,scaled_last,25,0,9
+other_one_each,10,33,4,17,4,8,25,21,8,33,21,33,8,5,57,2,raw_rank,24,0,9
+other_one_each,10,33,1,14,4,14,19,15,5,33,15,33,5,16,164,7,scaled_last,24,0,9
+one_each_S,10,24,3,12,2,7,17,15,5,24,15,24,5,5.0,35.0,2.5,raw_rank,18,0,6
+one_each_S,10,24,0,9,3,12,12,9,3,24,9,24,3,27.0,155.0,12.5,scaled_last,17,0,7
+one_each_T,10,10,2,5,2,1,9,7,4,10,7,10,4,3.5,60.0,2.0,raw_rank,6,0,4
+one_each_T,10,10,1,5,1,3,7,6,2,10,6,10,2,7.5,133.5,6.0,scaled_last,8,0,2
+gps6_human_site,10,24,4,14,3,3,21,18,7,24,18,24,7,4.5,60.0,2.0,raw_rank,17,0,7
+gps6_human_site,10,24,1,10,4,9,15,11,5,24,11,24,5,15.5,155.0,4.5,scaled_last,17,0,7
+no_gps6_human_site,10,10,1,3,1,5,5,4,2,10,4,10,2,11.5,19.0,7.0,raw_rank,7,0,3
+no_gps6_human_site,10,10,0,4,0,6,4,4,0,10,4,10,0,87.5,142.0,48.5,scaled_last,8,0,2
