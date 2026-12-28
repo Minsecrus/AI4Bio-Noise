@@ -1,0 +1,13 @@
+rule,group,called,n,listed,separated,time_mapped,time
+ge,all,1,6598,101,94,4878,466
+ge,all,0,54196,245,183,40096,4030
+ge,eligible,1,1182,54,50,891,162
+ge,eligible,0,15941,136,100,12066,1662
+ge,primary,1,135,26,23,100,39
+ge,primary,0,71,7,7,52,18
+gt,all,1,6535,100,93,4832,460
+gt,all,0,54259,246,184,40142,4036
+gt,eligible,1,1153,53,49,869,159
+gt,eligible,0,15970,137,101,12088,1665
+gt,primary,1,138,26,23,103,41
+gt,primary,0,68,7,7,49,16

@@ -1,0 +1,9 @@
+scope,endpoint,windows,total,total_hits,shared,matched,hits,others,other_hits,wt_hits,expected
+primary,listed,27,28,12,12,13,5,16,1,6,1
+primary,separated,27,28,12,12,13,5,16,1,6,1
+both,listed,21,21,10,10,10,4,13,1,5,1
+both,separated,21,21,10,10,10,4,13,1,5,1
+far,listed,19,20,7,8,9,2,10,1,3,1
+far,separated,19,20,7,8,9,2,10,1,3,1
+has_hit,listed,13,13,12,6,6,5,8,1,6,1
+has_hit,separated,13,13,12,6,6,5,8,1,6,1

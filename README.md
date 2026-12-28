@@ -14,6 +14,14 @@
 
 ## 单项研究与辅助成果
 
+**[当模型不同意训练基准，后来哪边得到支持？](propositions/H026-training-labels/README.md)**　H026 追踪 1,233 个可唯一定位的酵母训练负例。按公开程序推定的行序，模型判阳组后来同位置入表 12/333，判阴组 0/900。另有 5 个旧表外位置获直接验证，后来名单仅指到其中 1 个。[对照图](propositions/H026-training-labels/results/labels.png) · [行序限制](propositions/H026-training-labels/data/README.md) · [四个旧正例的直接复核](propositions/H026-training-labels/history.md)
+
+**[旧表优先，能多找到什么，又会漏掉什么？](propositions/H025-old-labels/README.md)**　H025 固定 206 个复查名额。优先旧标记让后续总命中从 50 增至 79，来自旧表外的命中从 31 降至 13。若只找表外线索，筛掉一类复算误报再等额补齐，命中从 33 降至 16，随机换出同量再补齐的期望为 19.10。[名额比较图](propositions/H025-old-labels/results/budget.png) · [历史证据与局限](propositions/H025-old-labels/data/README.md)
+
+**[旧表未标记的位置，后来得到支持了吗？](propositions/H024-later-evidence/README.md)**　H024 用 2019 年公开分数先选出 206 个酵母位置。2024 年另一种方法指到其中 33 个，同背景、相近覆盖量的对照折合约 3 个。旧表用于评价，仍缺模型促成知识修订的证据。[位置与区域比较图](propositions/H024-later-evidence/results/later.png) · [逐项结果](propositions/H024-later-evidence/results/candidates.csv)
+
+**[哪些位置的条件差异可以预测？](propositions/H023-known-sites/README.md)**　H023 对齐 369 个历史标记位置。六份材料覆盖都至少为 10 的 158 个位置上，逐位置预测比统一预测标记组均差少错 23.44%，放宽到全部标记位置反而多错 18.82%。[分组图](propositions/H023-known-sites/results/contrast.png) · [正文分母与补充表核对](propositions/H023-known-sites/data/README.md)
+
 **[测量错误里藏着什么信号？](propositions/H022-error-information/README.md)**　对 97 对已知状态的材料，加入识别错误和质量分后，排对两种状态的位置由 49 个增至 96 个。另在 61,163 个酵母位置上，阴性对照也能预测野生型的模型得分，却很难从旧差值预测两组得分的新差值。[状态配对](propositions/H022-error-information/results/pairs.png) · [重复测量](propositions/H022-error-information/results/repeats.png)
 
 [H021 · 可重复的异常能支持多大的科学主张？](propositions/H021-anomaly-evidence/README.md)　重查第 5、10、11、28、119 号猜想，结合独立复核中一个保留的信号与一个由测量偏差解释的现象，区分可复查的差异与尚待裁决的机制。

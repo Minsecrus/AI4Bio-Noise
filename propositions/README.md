@@ -28,6 +28,10 @@
 | [H020](H020-link-audit/README.md) | 按票数分层能让修改审核更准吗？ | 主模拟中比例分层让净增估计的均方根误差降低 3.99%，四种方法均正确暂停。临界清单抽查 500 条仍有超过 99% 的概率证据不足 | [审核工具](../link_audit/README.md) · [主对照](H020-link-audit/results/primary.csv) · [预算压力测试](H020-link-audit/boundary.md) |
 | [H021](H021-anomaly-evidence/README.md) | 测量异常和旧统计遗漏的模式能支持多大的科学主张？ | 回查五条排除例与历史正反例。第 119 号按公布范围相差至少 32 个百分点，五项具体机制均待独立裁决 | [比较表](H021-anomaly-evidence/results/contrasts.csv) · [来源](H021-anomaly-evidence/data/sources.csv) |
 | [H022](H022-error-information/README.md) | 测量错误能否预测真实状态？重复得分能否预测条件差异？ | 已知状态的 97 对中，加入识别信息后由 49 对排对增至 96 对。酵母 61,163 个位置上，沿用组间差在 9 种划分均不及预测零 | [配对图](H022-error-information/results/pairs.png) · [留出对照](H022-error-information/results/repeats.png) · [逐项结果](H022-error-information/results/positions.csv) |
+| [H023](H023-known-sites/README.md) | 整体预测很差时，已标记位置中是否仍有可预测的条件差？ | 对齐 369 个位置。相对标记组均差，逐位置旧差在全组多错 18.82%，在高覆盖 158 个位置少错 23.44% | [分组比较](H023-known-sites/results/contrast.png) · [留出结果](H023-known-sites/results/summary.csv) · [分母核查](H023-known-sites/data/README.md) |
+| [H024](H024-later-evidence/README.md) | 旧表外的模型分数能预测后来的独立观测吗？ | 206 个候选有 33 个后来同位置入表，加权对照折合 3.11 个。缺逐位置真值和归因于模型的知识修订 | [比较图](H024-later-evidence/results/later.png) · [复算表](H024-later-evidence/results/comparisons.csv) · [证据来源](H024-later-evidence/data/README.md) |
+| [H025](H025-old-labels/README.md) | 同样的复查名额，旧表优先对复现已知和寻找遗漏各有什么影响？ | 旧表优先让总命中从 50 增至 79，表外命中从 31 降至 13。另在表外排除复算误报再补齐，命中从 33 降至 16。历史优先权未决 | [名额比较](H025-old-labels/results/budget.png) · [等额替换](H025-old-labels/results/changes.csv) · [历史记录](H025-old-labels/data/README.md) |
+| [H026](H026-training-labels/README.md) | 留出时与旧训练标签相冲突的模型判别，后来得到支持了吗？ | 按推定行序，旧负例判阳组入表 12/333，判阴组 0/900。逐行身份和知识修订归因未决 | [对照图](H026-training-labels/results/labels.png) · [直接复核](H026-training-labels/history.md) · [顺序核对](H026-training-labels/data/README.md) |
 
 ## 增加一个命题
 
@@ -76,5 +80,9 @@ python -X utf8 propositions/H020-link-audit/analyze.py --check
 python -X utf8 propositions/H020-link-audit/boundary.py --check
 python -X utf8 propositions/H021-anomaly-evidence/analyze.py --check
 python -X utf8 propositions/H022-error-information/analyze.py --check
+python -X utf8 propositions/H023-known-sites/analyze.py --check
+python -X utf8 propositions/H024-later-evidence/analyze.py --check
+python -X utf8 propositions/H025-old-labels/analyze.py --check
+python -X utf8 propositions/H026-training-labels/analyze.py --check
 python -X utf8 link_audit/examples/second_reader/verify.py --check
 ```

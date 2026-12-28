@@ -1,0 +1,13 @@
+area,endpoint,subset,windows,n,hits,with_hits,random,gap,wt,same_pick,both_hit,gap_free,wt_free
+all,listed,all,269,648,21,20,8.91666666667,13,17,123,12,15,15
+all,listed,primary,12,29,6,6,2.66666666667,5,6,11,5,5,5
+all,listed,other,257,619,15,14,6.25,8,11,112,7,10,9
+all,separated,all,269,648,16,15,6.83333333333,11,13,123,10,11,14
+all,separated,primary,12,29,6,6,2.66666666667,5,6,11,5,5,5
+all,separated,other,257,619,10,9,4.16666666667,6,7,112,5,6,8
+far,listed,all,245,587,14,13,6.16666666667,8,12,108,7,9,10
+far,listed,primary,8,19,3,3,1.5,2,3,7,2,2,2
+far,listed,other,237,568,11,10,4.66666666667,6,9,101,5,7,7
+far,separated,all,245,587,10,9,4.33333333333,6,8,108,5,6,9
+far,separated,primary,8,19,3,3,1.5,2,3,7,2,2,2
+far,separated,other,237,568,7,6,2.83333333333,4,5,101,3,4,6
