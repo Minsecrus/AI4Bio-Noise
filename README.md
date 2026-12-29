@@ -14,6 +14,22 @@
 
 ## 单项研究与辅助成果
 
+**[两名医生读过以后，模型还能多找出多少分歧？](propositions/H034-independent-review/five/README.md)**　同一批 188 张胸片有 59 项异常判断分歧。给 47 个复核名额，两人投票选片期望命中 31 项，加入模型处理同票也命中 31 项。每人一张时多 1.11 项。调换五人分工会同时改变参照和增量。[结果图](propositions/H034-independent-review/five/five.png) · [同票复算](propositions/H034-independent-review/five/results/boundary.csv)
+
+**[模型能从旧标签中挑出值得复核的胸片吗？](propositions/H034-independent-review/heldout/README.md)**　408 张留出片重现了旧表未标结节或肿块时的差异。每人一张后，高分组 9/38 复核为 YES，余下 5/117。全片每个征象各查 101 项，结节或肿块能查到 24/46 项分歧，气胸为 29/51。若全部反转，分歧分别净增 53 项和 43 项。[结果图](propositions/H034-independent-review/heldout/heldout.png) · [来源与限制](propositions/H034-independent-review/data/README.md) · [验证试算](propositions/H034-independent-review/README.md)
+
+**[同一种蛋白的样品差异能否预测？](propositions/H032-sample-context/README.md)**　31 种蛋白中，补样品组成使平均概率误差下降 10.66%。去掉 CDK2，正确对应样品相对同蛋白内重分配的优势仅余 0.000082。[日期核查](propositions/H032-sample-context/dates/README.md)另查明后公开结构中有 178/264 在分界时已采集。
+
+**[数据库升级，采用了模型建议吗？](propositions/H033-revision-direction/README.md)**　四个片段原子记录全变，扣除整体移动和转动后，78 个 Cα 仍全部最近于同号位置。没有按建议整段移动一位的证据。
+
+**[临床研究结果在哪一步消失？](propositions/H008-outcome-visibility/README.md)**　追踪 6 项满 24 个月的试验。找到的两篇论文摘要均报告主要疗效，另有同一试验部分结果可在欧盟找回、另一部分从未开始的实例。
+
+**[144 个旧正例只复核 36 个，模型能多找出几个？](propositions/H026-training-labels/backtest/README.md)**　距离与 2023 年观测合用能选中 11–12 个后来入表项。按推定行序再加模型分数为 13 个，按较严标准只多 0–1 个。[两项名次变化](propositions/H026-training-labels/backtest/backtest.png) · [两对分数错配的反例](propositions/H026-training-labels/backtest/witness.csv)
+
+**[旧正例被质疑后，继续沿用会有多大影响？](propositions/H026-training-labels/legacy/impact/README.md)**　按公开成品表复算，假设删去四个直接复核未获支持的旧正例，16 份样本的指数上升 0.17%–0.55%。若按距离一次删去 148 项，又会删到后来入表且比值较高的记录。[逐样本比较](propositions/H026-training-labels/legacy/impact/impact.png) · [原图与复算的差距](propositions/H026-training-labels/legacy/impact/bars.csv)
+
+**[三票是否投给了同一条记录？](propositions/H026-training-labels/ordering/README.md)**　原刊图 2A 的四条曲线可以逐点复现。[隐去行序仍能倒查每行的三个分数](propositions/H026-training-labels/ordering/recovery/README.md)。若另一份代码提示的样本配对成立，第三票再准也最多到 78.84%，距公开表 80.83% 还差 52 条。[十折平均和取整](propositions/H026-training-labels/ordering/rounding/README.md)解释不了这一差额，原始编号仍待核实。
+
 **[IKKβ 的两个直接关系标签，实验依据一样吗？](propositions/H031-ikk-evidence/README.md)**　H031 找到审稿中并列的三个检测。S92 有直接体外支持，T8 和 S180 未获同等支持，T8 与 S92 在 SIGNOR 的直接关系字段却相同。另从补表复算 3,984 条背景肽段，核对图注和方法段的细胞来源出入。[证据图](propositions/H031-ikk-evidence/results/evidence.png) · [审稿时间线](propositions/H031-ikk-evidence/evidence.md) · [背景核对](propositions/H031-ikk-evidence/results/background.csv)
 
 **[找到了旧激酶，还会漏掉哪一种？](propositions/H030-kinome-cases/README.md)**　H030 追查第 2、36、251 名的三条关系。AFK 前十在三处都找到旧酶，仅一处找到跨家族增录酶。追到一次审稿后补做的直接实验、一张依赖比较背景的定量图，以及一处选点理由与参考序列的差异。[比较图](propositions/H030-kinome-cases/results/cases.png) · [三条证据](propositions/H030-kinome-cases/evidence.md) · [70 个位点](propositions/H030-kinome-cases/results/coverage.csv)

@@ -1,0 +1,10 @@
+table,method,accuracy,sensitivity,specificity,mcc
+3,PCP,68.89,68.63,69.16,0.3781
+3,RFHC-GAC,73.10,71.83,74.37,0.4627
+3,PS(1-mer)NP,74.28,74.89,73.67,0.4860
+3,Ensemble classifier,80.83,80.72,80.95,0.6167
+4,iRNA-Methyl,65.59,70.55,60.63,0.29
+4,pRNAm_PC,69.74,69.72,69.75,0.4
+4,RAM-ESVM,78.35,78.93,77.78,0.57
+4,RAM_NPPS,79.65,78.42,80.87,0.59
+4,M6APred-EL (this study),80.83,80.72,80.95,0.62

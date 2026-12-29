@@ -1,0 +1,28 @@
+pdb,klifs,state,ligands,depositors,coord,cb_distance,rsrz_430,rscc_430,rsrz_445,rscc_445,aligned_ops
+3K54,2906 2932,cidi,1N1,"Arduini, R.M. | Baker, D.P. | Cullen, P.F. | Hession, C.A. | Hopkins, B.T. | Jenkins, T.J. | Liu, Y.-T. | Marcotte, D.J. | Mertsching, E. | Miatkowski, K. | Romanowski, M.J. | Silvian, L.F. | Wildes, C.P.",3K54.pdb.gz,8.786624,,,,,"-u,-u,u|-u+1/2,u+1/2,-u|u,u,u|u+1/2,-u+1/2,-u"
+6J6M,11766 11767,codi,BA0,"Hong, Y. | Zhou, X.",6J6M.pdb.gz,14.619702,,,,,"-u,-u,u|-u+1/2,u+1/2,-u|u,u,u|u+1/2,-u+1/2,-u"
+6W06,13098 13099,codi,S5M,"Marcotte, D.J. | Metrick, C.M.",6W06.pdb.gz,14.629148,,,,,"-u,-u,u|-u+1/2,u+1/2,-u|u,u,u|u+1/2,-u+1/2,-u"
+7LTY,14064 14065 14068 14069,codi,YD7,"Marcotte, D.J. | Metrick, C.M.",7LTY.pdb.gz,14.491724,,,,,"-u,-u,u|-u+1/2,u+1/2,-u|u,u,u|u+1/2,-u+1/2,-u"
+7LTZ,14066 14067,codi,YDA,"Marcotte, D.J. | Metrick, C.M.",7LTZ.pdb.gz,14.382960,,,,,"-u,-u,u|-u+1/2,u+1/2,-u|u,u,u|u+1/2,-u+1/2,-u"
+7N4Q,14224 14227,codi,0B9,"Marcotte, D.J. | Metrick, C.M.",7N4Q.pdb.gz,14.907235,,,,,"-u,-u,u|-u+1/2,u+1/2,-u|u,u,u|u+1/2,-u+1/2,-u"
+7N4R,14225 14226 14228,codi,0BG,"Marcotte, D.J. | Metrick, C.M.",7N4R.pdb.gz,14.602691,,,,,"-u,-u,u|-u+1/2,u+1/2,-u|u,u,u|u+1/2,-u+1/2,-u"
+7N4S,14229,codi,0B0,"Marcotte, D.J. | Metrick, C.M.",7N4S.pdb.gz,15.394571,,,,,"-u,-u,u|-u+1/2,u+1/2,-u|u,u,u|u+1/2,-u+1/2,-u"
+8E2M,14551 14552 14553,codi,UB6,"Alexander, R. | Milligan, C.M.",8E2M.pdb.gz,14.842027,,,,,"-u,-u,u|-u+1/2,u+1/2,-u|u,u,u|u+1/2,-u+1/2,-u"
+8EJB,14614 14615,codi,WKC,"Clifton, M.C. | Gajewski, S.",8EJB.pdb.gz,15.030166,,,,,
+8FLG,14634 14641,codi,Y8C,"Marcotte, D.J. | Metrick, C.M.",8FLG.pdb.gz,15.168884,,,,,"-u,-u,u|-u+1/2,u+1/2,-u|u,u,u|u+1/2,-u+1/2,-u"
+8FLH,14637 14638 14639,codi,Y8H,"Marcotte, D.J. | Metrick, C.M.",8FLH.pdb.gz,14.690442,,,,,"-u,-u,u|-u+1/2,u+1/2,-u|u,u,u|u+1/2,-u+1/2,-u"
+8FLL,14636 14640,codi,Y7W,"Allerston, C.K. | Cedervall, E.P. | Morales, T.H.",8FLL.pdb.gz,16.352179,,,,,
+8FLN,14633 14635 14642,codi,Y7W,"Allerston, C.K. | Cedervall, E.P. | Morales, T.H.",8FLN.pdb.gz,16.421990,,,,,
+8FLV,14697 14698 14699,codi,ZB9,"Marcotte, D.J. | Metrick, C.M.",8FLV.pdb.gz,14.943941,,,,,"-u,-u,u|-u+1/2,u+1/2,-u|u,u,u|u+1/2,-u+1/2,-u"
+8GC7,15196 15197,codi,YXJ,"Gajewski, S.",8GC7.pdb.gz,14.885412,-0.324,0.938,-0.721,0.943,
+8GC8,15192 15195,cidi,YXJ,"Gajewski, S.",8GC8.pdb.gz,10.273319,0.028,0.911,1.760,0.748,"-u,-u,u|-u+1/2,u+1/2,-u|u,u,u|u+1/2,-u+1/2,-u"
+8TU3,15354 15359 15362,codi,UEO,"Metrick, C.M.",8TU3.pdb.gz,14.696038,,,,,"-u,-u,u|-u+1/2,u+1/2,-u|u,u,u|u+1/2,-u+1/2,-u"
+8TU4,15357 15360,codi,V72,"Metrick, C.M.",8TU4.pdb.gz,14.613404,,,,,"-u,-u,u|-u+1/2,u+1/2,-u|u,u,u|u+1/2,-u+1/2,-u"
+8TU5,15356 15358 15363,codi,V7I,"Metrick, C.M.",8TU5.pdb.gz,14.872779,,,,,"-u,-u,u|-u+1/2,u+1/2,-u|u,u,u|u+1/2,-u+1/2,-u"
+8U2D,15193 15199,codi,UQX,"Clifton, M.C. | Gajewski, S.",8U2D.pdb.gz,14.756013,,,,,
+8U2E,15194 15198,codi,UP9,"Clifton, M.C. | Gajewski, S.",8U2E.pdb.gz,14.782046,,,,,
+9Y56,16160,codi,A1CSI,"Nathan, M. | Sangwoo, C. | Xinlin, D.",9Y56.cif.gz,15.121500,,,,,
+9Y57,16161,codi,A1CSJ,"Nathan, M. | Sangwoo, C. | Xinlin, D.",9Y57.cif.gz,15.399181,,,,,
+9Y5B,16163,codi,A1CSL,"Nathan, M. | Sangwoo, C. | Xinlin, D.",9Y5B.cif.gz,15.575420,,,,,
+9YT9,16166 16168,cidi,0,"Gajewski, S.",9YT9.pdb.gz,13.595959,2.712,0.714,0.309,0.857,"-u,-u,u|-u+1/2,u+1/2,-u|u,u,u|u+1/2,-u+1/2,-u"
+9ZQV,16164 16165,codi,0,"Gajewski, S.",9ZQV.pdb.gz,14.861767,0.491,0.932,-0.312,0.941,

@@ -1,0 +1,61 @@
+target,scope,pair,disagreements,human,joint,gain
+Abnormal,all,AB,59,31,31,0.00000000
+Abnormal,all,AC,56,4373/140,34,2.76428571
+Abnormal,all,AD,58,21299/667,35,3.06746627
+Abnormal,all,AE,53,681/23,30,0.39130435
+Abnormal,all,BC,55,94281/2852,35,1.94214586
+Abnormal,all,BD,58,6109/186,34,1.15591398
+Abnormal,all,BE,54,451/15,31,0.93333333
+Abnormal,all,CD,58,14988/505,38,8.32079208
+Abnormal,all,CE,55,25033/783,37,5.02937420
+Abnormal,all,DE,52,7063/225,33,1.60888889
+Abnormal,one_per_patient,AB,41,206/9,24,1.11111111
+Abnormal,one_per_patient,AC,38,395/19,23,2.21052632
+Abnormal,one_per_patient,AD,39,464/21,24,1.90476190
+Abnormal,one_per_patient,AE,36,376/17,22,-0.11764706
+Abnormal,one_per_patient,BC,37,1997/85,25,1.50588235
+Abnormal,one_per_patient,BD,39,396/17,25,1.70588235
+Abnormal,one_per_patient,BE,37,193/9,22,0.55555556
+Abnormal,one_per_patient,CD,39,1237/55,27,4.50909091
+Abnormal,one_per_patient,CE,36,1766/85,24,3.22352941
+Abnormal,one_per_patient,DE,33,1670/77,23,1.31168831
+Pneumothorax,all,AB,27,17494/871,24,3.91504018
+Pneumothorax,all,AC,27,125/6,22,1.16666667
+Pneumothorax,all,AD,31,4384/221,24,4.16289593
+Pneumothorax,all,AE,31,3004/135,24,1.74814815
+Pneumothorax,all,BC,32,16101/737,24,2.15332429
+Pneumothorax,all,BD,31,12305/612,26,5.89379085
+Pneumothorax,all,BE,34,3074/133,24,0.88721805
+Pneumothorax,all,CD,31,1549/67,24,0.88059701
+Pneumothorax,all,CE,30,2582/135,19,-0.12592593
+Pneumothorax,all,DE,33,1052/45,26,2.62222222
+Pneumothorax,one_per_patient,AB,17,32/3,11,0.33333333
+Pneumothorax,one_per_patient,AC,16,97/10,10,0.30000000
+Pneumothorax,one_per_patient,AD,18,1309/138,10,0.51449275
+Pneumothorax,one_per_patient,AE,17,10,10,0.00000000
+Pneumothorax,one_per_patient,BC,19,1387/141,11,1.16312057
+Pneumothorax,one_per_patient,BD,19,320/31,12,1.67741935
+Pneumothorax,one_per_patient,BE,19,10,10,0.00000000
+Pneumothorax,one_per_patient,CD,19,346/31,12,0.83870968
+Pneumothorax,one_per_patient,CE,18,9,9,0.00000000
+Pneumothorax,one_per_patient,DE,18,11,11,0.00000000
+Nodule or mass,all,AB,36,4360/201,21,-0.69154229
+Nodule or mass,all,AC,31,776/39,21,1.10256410
+Nodule or mass,all,AD,32,3005/123,25,0.56910569
+Nodule or mass,all,AE,37,2949/133,24,1.82706767
+Nodule or mass,all,BC,25,624/35,19,1.17142857
+Nodule or mass,all,BD,31,521/24,22,0.29166667
+Nodule or mass,all,BE,36,10485/448,24,0.59598214
+Nodule or mass,all,CD,25,149/9,17,0.44444444
+Nodule or mass,all,CE,27,775/42,20,1.54761905
+Nodule or mass,all,DE,28,285/14,21,0.64285714
+Nodule or mass,one_per_patient,AB,23,5343/445,14,1.99325843
+Nodule or mass,one_per_patient,AC,18,1471/130,12,0.68461538
+Nodule or mass,one_per_patient,AD,18,1112/79,15,0.92405063
+Nodule or mass,one_per_patient,AE,23,518/43,14,1.95348837
+Nodule or mass,one_per_patient,BC,16,539/52,10,-0.36538462
+Nodule or mass,one_per_patient,BD,18,470/39,12,-0.05128205
+Nodule or mass,one_per_patient,BE,25,1508/105,15,0.63809524
+Nodule or mass,one_per_patient,CD,13,73/9,9,0.88888889
+Nodule or mass,one_per_patient,CE,15,1439/145,12,2.07586207
+Nodule or mass,one_per_patient,DE,17,1775/154,12,0.47402597

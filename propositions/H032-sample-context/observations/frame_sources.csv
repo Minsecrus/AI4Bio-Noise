@@ -1,0 +1,4 @@
+file,bytes,sha256,url
+8pqd.html,10939,6c56cf7c0aefe5faa0008502da1640c50e001fb9c94792eb57114ffb10cb88ad,https://www.proteindiffraction.org/project/8pqd/
+8pqd.tar.bz2.part,159383552,0826d88955ea1d8a3cbb6bf1cf9591453dd16922491531974ac8dbe4a7890b2e,https://data.proteindiffraction.org/other/8pqd.tar.bz2
+8pqd/data/11AT05_w1_1_1_data_000017.h5,172630285,36532510f3cf624a97d78c6d7dba7ddce4b5d7e183b8c3dfccd15b42467290c6,https://data.proteindiffraction.org/other/8pqd.tar.bz2

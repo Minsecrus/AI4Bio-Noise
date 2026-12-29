@@ -1,7 +1,10 @@
 # Core pipeline scripts (fetch_candidates.py, verify_status.py, qc_audit.py)
 # use Python 3.10+ standard library only and require zero third-party packages.
 
-# Required only for figure generation (scripts/make_figures.py):
+# Numerical comparisons in H032 and optional source-backed checks in H026/H033
+numpy
+
+# Figure generation (scripts/make_figures.py and proposition plots):
 matplotlib>=3.8
 
 # Optional local active-learning screening UI (recommended in a separate venv):

@@ -1,0 +1,9 @@
+task,scope,old,change_in,to_nonpositive_gap,to_holm_above_005,holm_after_one
+Pneumothorax,all,0,selected,17,,
+Pneumothorax,all,1,rest,17,,
+Pneumothorax,one_per_patient,0,selected,6,2,0.03252147
+Pneumothorax,one_per_patient,1,rest,4,0,0.48351648
+Nodule or mass,all,0,selected,14,,
+Nodule or mass,all,1,rest,13,,
+Nodule or mass,one_per_patient,0,selected,8,3,0.01296507
+Nodule or mass,one_per_patient,1,rest,11,1,0.07826087

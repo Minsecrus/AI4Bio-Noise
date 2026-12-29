@@ -1,0 +1,9 @@
+nct,protocol,country,authority_decision,field,classification,file
+NCT03861143,BT-11-201,BG,2020-09-17,E.5.1,total_mayo,ucBG.html
+NCT03861143,BT-11-201,HR,2019-12-16,E.5.1,total_mayo,ucHR.html
+NCT03861143,BT-11-201,HU,2019-10-28,E.5.1,total_mayo,ucHU.html
+NCT03861143,BT-11-201,PL,2019-10-07,E.5.1,modified_mayo,ucPL.html
+NCT03870334,BT-11-202,AT,2021-11-10,E.5.1,CDAI_and_AEs,cdAT.html
+NCT03870334,BT-11-202,BG,2021-05-13,E.5.1,CDAI_and_AEs,cdBG.html
+NCT03870334,BT-11-202,HR,2021-07-28,E.5.1,CDAI_and_AEs,cdHR.html
+NCT03870334,BT-11-202,SK,2021-11-25,E.5.1,CDAI_and_AEs,cdSK.html

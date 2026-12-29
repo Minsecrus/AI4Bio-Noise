@@ -1,0 +1,3 @@
+split,mapped,patients,excluded,unusable,rated,normal,other,low,medium,high,calculated,air_yes,air_no
+test,130,86,0,0,130,24,54,10,39,3,128,81,49
+val,154,77,0,0,154,38,56,27,31,2,151,94,60

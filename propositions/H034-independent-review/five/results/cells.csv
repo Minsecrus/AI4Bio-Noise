@@ -1,0 +1,189 @@
+target,scope,old,A,B,disagreement,alternate,four,model,joint,A_model,B_model,n
+Abnormal,all,0,0,0,0,0,,0,0,0,0,24
+Abnormal,all,0,0,0,0,0,,1,0,0,0,3
+Abnormal,all,0,0,0,1,0,,0,0,0,0,3
+Abnormal,all,0,0,0,1,1,,0,0,0,0,7
+Abnormal,all,0,0,1,1,0,,0,0,0,0,1
+Abnormal,all,0,0,1,1,1,,0,0,0,0,2
+Abnormal,all,0,0,1,1,1,,0,0,0,1,1
+Abnormal,all,0,0,1,1,1,,1,0,0,1,1
+Abnormal,all,0,1,0,0,0,,0,0,0,0,1
+Abnormal,all,0,1,0,1,0,,0,0,0,0,1
+Abnormal,all,0,1,0,1,1,,0,0,0,0,2
+Abnormal,all,0,1,1,1,0,,0,0,0,0,1
+Abnormal,all,0,1,1,1,1,,0,0,0,0,7
+Abnormal,all,0,1,1,1,1,,0,1,1,0,2
+Abnormal,all,0,1,1,1,1,,0,1,1,1,2
+Abnormal,all,0,1,1,1,1,,1,1,1,1,14
+Abnormal,all,1,0,0,0,0,,0,0,0,0,69
+Abnormal,all,1,0,0,0,0,,1,0,0,0,4
+Abnormal,all,1,0,0,0,0,,1,0,0,1,2
+Abnormal,all,1,0,1,0,0,,0,0,0,1,4
+Abnormal,all,1,0,1,0,0,,1,1,0,1,1
+Abnormal,all,1,0,1,1,1,,0,0,0,1,1
+Abnormal,all,1,0,1,1,1,,1,1,0,1,1
+Abnormal,all,1,1,0,0,0,,0,0,0,0,3
+Abnormal,all,1,1,0,0,0,,0,0,1,0,3
+Abnormal,all,1,1,0,0,0,,1,1,1,0,5
+Abnormal,all,1,1,0,0,0,,1,1,1,1,2
+Abnormal,all,1,1,0,0,1,,1,1,1,0,2
+Abnormal,all,1,1,0,1,1,,0,0,1,0,1
+Abnormal,all,1,1,0,1,1,,1,1,1,1,1
+Abnormal,all,1,1,1,0,0,,0,1,0,1,1
+Abnormal,all,1,1,1,0,0,,0,1,1,1,2
+Abnormal,all,1,1,1,0,0,,1,1,1,1,1
+Abnormal,all,1,1,1,0,1,,1,1,1,1,2
+Abnormal,all,1,1,1,1,1,,0,1,0,1,1
+Abnormal,all,1,1,1,1,1,,0,1,1,1,2
+Abnormal,all,1,1,1,1,1,,1,1,1,1,8
+Abnormal,one_per_patient,0,0,0,0,0,,0,0,0,0,18
+Abnormal,one_per_patient,0,0,0,0,0,,1,0,0,0,3
+Abnormal,one_per_patient,0,0,0,1,0,,0,0,0,0,2
+Abnormal,one_per_patient,0,0,0,1,1,,0,0,0,0,6
+Abnormal,one_per_patient,0,0,1,1,1,,0,0,0,0,1
+Abnormal,one_per_patient,0,1,0,0,0,,0,0,0,0,1
+Abnormal,one_per_patient,0,1,0,1,0,,0,0,0,0,1
+Abnormal,one_per_patient,0,1,0,1,1,,0,0,0,0,1
+Abnormal,one_per_patient,0,1,1,1,1,,0,0,0,0,4
+Abnormal,one_per_patient,0,1,1,1,1,,0,1,1,1,3
+Abnormal,one_per_patient,0,1,1,1,1,,1,1,1,1,9
+Abnormal,one_per_patient,1,0,0,0,0,,0,0,0,0,36
+Abnormal,one_per_patient,1,0,0,0,0,,1,0,0,0,2
+Abnormal,one_per_patient,1,0,1,0,0,,0,0,0,0,2
+Abnormal,one_per_patient,1,0,1,0,0,,0,0,0,1,2
+Abnormal,one_per_patient,1,0,1,0,0,,1,0,0,1,1
+Abnormal,one_per_patient,1,0,1,1,1,,0,0,0,1,1
+Abnormal,one_per_patient,1,0,1,1,1,,1,1,0,1,1
+Abnormal,one_per_patient,1,1,0,0,0,,0,0,0,0,3
+Abnormal,one_per_patient,1,1,0,0,0,,0,0,1,0,1
+Abnormal,one_per_patient,1,1,0,0,0,,1,0,1,0,2
+Abnormal,one_per_patient,1,1,0,0,0,,1,1,1,0,2
+Abnormal,one_per_patient,1,1,0,0,1,,1,0,1,0,1
+Abnormal,one_per_patient,1,1,0,1,1,,0,0,0,0,1
+Abnormal,one_per_patient,1,1,0,1,1,,1,1,1,0,1
+Abnormal,one_per_patient,1,1,1,0,0,,0,1,0,1,1
+Abnormal,one_per_patient,1,1,1,0,0,,0,1,1,1,1
+Abnormal,one_per_patient,1,1,1,0,0,,1,1,1,1,1
+Abnormal,one_per_patient,1,1,1,1,1,,0,1,0,0,1
+Abnormal,one_per_patient,1,1,1,1,1,,0,1,0,1,1
+Abnormal,one_per_patient,1,1,1,1,1,,0,1,1,1,2
+Abnormal,one_per_patient,1,1,1,1,1,,1,1,1,1,6
+Pneumothorax,all,0,0,0,0,0,0,0,0,0,0,114
+Pneumothorax,all,0,0,0,0,0,0,1,0,0,0,2
+Pneumothorax,all,0,0,0,0,0,0,1,0,1,0,2
+Pneumothorax,all,0,0,0,0,0,0,1,1,1,1,14
+Pneumothorax,all,0,0,0,1,1,0,1,1,1,1,1
+Pneumothorax,all,0,0,0,1,1,1,1,1,1,1,1
+Pneumothorax,all,0,0,1,0,0,0,0,1,0,1,1
+Pneumothorax,all,0,0,1,0,0,0,1,1,1,1,2
+Pneumothorax,all,0,0,1,0,0,1,1,1,1,1,1
+Pneumothorax,all,0,0,1,1,1,1,0,1,0,1,1
+Pneumothorax,all,0,0,1,1,1,1,1,1,1,1,2
+Pneumothorax,all,0,1,0,0,0,0,1,1,1,1,2
+Pneumothorax,all,0,1,0,0,0,1,1,1,1,1,1
+Pneumothorax,all,0,1,0,1,1,0,1,1,1,1,2
+Pneumothorax,all,0,1,0,1,1,1,1,1,1,1,1
+Pneumothorax,all,0,1,1,0,0,0,0,1,1,1,1
+Pneumothorax,all,0,1,1,1,1,1,0,1,1,1,1
+Pneumothorax,all,0,1,1,1,1,1,1,1,1,1,8
+Pneumothorax,all,1,0,0,0,0,0,0,0,0,0,8
+Pneumothorax,all,1,0,0,0,0,1,0,0,0,0,1
+Pneumothorax,all,1,0,1,0,0,0,0,0,0,0,2
+Pneumothorax,all,1,1,0,0,0,0,0,0,0,0,3
+Pneumothorax,all,1,1,0,0,0,1,0,0,0,0,2
+Pneumothorax,all,1,1,0,0,0,1,1,0,1,0,1
+Pneumothorax,all,1,1,0,1,1,1,0,0,0,0,1
+Pneumothorax,all,1,1,1,0,0,0,0,0,0,0,1
+Pneumothorax,all,1,1,1,0,0,1,0,0,0,0,3
+Pneumothorax,all,1,1,1,1,1,1,0,0,0,0,2
+Pneumothorax,all,1,1,1,1,1,1,0,1,0,1,1
+Pneumothorax,all,1,1,1,1,1,1,1,1,1,1,6
+Pneumothorax,one_per_patient,0,0,0,0,0,0,0,0,0,0,76
+Pneumothorax,one_per_patient,0,0,0,0,0,0,1,0,1,0,2
+Pneumothorax,one_per_patient,0,0,0,0,0,0,1,1,1,1,14
+Pneumothorax,one_per_patient,0,0,1,0,0,0,1,1,0,1,1
+Pneumothorax,one_per_patient,0,0,1,1,1,1,0,1,0,1,1
+Pneumothorax,one_per_patient,0,0,1,1,1,1,1,1,1,1,1
+Pneumothorax,one_per_patient,0,1,0,0,0,0,1,1,1,1,2
+Pneumothorax,one_per_patient,0,1,0,1,1,0,1,1,1,1,1
+Pneumothorax,one_per_patient,0,1,0,1,1,1,1,1,1,1,1
+Pneumothorax,one_per_patient,0,1,1,1,1,1,0,1,1,1,1
+Pneumothorax,one_per_patient,0,1,1,1,1,1,1,1,1,1,3
+Pneumothorax,one_per_patient,1,0,0,0,0,0,0,0,0,0,3
+Pneumothorax,one_per_patient,1,1,0,0,0,1,0,0,0,0,2
+Pneumothorax,one_per_patient,1,1,0,1,1,1,0,0,0,0,1
+Pneumothorax,one_per_patient,1,1,1,0,0,1,0,0,0,0,1
+Pneumothorax,one_per_patient,1,1,1,1,1,1,0,0,0,0,5
+Pneumothorax,one_per_patient,1,1,1,1,1,1,1,1,1,1,3
+Nodule or mass,all,0,0,0,0,0,0,0,0,0,0,99
+Nodule or mass,all,0,0,0,0,0,0,1,0,0,0,4
+Nodule or mass,all,0,0,0,0,0,0,1,0,1,0,2
+Nodule or mass,all,0,0,0,0,0,0,1,0,1,1,1
+Nodule or mass,all,0,0,0,0,0,0,1,1,1,1,12
+Nodule or mass,all,0,0,0,0,0,1,0,0,0,0,2
+Nodule or mass,all,0,0,0,1,0,0,0,0,0,0,2
+Nodule or mass,all,0,0,0,1,0,0,1,0,1,1,1
+Nodule or mass,all,0,0,0,1,1,0,0,0,0,0,6
+Nodule or mass,all,0,0,0,1,1,0,1,0,0,0,1
+Nodule or mass,all,0,0,0,1,1,0,1,0,1,0,1
+Nodule or mass,all,0,0,0,1,1,0,1,1,1,1,1
+Nodule or mass,all,0,0,0,1,1,1,0,0,0,0,1
+Nodule or mass,all,0,0,0,1,1,1,1,0,1,0,1
+Nodule or mass,all,0,0,1,0,0,0,0,1,0,1,5
+Nodule or mass,all,0,0,1,0,0,0,1,1,1,1,1
+Nodule or mass,all,0,0,1,1,0,0,1,1,1,1,1
+Nodule or mass,all,0,0,1,1,1,0,1,1,1,1,3
+Nodule or mass,all,0,0,1,1,1,1,0,1,0,1,1
+Nodule or mass,all,0,0,1,1,1,1,1,1,1,1,3
+Nodule or mass,all,0,1,0,0,0,0,0,1,1,0,1
+Nodule or mass,all,0,1,0,0,0,1,0,1,1,0,1
+Nodule or mass,all,0,1,0,1,0,1,1,1,1,1,1
+Nodule or mass,all,0,1,1,0,0,0,0,1,1,1,1
+Nodule or mass,all,0,1,1,0,0,0,1,1,1,1,1
+Nodule or mass,all,0,1,1,1,0,0,1,1,1,1,1
+Nodule or mass,all,0,1,1,1,0,1,0,1,1,1,1
+Nodule or mass,all,0,1,1,1,1,1,0,1,1,1,1
+Nodule or mass,all,0,1,1,1,1,1,1,1,1,1,5
+Nodule or mass,all,1,0,0,0,0,0,0,0,0,0,15
+Nodule or mass,all,1,0,0,0,0,0,1,0,0,0,1
+Nodule or mass,all,1,1,0,0,0,0,0,0,0,0,1
+Nodule or mass,all,1,1,0,0,0,0,1,1,1,1,1
+Nodule or mass,all,1,1,0,0,0,1,0,0,0,0,1
+Nodule or mass,all,1,1,0,0,0,1,1,0,1,0,1
+Nodule or mass,all,1,1,0,1,1,1,0,0,1,0,1
+Nodule or mass,all,1,1,0,1,1,1,1,0,1,0,1
+Nodule or mass,all,1,1,1,0,0,1,0,1,0,1,1
+Nodule or mass,all,1,1,1,0,0,1,1,1,1,1,1
+Nodule or mass,all,1,1,1,1,1,0,0,1,0,1,1
+Nodule or mass,all,1,1,1,1,1,0,1,1,1,1,1
+Nodule or mass,all,1,1,1,1,1,1,0,1,0,1,1
+Nodule or mass,one_per_patient,0,0,0,0,0,0,0,0,0,0,67
+Nodule or mass,one_per_patient,0,0,0,0,0,0,1,0,0,0,1
+Nodule or mass,one_per_patient,0,0,0,0,0,0,1,1,1,1,9
+Nodule or mass,one_per_patient,0,0,0,0,0,1,0,0,0,0,1
+Nodule or mass,one_per_patient,0,0,0,1,0,0,1,1,1,1,1
+Nodule or mass,one_per_patient,0,0,0,1,1,0,0,0,0,0,5
+Nodule or mass,one_per_patient,0,0,0,1,1,0,1,0,1,1,1
+Nodule or mass,one_per_patient,0,0,0,1,1,0,1,1,1,1,2
+Nodule or mass,one_per_patient,0,0,0,1,1,1,0,0,0,0,1
+Nodule or mass,one_per_patient,0,0,0,1,1,1,1,1,1,1,1
+Nodule or mass,one_per_patient,0,0,1,0,0,0,0,1,0,1,1
+Nodule or mass,one_per_patient,0,0,1,0,0,0,1,1,1,1,1
+Nodule or mass,one_per_patient,0,0,1,1,1,0,1,1,1,1,2
+Nodule or mass,one_per_patient,0,0,1,1,1,1,1,1,1,1,2
+Nodule or mass,one_per_patient,0,1,0,0,0,1,0,1,1,0,1
+Nodule or mass,one_per_patient,0,1,0,1,0,1,1,1,1,1,1
+Nodule or mass,one_per_patient,0,1,1,0,0,0,1,1,1,1,1
+Nodule or mass,one_per_patient,0,1,1,1,0,0,1,1,1,1,1
+Nodule or mass,one_per_patient,0,1,1,1,1,1,1,1,1,1,2
+Nodule or mass,one_per_patient,1,0,0,0,0,0,0,0,0,0,7
+Nodule or mass,one_per_patient,1,0,0,0,0,0,1,0,0,0,1
+Nodule or mass,one_per_patient,1,1,0,0,0,0,0,0,0,0,1
+Nodule or mass,one_per_patient,1,1,0,0,0,1,0,0,0,0,1
+Nodule or mass,one_per_patient,1,1,0,0,0,1,1,0,1,0,1
+Nodule or mass,one_per_patient,1,1,0,1,1,1,0,0,1,0,1
+Nodule or mass,one_per_patient,1,1,1,0,0,1,0,1,0,1,1
+Nodule or mass,one_per_patient,1,1,1,0,0,1,1,1,1,1,1
+Nodule or mass,one_per_patient,1,1,1,1,1,0,0,1,0,1,1
+Nodule or mass,one_per_patient,1,1,1,1,1,0,1,1,1,1,1
+Nodule or mass,one_per_patient,1,1,1,1,1,1,0,0,0,0,1

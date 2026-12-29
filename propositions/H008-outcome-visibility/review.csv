@@ -1,0 +1,7 @@
+nct,report,registry_result,body,abstract,decision,evidence,conference_year,conference_ref
+NCT03194217,not_located,第6周ESS三个对照差均未过名义阈值,NA,NA,未取得整体成功规则,registry,,
+NCT04251910,conference,2小时PEC和第7天不良事件,NA,NA,原登记四项安全性与后期主要结果不同,registry,2024,10.1002/alz.089463
+NCT03861143,conference,第12周缓解三组各66人,NA,NA,未得规定人群的分层检验且海报人群另筛,omilancor,2023,P2216
+NCT03870334,conference,第12周CDAI缓解3/12与1/11,NA,NA,两项原始主要结果变为一项且提前终止,omilancor,2023,P2215
+NCT03449446,journal,纤维化和两项安全性,五个对安慰剂疗效比较均未达标及总体不良事件比例可核对，实验室指标限高等级,五个比较均有数值及P值，未列两项安全性总体比例,未核初始栏且探索性比较并列安全性,paired,,
+NCT04999839,journal,第12周PASI-75,五组均有数值及四个P值,五组均有数值未列P值,三个剂量通过层级检验且最低剂量未通过，未按单一剂量归类整项,paired,,

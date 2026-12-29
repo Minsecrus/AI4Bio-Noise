@@ -1,0 +1,3 @@
+tolerance,initial,forced,unique_three,tied_rows,unique_ps_rf,unique_calls,call_assignments,gap_min,gap_max,shared_pairs,changed_pairs,vertices,min_candidate,max_candidate
+1e-11,2380,2614,2528,86,2564,2570,9081072,51,54,4,2610,3557,0.929624,0.963751
+1e-10,1077,2614,2528,86,2564,2570,9081072,51,54,4,2610,3557,0.929624,0.963751

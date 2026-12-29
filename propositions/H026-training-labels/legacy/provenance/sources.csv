@@ -1,0 +1,12 @@
+file,sha256,url
+H026/legacy/sourcing/thesis.pdf,c2d97ca4ddff14bed976837d65a3fb918b8bcb72df862d63c40081b086e73909,https://discovery.ucl.ac.uk/id/eprint/10184466/2/Thesis_ImkeEnsinck_final.pdf
+H026/legacy/sourcing/dierks.pdf,84c3f2d92cb12e9bd442b4583a9620b71ade762f3a738e95a6b60aa5450ac134,https://weizmann.elsevierpure.com/ws/portalfiles/portal/111309168/ss_NatureMethods_MultiplexedProfilingFacilitates_2021AM.pdf
+H026/legacy/sourcing/bioV1.xlsx,0c8394502cc285415530439726bb615aa1a7478506f75eed4e3d12f6f101774c,https://www.biorxiv.org/content/biorxiv/early/2023/02/10/2023.02.10.528004/DC2/embed/media-2.xlsx?download=true
+H026/legacy/sourcing/bioV2.xlsx,0c8394502cc285415530439726bb615aa1a7478506f75eed4e3d12f6f101774c,https://www.biorxiv.org/content/biorxiv/early/2023/06/02/2023.02.10.528004/DC6/embed/media-6.xlsx?download=true
+H026/legacy/sourcing/bioV1_S3.xlsx,280ce884ad77f4c154d65d8d396d9bb0a3f2024cf39f58480ffc31d4004a5a6b,https://www.biorxiv.org/content/biorxiv/early/2023/02/10/2023.02.10.528004/DC6/embed/media-6.xlsx
+H026/legacy/sourcing/bioV2_S3.xlsx,280ce884ad77f4c154d65d8d396d9bb0a3f2024cf39f58480ffc31d4004a5a6b,https://www.biorxiv.org/content/biorxiv/early/2023/06/02/2023.02.10.528004/DC3/embed/media-3.xlsx
+H026/legacy/sourcing/224835.soft.gz,c19d6072e4d16ba7a997086a8dbdcac2bf76f8451e881e7067585cadff3ff5ad,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE224nnn/GSE224835/soft/GSE224835_family.soft.gz
+H026/legacy/sourcing/224835_filelist.txt,a0aa2f6d0c15d7535a8baabe7437358c1b31fd77a72cfe2901b564cd21f6b0d6,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE224nnn/GSE224835/suppl/filelist.txt
+H026/legacy/sourcing/crick.json,d48ea4288bfa308581658bc644f508d1d820a9a1ccf67247e936f315545004bb,https://api.figshare.com/v2/articles/23899104
+H026/legacy/sourcing/ebi_citing.json,811cc170047ed2c33c5ede233d3849f9a9109c7b29562688527ae9d2828046c2,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=CITES%3A37490041_MED&format=json&pageSize=1000
+H026/legacy/sourcing/tx0074.zip,3423d2f96ba73fee6cb56200c59ced6840bc150d81b5533d1fbca6a640340651,https://codeload.github.com/AngelCampos/txtools/zip/29312e3bf1ef9424925c5141134de9e8b6108c81

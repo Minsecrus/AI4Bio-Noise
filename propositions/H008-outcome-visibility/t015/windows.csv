@@ -1,0 +1,13 @@
+asset,scope,nct,linkage,first_us,end_24m,window,first_eu_if_checked,enrolled
+BEN-2293,II,NCT04737304,matched,,,no_US_results,2023-11-01,123
+Bavisant,II,NCT03194217,direct,2020-11-24,2022-11-24,complete,,244
+Dexmedetomidine (BXCL-501),II,NCT04251910,matched,2023-09-21,2025-09-21,complete,,100
+BDTX-189,II,NCT04209465,phase_conflict,2025-04-17,2027-04-17,short,,91
+Sulindac (HLX-0201),II,NCT04823052,direct,,,no_US_results,,0
+HST-5040,II,NCT04732429,direct,,,no_US_results,2024-02-10,26
+Omilancor,II,NCT03861143,matched,2022-11-03,2024-11-03,complete,,198
+Omilancor,II,NCT03870334,matched,2023-12-04,2025-12-04,complete,,27
+Firsocostat,II,NCT03449446,matched,2020-12-03,2022-12-03,complete,,395
+NDI-034858,II,NCT04999839,ref_nct,2023-09-28,2025-09-28,complete,,259
+Fasoracetam (NB-001),II,NCT05290493,matched,2025-02-10,2027-02-10,short,,37
+NEU-723,I,NCT05633745,direct,,,no_US_results,,40

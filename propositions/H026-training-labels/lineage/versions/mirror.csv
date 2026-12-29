@@ -1,0 +1,6 @@
+key,file,archive_utc,url,sha256
+review,pcscratch/lin16.txt,,https://pmc-oa-opendata.s3.amazonaws.com/PMC8517552.1/PMC8517552.1.xml,0b274b564651fc2b629f5c270b670cd69ee4d925a56a7abab41276833db081a6
+first,pcscratch/lin10.txt,20211129111753,https://web.archive.org/web/20211129111753id_/http://lin-group.cn/server/m6Apred,3db77483498a9ac451490474a20fd73a6750db51656f140dba2b5620747c64fb
+citation,pcscratch/lin20.txt,20220122135702,https://web.archive.org/web/20220122135702id_/http://lin-group.cn/server/m6A/Citation.htm,35651d7db1ce8d5401f57540e3368cf5b3e8efc734a7abad8b27875aba4c24e6
+data,pcscratch/lin21.txt,20220122153449,https://web.archive.org/web/20220122153449id_/http://lin-group.cn/server/m6A/data.htm,422e2dc5cd7a058714994f3e929020fd26a36d2c48477c0fa0393f6aaa8b5360
+last,pcscratch/lin23.txt,20230606090529,https://web.archive.org/web/20230606090529id_/http://lin-group.cn/server/m6Apred,3db77483498a9ac451490474a20fd73a6750db51656f140dba2b5620747c64fb

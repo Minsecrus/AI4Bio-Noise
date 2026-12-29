@@ -1,0 +1,7 @@
+target,scope,official,positive,equal,negative,minimum,maximum
+Abnormal,all,0.00000000,9,1,0,0.00000000,8.32079208
+Abnormal,one_per_patient,1.11111111,9,0,1,-0.11764706,4.50909091
+Pneumothorax,all,3.91504018,9,0,1,-0.12592593,5.89379085
+Pneumothorax,one_per_patient,0.33333333,6,4,0,0.00000000,1.67741935
+Nodule or mass,all,-0.69154229,9,0,1,-0.69154229,1.82706767
+Nodule or mass,one_per_patient,1.99325843,8,0,2,-0.36538462,2.07586207

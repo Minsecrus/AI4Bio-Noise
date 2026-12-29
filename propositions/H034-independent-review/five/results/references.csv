@@ -1,0 +1,33 @@
+target,scope,old,reference,selected,selected_hits,remaining,remaining_hits,same_hits,five_only,other_only,human_expected,joint_hits
+Abnormal,all,0,five,18,15,54,29,44,0,0,18.00000000,18
+Abnormal,all,0,alternate,18,15,54,23,38,6,0,17.30769231,18
+Abnormal,all,1,five,29,10,87,5,15,0,0,13.00000000,13
+Abnormal,all,1,alternate,29,14,87,5,15,0,4,16.00000000,17
+Abnormal,one_per_patient,0,five,12,9,37,18,27,0,0,12.00000000,12
+Abnormal,one_per_patient,0,alternate,12,9,37,15,24,3,0,12.00000000,12
+Abnormal,one_per_patient,1,five,17,8,52,6,14,0,0,10.88888889,12
+Abnormal,one_per_patient,1,alternate,17,9,52,6,14,0,1,11.11111111,12
+Pneumothorax,all,0,five,39,15,118,2,17,0,0,15.23880597,17
+Pneumothorax,all,0,alternate,39,15,118,2,17,0,0,15.23880597,17
+Pneumothorax,all,0,four,39,14,118,2,14,3,2,15.11940299,16
+Pneumothorax,all,1,five,7,6,24,4,10,0,0,4.84615385,7
+Pneumothorax,all,1,alternate,7,6,24,4,10,0,0,4.84615385,7
+Pneumothorax,all,1,four,7,7,24,10,10,0,7,6.46153846,7
+Pneumothorax,one_per_patient,0,five,25,6,78,2,8,0,0,8.00000000,8
+Pneumothorax,one_per_patient,0,alternate,25,6,78,2,8,0,0,8.00000000,8
+Pneumothorax,one_per_patient,0,four,25,5,78,2,7,1,0,7.00000000,7
+Pneumothorax,one_per_patient,1,five,3,3,12,6,9,0,0,2.66666667,3
+Pneumothorax,one_per_patient,1,alternate,3,3,12,6,9,0,0,2.66666667,3
+Pneumothorax,one_per_patient,1,four,3,3,12,9,9,0,3,3.00000000,3
+Nodule or mass,all,0,five,40,19,121,12,31,0,0,18.35820896,18
+Nodule or mass,all,0,alternate,40,15,121,9,24,7,0,14.06716418,14
+Nodule or mass,all,0,four,40,10,121,7,14,17,3,13.38805970,13
+Nodule or mass,all,1,five,6,2,21,3,5,0,0,3.33333333,3
+Nodule or mass,all,1,alternate,6,2,21,3,5,0,0,3.33333333,3
+Nodule or mass,all,1,four,6,3,21,4,3,2,4,3.66666667,3
+Nodule or mass,one_per_patient,0,five,25,13,76,6,19,0,0,9.60674157,12
+Nodule or mass,one_per_patient,0,alternate,25,10,76,6,16,3,0,7.46067416,9
+Nodule or mass,one_per_patient,0,four,25,6,76,3,7,12,2,6.43820225,7
+Nodule or mass,one_per_patient,1,five,4,1,13,3,4,0,0,2.40000000,2
+Nodule or mass,one_per_patient,1,alternate,4,1,13,3,4,0,0,2.40000000,2
+Nodule or mass,one_per_patient,1,four,4,2,13,4,2,2,4,2.40000000,2

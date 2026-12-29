@@ -1,0 +1,5 @@
+method,tp,tn,fold_acc,pool_acc,fold_match,pool_match,possible_margins,tp_min,tp_max,tn_min,tn_max,min_free,min_fixed
+PCP,910,896,69.09,69.09,False,False,16,896,899,903,906,18,27
+RFHC-GAC,939,962,72.72,72.72,False,False,6,938,940,972,973,10,32
+PS(1-mer)NP,979,963,74.28,74.29,True,False,6,978,980,963,964,0,0
+Ensemble classifier,1055,1058,80.83,80.83,False,True,4,1055,1056,1058,1059,0,8

@@ -1,0 +1,9 @@
+method,scale,power,distinct,unused
+PCP,raw,1,822,485
+PCP,raw,2,815,492
+PCP,standardized,1,901,406
+PCP,standardized,2,901,406
+RFHC-GAC,raw,1,693,614
+RFHC-GAC,raw,2,680,627
+RFHC-GAC,standardized,1,769,538
+RFHC-GAC,standardized,2,789,518

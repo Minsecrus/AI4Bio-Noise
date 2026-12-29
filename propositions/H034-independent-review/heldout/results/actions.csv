@@ -1,0 +1,5 @@
+task,scope,n,budget,before,random_expected,found,min_found,max_found,missed,after_review,introduced_by_flip,net_removed_by_flip,after_flip
+Pneumothorax,all,408,101,51,12.42927374,29,29,29,22,22,72,-43,94
+Pneumothorax,one_per_patient,180,44,19,4.18787879,9,9,9,10,10,35,-26,45
+Nodule or mass,all,408,101,46,11.31311554,24,24,24,22,22,77,-53,99
+Nodule or mass,one_per_patient,180,44,24,5.83225806,14,14,14,10,10,30,-16,40

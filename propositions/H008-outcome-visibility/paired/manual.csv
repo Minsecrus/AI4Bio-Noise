@@ -1,0 +1,9 @@
+url,locator,date_read,variable,values
+https://onlinelibrary.wiley.com/doi/full/10.1002/hep.31622,Article metadata,2026-12-29,first_published,2020-11-10
+https://onlinelibrary.wiley.com/doi/full/10.1002/hep.31622,Results - Patients,2026-12-29,randomized_and_treated,392
+https://onlinelibrary.wiley.com/doi/full/10.1002/hep.31622,Results - Histological Parameters - paragraph 1,2026-12-29,percentage,not_listed|12|12|15|19|21|11
+https://onlinelibrary.wiley.com/doi/full/10.1002/hep.31622,Results - Histological Parameters - paragraph 1,2026-12-29,p_vs_placebo,0.94|0.96|0.62|0.26|0.17
+https://onlinelibrary.wiley.com/doi/full/10.1002/hep.31622,Results - Table 4 - >=1 AE,2026-12-29,ae_count,33|34|37|70|74|71|31
+https://onlinelibrary.wiley.com/doi/full/10.1002/hep.31622,Results - Table 4 - >=1 AE,2026-12-29,ae_pct,85|85|93|89|96|91|79
+https://onlinelibrary.wiley.com/doi/full/10.1002/hep.31622,Results - Table 4 - lab abnormalities,2026-12-29,lab_coverage,grades_3_4_only
+https://onlinelibrary.wiley.com/doi/full/10.1002/hep.31622,Discussion - final paragraph,2026-12-29,primary_efficacy_endpoint,not_met

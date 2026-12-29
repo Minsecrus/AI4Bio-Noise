@@ -1,0 +1,15 @@
+endpoint,restriction,hits,pairs
+listed,fixed_calls,12,13
+listed,fixed_calls,25/2,1
+listed,fixed_calls,13,566
+listed,fixed_calls,14,1
+listed,within_fold,12,52
+listed,within_fold,25/2,1
+listed,within_fold,13,1009
+listed,within_fold,14,5
+strong,fixed_calls,11,12
+strong,fixed_calls,12,568
+strong,fixed_calls,13,1
+strong,within_fold,11,48
+strong,within_fold,12,1014
+strong,within_fold,13,5

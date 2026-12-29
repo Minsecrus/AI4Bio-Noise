@@ -1,0 +1,7 @@
+nct,asset,linkage,start,deadline,historical_basis,early_outcomes,early_timing,registry,report,pmid,publication,conference_year,conference_ref,body,abstract,unresolved_trial_rule,source
+NCT03194217,Bavisant,direct,2020-11-24,2022-11-24,original_explicit,ESS absolute change,6 weeks,第6周ESS三个对照差均未过名义阈值,not_located,,,,,NA,NA,未取得整体成功规则,registry/results.csv
+NCT03449446,Firsocostat,matched,2020-12-03,2022-12-03,early_only,AEs|lab abnormalities|fibrosis improvement >=1 stage without worsening NASH,Up to 52 Weeks|Up to 52 weeks|Week 48,纤维化和两项安全性,journal,33169409,2020-11-10,,,五个对安慰剂疗效比较均未达标及总体不良事件比例可核对，实验室指标限高等级,五个比较均有数值及P值，未列两项安全性总体比例,未核初始栏且探索性比较并列安全性,paired/outcomes.csv
+NCT03861143,Omilancor,matched,2022-11-03,2024-11-03,early_only,total Mayo <=2; all subscores <=1,12 weeks,第12周缓解三组各66人,conference,,,2023,P2216,NA,NA,未得规定人群的分层检验且海报人群另筛,omilancor/registry.csv
+NCT03870334,Omilancor,matched,2023-12-04,2025-12-04,original_explicit,CDAI <150|SES-CD reduction 50%,12 weeks|12 weeks,第12周CDAI缓解3/12与1/11,conference,,,2023,P2215,NA,NA,两项原始主要结果变为一项且提前终止,omilancor/registry.csv
+NCT04251910,Dexmedetomidine (BXCL-501),matched,2023-09-21,2025-09-21,original_same_as_current,AEs|lab abnormalities|vital sign abnormalities|ECG findings,7 days|7 days|7 days|7 days,2小时PEC和第7天不良事件,conference,,,2024,10.1002/alz.089463,NA,NA,原登记四项安全性与后期主要结果不同,registry/results.csv
+NCT04999839,NDI-034858,ref_nct,2023-09-28,2025-09-28,original_same_as_current,PASI-75,Week 12,第12周PASI-75,journal,39167366,2024-08-21,,,五组均有数值及四个P值,五组均有数值未列P值,三个剂量通过层级检验且最低剂量未通过，未按单一剂量归类整项,paired/outcomes.csv

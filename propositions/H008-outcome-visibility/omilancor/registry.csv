@@ -1,0 +1,6 @@
+nct,protocol,status,first_post,first_result,cutoff,endpoint,time,population,arm,n,value,unit
+NCT03861143,BT-11-201,COMPLETED,2019-03-04,2022-11-03,2024-11-03,Clinical Remission,Week 12,ITT,BT-11 Low-dose (440 mg),66,30.3,percent
+NCT03861143,BT-11-201,COMPLETED,2019-03-04,2022-11-03,2024-11-03,Clinical Remission,Week 12,ITT,BT-11 High-dose (880 mg),66,31.8,percent
+NCT03861143,BT-11-201,COMPLETED,2019-03-04,2022-11-03,2024-11-03,Clinical Remission,Week 12,ITT,Placebo,66,22.7,percent
+NCT03870334,BT-11-202,TERMINATED,2019-03-12,2023-12-04,2025-12-04,Clinical Remission Rate,12 weeks,unspecified,BT-11 880 mg,12,3,count
+NCT03870334,BT-11-202,TERMINATED,2019-03-12,2023-12-04,2025-12-04,Clinical Remission Rate,12 weeks,unspecified,Placebo,11,1,count

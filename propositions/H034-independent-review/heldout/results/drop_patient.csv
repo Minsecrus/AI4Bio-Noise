@@ -1,0 +1,5 @@
+task,old,deletions,valid,positive,min_gap,max_gap
+Pneumothorax,0,180,180,180,0.14576803,0.19330950
+Pneumothorax,1,180,180,180,0.38131313,0.54054054
+Nodule or mass,0,180,180,180,0.12222222,0.17840055
+Nodule or mass,1,180,180,180,0.33957219,0.45989305

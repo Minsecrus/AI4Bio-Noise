@@ -1,0 +1,9 @@
+endpoint,rule,budget,minimum,inferred,maximum
+listed,DP,36,3,37/3,15
+listed,DP,61,11,17,19
+listed,DPO,36,9,13,17
+listed,DPO,61,11,17,18
+strong,DP,36,2,34/3,14
+strong,DP,61,10,15,17
+strong,DPO,36,9,12,16
+strong,DPO,61,10,16,17

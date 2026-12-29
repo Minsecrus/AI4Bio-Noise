@@ -1,0 +1,41 @@
+method,fold,n,tp,tp_both,tp_neither,tn,tn_both,tn_neither
+PCP,1,131,91,,,83,,
+PCP,2,131,89,,,81,,
+PCP,3,131,94,,,86,,
+PCP,4,131,95,,,97,,
+PCP,5,131,86,,,97,,
+PCP,6,131,95,,,93,,
+PCP,7,131,93,,,89,,
+PCP,8,130,80,,,93,,
+PCP,9,130,94,,,89,,
+PCP,10,130,93,,,88,,
+RFHC-GAC,1,131,95,91,25,86,81,34
+RFHC-GAC,2,131,86,85,37,109,103,19
+RFHC-GAC,3,131,89,84,29,96,91,30
+RFHC-GAC,4,131,101,98,28,88,86,33
+RFHC-GAC,5,131,103,98,21,99,88,25
+RFHC-GAC,6,131,95,88,27,100,89,26
+RFHC-GAC,7,131,94,89,27,94,90,28
+RFHC-GAC,8,130,85,82,35,92,84,28
+RFHC-GAC,9,130,96,87,24,101,85,25
+RFHC-GAC,10,130,95,90,28,97,93,24
+PS(1-mer)NP,1,131,105,,,95,,
+PS(1-mer)NP,2,131,103,,,99,,
+PS(1-mer)NP,3,131,107,,,101,,
+PS(1-mer)NP,4,131,100,,,99,,
+PS(1-mer)NP,5,131,89,,,91,,
+PS(1-mer)NP,6,131,104,,,99,,
+PS(1-mer)NP,7,131,102,,,101,,
+PS(1-mer)NP,8,130,94,,,97,,
+PS(1-mer)NP,9,130,87,,,94,,
+PS(1-mer)NP,10,130,88,,,87,,
+Ensemble classifier,1,131,110,,,98,,
+Ensemble classifier,2,131,104,,,110,,
+Ensemble classifier,3,131,106,,,104,,
+Ensemble classifier,4,131,110,,,107,,
+Ensemble classifier,5,131,106,,,106,,
+Ensemble classifier,6,131,109,,,111,,
+Ensemble classifier,7,131,106,,,109,,
+Ensemble classifier,8,130,95,,,107,,
+Ensemble classifier,9,130,105,,,107,,
+Ensemble classifier,10,130,104,,,99,,

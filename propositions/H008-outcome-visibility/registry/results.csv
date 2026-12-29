@@ -1,0 +1,17 @@
+nct,endpoint,time,group,arm,n,value,comparison_ids,p
+NCT03194217,ESS,6 weeks,OG000,Placebo,60,-4.34,,
+NCT03194217,ESS,6 weeks,OG001,"BEN-2001, 0.5mg",60,-4.64,OG001,0.668
+NCT03194217,ESS,6 weeks,OG002,"BEN-2001, 1.0mg",60,-3.46,OG002,0.213
+NCT03194217,ESS,6 weeks,OG003,"BEN-2001, 3.0mg",64,-4.73,OG003,0.575
+NCT04251910,PEC,Baseline and 2 hours post-dose,OG000,Part A-30 mcg BXCL501,16,-5.4,OG000|OG003,0.0813
+NCT04251910,PEC,Baseline and 2 hours post-dose,OG001,Part A-60 mcg BXCL501,20,-7.1,OG001|OG003,0.0011
+NCT04251910,PEC,Baseline and 2 hours post-dose,OG002,Part A-90 mcg BXCL501,0,,,
+NCT04251910,PEC,Baseline and 2 hours post-dose,OG003,Part A-Placebo,14,-2.9,,
+NCT04251910,PEC,Baseline and 2 hours post-dose,OG004,Part B-40 Mcg-BXCL501,23,-6.8,OG004|OG005,0.0002
+NCT04251910,PEC,Baseline and 2 hours post-dose,OG005,Part B-Placebo,23,-1.8,,
+NCT04251910,Adverse Events,Day 7 post dose,OG000,Part A-30 mcg BXCL501,16,11,,
+NCT04251910,Adverse Events,Day 7 post dose,OG001,Part A-60 mcg BXCL501,20,14,,
+NCT04251910,Adverse Events,Day 7 post dose,OG002,Part A- 90 mcg BXCL501,4,4,,
+NCT04251910,Adverse Events,Day 7 post dose,OG003,Part A-Placebo,14,0,,
+NCT04251910,Adverse Events,Day 7 post dose,OG004,Part B-40 Mcg-BXCL501,23,12,,
+NCT04251910,Adverse Events,Day 7 post dose,OG005,Part B-Placebo,23,2,,

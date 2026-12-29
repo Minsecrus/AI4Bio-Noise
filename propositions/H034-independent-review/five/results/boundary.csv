@@ -1,0 +1,13 @@
+target,scope,old,n,disagreements,k,boundary_votes,fixed_hits,tie_n,tie_disagreements,tie_slots,model_hits,human_expected,joint_hits,gain
+Abnormal,all,0,72,44,18,2,0,26,26,18,15,18.00000000,18,0.00000000
+Abnormal,all,1,116,15,29,1,11,24,4,12,10,13.00000000,13,0.00000000
+Abnormal,one_per_patient,0,49,27,12,2,0,16,16,12,9,12.00000000,12,0.00000000
+Abnormal,one_per_patient,1,69,14,17,1,10,18,4,4,8,10.88888889,12,1.11111111
+Pneumothorax,all,0,157,17,39,0,15,134,2,16,15,15.23880597,17,1.76119403
+Pneumothorax,all,1,31,10,7,2,0,13,9,7,6,4.84615385,7,2.15384615
+Pneumothorax,one_per_patient,0,103,8,25,0,8,92,0,14,6,8.00000000,8,0.00000000
+Pneumothorax,one_per_patient,1,15,9,3,2,0,9,8,3,3,2.66666667,3,0.33333333
+Nodule or mass,all,0,161,31,40,0,17,134,14,13,19,18.35820896,18,-0.35820896
+Nodule or mass,all,1,27,5,6,1,3,6,2,1,2,3.33333333,3,-0.33333333
+Nodule or mass,one_per_patient,0,101,19,25,0,8,89,11,13,13,9.60674157,12,2.39325843
+Nodule or mass,one_per_patient,1,17,4,4,2,0,5,3,4,1,2.40000000,2,-0.40000000

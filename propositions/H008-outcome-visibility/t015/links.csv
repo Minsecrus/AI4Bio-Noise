@@ -1,0 +1,13 @@
+page,asset,s2_phase,s2_decision,ref,nct,how,query,justification
+5,BEN-2293,II,Unsuccessful,3,NCT04737304,matched,0,BenevolentAI、特应性皮炎及 I/II 期唯一对应，欧盟登记另列该号
+5,Bavisant,II,Unsuccessful,4,NCT03194217,direct,,补表参考文献 4 明列该号。CASPAR 登记以 BEN-2001 为题
+5,Dexmedetomidine (BXCL-501),II,Successful,8,NCT04251910,matched,1,公告标题明确 TRANQUILITY、痴呆症与 I/II 期。另一项 NCT05276830 在公告后才开始
+5,BDTX-189,II,Terminated,12,NCT04209465,phase_conflict,2,MasterKey-01 为该代码唯一命中且正式题名为 I/II 期，当前登记阶段字段与结果只有 I 期，不计作 II 期结果
+6,Sulindac (HLX-0201),II,Terminated,20,NCT04823052,direct,,补表参考文献 20 明列。登记撤回，零人入组
+6,HST-5040,II,Terminated,21,NCT04732429,direct,,补表参考文献 21 明列。欧盟同协议号另有报告
+6,Omilancor,II,Successful,24,NCT03861143,matched,3,BT-11-201 溃疡性结肠炎。公告 P2216 的活跃疾病人群与登记 ITT 口径有别
+6,Omilancor,II,Successful,24,NCT03870334,matched,3,BT-11-202 克罗恩病。公告 P2215 的 CDAI 比例与登记值相符。另一个 NCT05057273 撤回且零入组
+6,Firsocostat,II,Unsuccessful,28,NCT03449446,matched,4,Gilead 当日同病种同组合 48 周 ATLAS 公告，另两组 NCT02781584 和 NCT03987074 主要完成日晚于公告日
+6,NDI-034858,II,Successful,30,NCT04999839,ref_nct,5,参考文献 30 的申办方公告银屑病段明列该号，另列的 NCT05153148 对应关节炎
+7,Fasoracetam (NB-001),II,Successful,31,NCT05290493,matched,6,Nobias 名称、NB-001、儿童与 II 期合并定位。同代码检出其他机构项目，不采用
+6,NEU-723,I,Terminated,27,NCT05633745,direct,,补表参考文献 27 明列，仅补查 I 期，不纳入主组

@@ -1,0 +1,6 @@
+scope,images,patients,female,median_age,train,val,test
+candidate,813,533,375,50,554,71,188
+extra,3,3,0,54,3,0,0
+published,810,532,375,49.5,551,71,188
+all,188,118,109,49.0,0,0,188
+one_per_patient,118,118,62,48.5,0,0,118

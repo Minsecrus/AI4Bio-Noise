@@ -1,0 +1,15 @@
+nct,source,arm,endpoint,n,rate,compatible_count,status
+NCT03861143,registry,BT-11 Low-dose (440 mg),Clinical Remission,66,30.3,20,inferred_if_raw
+NCT03861143,registry,BT-11 High-dose (880 mg),Clinical Remission,66,31.8,21,inferred_if_raw
+NCT03861143,registry,Placebo,Clinical Remission,66,22.7,15,inferred_if_raw
+NCT03870334,registry,BT-11 880 mg,Clinical Remission Rate,12,25.0,3,reported
+NCT03870334,registry,Placebo,Clinical Remission Rate,11,9.1,1,reported
+NCT03861143,uc-poster.pdf,unspecified,clinical,23,30.4,7,inferred_if_raw
+NCT03861143,uc-poster.pdf,placebo,clinical,27,3.7,1,inferred_if_raw
+NCT03861143,slides.pdf,low,clinical,23,30.4,7,inferred_if_raw
+NCT03861143,slides.pdf,high,clinical,19,21.1,4,inferred_if_raw
+NCT03861143,slides.pdf,placebo,clinical,27,3.7,1,inferred_if_raw
+NCT03870334,cd-poster.pdf,active,CDAI,12,25.0,3,reported
+NCT03870334,cd-poster.pdf,placebo,CDAI,11,9.1,1,reported
+NCT03870334,cd-poster.pdf,active,PRO-2,12,41.7,5,reported
+NCT03870334,cd-poster.pdf,placebo,PRO-2,11,9.1,1,reported

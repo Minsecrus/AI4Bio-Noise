@@ -1,0 +1,4 @@
+file,source,sha256
+machine_learning_forks.json,https://api.github.com/repos/chr2117216003/machine_learning/forks?per_page=100,805009cf7835b8bcbc59a3a705b2565634a824f7d76bb0edee1e40ae124099fb
+Bioinfomatics_forks.json,https://api.github.com/repos/chr2117216003/Bioinfomatics/forks?per_page=100,cab48535e93e2d31744322727aa7b1877664692537c4f7f40b192defa1afc531
+forkrefs.json,git ls-remote --heads --tags,0bf4de930370d3756fb771e8cec65cd1ac03c035f0b8c9561523bf60212de6ff

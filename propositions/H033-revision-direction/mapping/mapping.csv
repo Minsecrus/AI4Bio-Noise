@@ -1,0 +1,6 @@
+pdb,auth_chain,label_chain,s1_row,cluster,shift,old_to_new_if_x_minus_y,entity_length,paired_ca,auth_minus_label,s1,auth_if_label,auth_if_author,pad,buffer_if_label,buffer_if_author
+4MMX,A,A,10298,7417,-1,1,959,924,0,566-571,566-571,566-571,5,561-576,561-576
+6GZ3,BJ,BA,2245,15435,-1,1,179,179,1,158-177,159-178,158-177,5,154-180,153-180
+6VU3,r,FB,10702,4231,1,-1,149,149,0,51-74,51-74,51-74,5,46-79,46-79
+6X6T,r,HB,10711,4231,1,-1,149,149,0,51-74,51-74,51-74,5,46-79,46-79
+6XDR,r,GB,10639,4231,1,-1,149,149,0,51-74,51-74,51-74,5,46-79,46-79

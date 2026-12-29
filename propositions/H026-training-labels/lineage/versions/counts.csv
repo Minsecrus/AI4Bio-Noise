@@ -1,0 +1,5 @@
+source,output_name,accuracy,n,correct,experiment,experiment_correct
+checkpoint,PCP_predict_original.csv,0.690895179801,2614,1806,PCP_predict.csv,1806
+notebook,independent_PCP_predict.csv,0.687069625096,2614,1796,PCP_predict.csv,1806
+notebook,GAC_RFH_original.csv,0.727237949503,2614,1901,GAC_RFH_independent_test__.csv,1901
+checkpoint,independent_RFHC_GAC_predict.csv,0.726855394032,2614,1900,GAC_RFH_independent_test__.csv,1901

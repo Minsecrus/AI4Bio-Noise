@@ -1,0 +1,6 @@
+scope,images,rows,readers,rows_1,rows_2,rows_3,rows_4,rows_5,distinct_1,distinct_2,distinct_3
+test,1962,5868,11,0,22,1937,2,1,0,22,1940
+val,2414,7213,13,2,25,2387,0,0,2,25,2387
+test_scored,408,1223,10,0,2,405,1,0,0,2,406
+five,810,2430,11,0,1,808,1,0,0,1,809
+five_scored,188,564,10,0,1,186,1,0,0,1,187

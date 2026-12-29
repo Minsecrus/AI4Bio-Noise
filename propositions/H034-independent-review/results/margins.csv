@@ -1,0 +1,5 @@
+split,task,images,old_yes,old_no,version_disagreements,reviewed_yes,reviewed_no
+test,Pneumothorax,408,50,358,0,43,365
+test,Nodule or mass,408,46,362,1,66,342
+val,Pneumothorax,527,7,520,0,3,524
+val,Nodule or mass,527,50,477,0,61,466

@@ -1,0 +1,13 @@
+file,sha256,url
+H026/backtest/past/elstart.json,8dc983d0c21fb08137e51fd80623dcd93d98a65f9887eb41c29edbeac40e1789,https://archive.softwareheritage.org/api/1/origin/https://github.com/chr2117216003/M6APred-EL/visit/1/
+H026/backtest/past/epiold.json,f91e9b21fc950a67dd2eeedd868f1bdf4d5a545da1109a2a64bb08d7df743778,https://archive.softwareheritage.org/api/1/origin/https://github.com/novoalab/EpiNano/visit/11/
+H026/backtest/past/snapshot.json,4e7986bbebe7d630cd2ed43a3a3d0671dabd69c23587ee9873c2a06351b7f7d5,https://archive.softwareheritage.org/api/1/snapshot/9502efd1485456773ccfeeccfe7232caac043a28/
+H026/backtest/past/rev.json,6c590069e3efae1362ceea9735615202052947611f79d3958b6d4fb1ad02e3ff,https://archive.softwareheritage.org/api/1/revision/e28ab43983a57df921a039961fe7ebe43f58064b/
+H026/backtest/past/tree.json,d0284ef68fa2ad238d13fb5a7081c38985b9ea4105ca00284e5763ab1d75b422,https://archive.softwareheritage.org/api/1/directory/263eeb7a52637b059004170b70c74fd173f2a24e/
+H026/backtest/past/experiments.json,a953cdab765f0f1532547a1847cf146b35a4edf6ce2df0f7a4576a7ba9b0fc80,https://archive.softwareheritage.org/api/1/directory/d46fc68377950f9850962e30e0bc72892bfde6c8/
+H026/backtest/past/epioldsnapshot.json,9d55c21d2ac48b7da58be0a450a879f99666fd84b7836668f5f764248e2df6c5,https://archive.softwareheritage.org/api/1/snapshot/bdf8f1c7d4cd21464714c9d66f625a43cc87aebe/
+H026/backtest/past/epioldrev.json,cee754ee697098f62ea6ebfab804e1fb3c511326e3bb0990594ea0912e40d35b,https://archive.softwareheritage.org/api/1/revision/b0bd00d8a4880f8e339c6ef23167835cc97aedbb/
+H026/backtest/past/epioldtree.json,3cf3eed6fb8c16c26ca7e19f620d4dde6da1123887787d2d63b158da5718f45b,https://archive.softwareheritage.org/api/1/directory/568b8585d4ba6a44fc9a325b0837414bfb8331f1/
+H026/backtest/past/epirefs.json,a9de727180494421c8eefd40201ef2f4db0df6306fced8a076ccb846279fc2bc,https://archive.softwareheritage.org/api/1/directory/5797f3e1a3efcbba203a63cfb04ea6c5a6357628/
+H026/backtest/past/epirev.json,de81831a8ab71e31b0fe663fb544b6cfbcb695f84cdbcbac93552f70cbbd8d06,https://archive.softwareheritage.org/api/1/revision/2ca4b058409f8452d314e6760a04e61d66086ac4/
+H026/legacy/sourcing/ucl.html,3ba67cbca6fb5bf63e6409899af9d915d15cb62e1bc90e4db3a1a5ae26474ed9,https://discovery.ucl.ac.uk/id/eprint/10184466/

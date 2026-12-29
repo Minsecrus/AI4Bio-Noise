@@ -1,0 +1,12 @@
+file,url,sha256,size,locator
+NCT03449446.json,https://clinicaltrials.gov/api/v2/studies/NCT03449446,40eefde36249f8ee8afce23b2030e9bf2438954d7635e6df27cc5e3837248c4f,118212,resultsSection.outcomeMeasuresModule PRIMARY 1-3
+gilead.pdf,https://s29.q4cdn.com/585078350/files/doc_financials/2018/q2/Gilead-Q2-2018-Earnings-Slides_FINAL.pdf,1d28e52eab661b1360aa95729051e12e9d76e53af8d17eb67dba2f23cfa01acd,1522813,PDF 1 and 50
+Prot_000.pdf,https://cdn.clinicaltrials.gov/large-docs/46/NCT03449446/Prot_000.pdf,c06ea96b11c5dc0721eb234d80b4e83ca249b001ad520fd8d55d017f0133f8fc,7052749,PDF 1 and 14
+SAP_001.pdf,https://cdn.clinicaltrials.gov/large-docs/46/NCT03449446/SAP_001.pdf,85c5c36a3fdd7d2040e984921c9446e513b6e474ba4d4739356a66c8afd0520f,3464229,PDF 10 and 15
+33169409.json,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33169409%20AND%20SRC:MED&resultType=core&format=json,e6f879b2550790797d83720d88ff2409fa1b8000aed480539dec2024da501590,16664,abstractText and firstIndexDate
+atlas_CR.json,https://api.crossref.org/works/10.1002/hep.31622,90512ae468cd052e91be64e171563a90b05df8788144033958d632c0239e0c01,20860,message.created and published-print
+NCT04999839.json,https://clinicaltrials.gov/api/v2/studies/NCT04999839,97a7f0cf97afb431eadba9371a6d5e7ac64ba1d8f29822d0b4741ec00c28d6f3,76142,resultsSection.outcomeMeasuresModule PRIMARY 1
+Prot_002.pdf,https://cdn.clinicaltrials.gov/large-docs/39/NCT04999839/Prot_002.pdf,1998adbc9ae5c9f6c0d926a99dd40c3c1e617581696fed6ea95228016fb47415,1753603,PDF 8 and 28
+SAP_003.pdf,https://cdn.clinicaltrials.gov/large-docs/39/NCT04999839/SAP_003.pdf,c47d5e75c31775b7de5daf3e2250d8f775cf3753d523e67147a557aaca079878,1170041,PDF 23 and 29
+39167366.json,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39167366%20AND%20SRC:MED&resultType=core&format=json,7cb8c1fd16e0828a8f9d9037e424334d918ee32a87366cb0ab0f203cdcf64029,10079,abstractText
+ndi.xml,https://pmc-oa-opendata.s3.amazonaws.com/PMC11339701.1/PMC11339701.1.xml,8519b323bfe96bfc63241f48f6f5501e2c40c6bfe9a09f4526be4fe03728ab7a,112971,epub date and Results and Table 2

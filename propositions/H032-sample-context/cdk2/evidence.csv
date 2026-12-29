@@ -1,0 +1,19 @@
+pmid,pdb_ids,evidence,method_partner,method_phosphorylation,sources,location,scope
+42328801,11GV,methods,A2,reported,42328801.pdf,SI S32–S34 Table S17,方法记录已磷酸化的 CDK2 和 Cyclin A。未在对应段落单独确认位点及比例。
+42911678,13GK,unresolved,,,pmc.json,Europe PMC 摘要,取得摘要。未核到结晶样品方法。不得据药物靶点推断伙伴。
+35749742,7QHL,structure,,,35749742.pdf,SI S7–S8 Table S4,结构描述给出 CDK2 与 Cyclin A2。晶胞与归档相近。未核到测前说明。
+37270540,7RWF 7S84 8FOW 8FP0 8FP5,methods,not_listed,,37270540.xml 37270540.pdf,Crystallization 和补充表 1 第 S22 页,结晶方法列 CDK2 和配体。正文其他实验用磷酸化蛋白和 Cyclin，不能移给这批晶体。
+36701569,7RXO 7S4T 7S85,methods,not_listed,,36701569.xml 36701569.pdf,Crystallization 和补充表 S-3 第 S12 页,对应正文列出的三个样品。另见 7S7A。
+36701569,7S7A,unresolved,,,36701569.xml 36701569.pdf,PDB ID Codes 和补充表 S-3 第 S12 页,核到论文号，所查编号清单未见本条。结构标题写 EF3019，结晶说明写 EF3109。
+36534810,7UXI,methods,FP19711,,36534810.xml 36534810.pdf 36534810-s2.xlsx,Fig. 5 和 SI 第 16 页及 Dataset S2 第一张表 G1 与 G41,CDK2 与 Helicon 肽 FP19711。文中另有 Cyclin 竞争实验，不能据此给晶体添加 Cyclin。
+35143203,7VDU,structure,,,35143203.pdf,SI S9 Table S5,晶体统计表给出 CDK2 和化合物 1，未核到测前组成。
+35943172,7ZPC,methods,monomer,,35943172.pdf,SI S184–S185 §5.3 和 §5.4,方法明确为单体 CDK2。
+36724382,8CUR,methods,not_listed,,36724382.xml,X-ray Crystallography 和 PDB 编号说明,结晶方法给出游离 CDK2 晶体及 MC14，未列蛋白伙伴。PDB 标题中的 Cyclin A inhibitor 描述抑制剂。
+36923916,8H6P,methods,E1,,36923916.pdf,SI S91 Table S4 及上文,方法给出 CDK2 与 Cyclin E1。该结构对应化合物 19。
+38870939,8RU8,unresolved,,,pmc.json,Europe PMC 摘要,数据库标题为 CDK2 与 CDK7 的嵌合体。关于 CDK7 的摘要不能替代本条样品记录。
+38325398,8UV0,identifier_conflict,,,38325398.pdf 8UVO.json,SI S51–S53 Table S5,方法列 CDK2 与化合物 17。表中写 8UVO，末位字母 O 对应 p97。末位数字 0 的记录与 DOI 和晶胞相符，单列待核。
+40827837,8YPW,unresolved,,,pmc.json,Europe PMC 摘要,摘要讨论抑制 CDK2 与 Cyclin A2 相互作用，不能证明该晶体含 Cyclin。
+40816275,9ESJ 9ESK 9ESL 9ESN 9ESO 9ESP 9ESQ 9ESS 9ESU 9ESW 9ESY 9ESZ 9ET1 9ET2 9ET7 9ETP,methods,A2,pT160,40816275.pdf,Key resources table 和 Preparation of CDK2-cyclin A 第 e1–e2 页,人 CDK2 与牛 Cyclin A2。方法说明 CDK2 的 Thr160 磷酸化。只取 H028 留出表中的子集。
+39733900,9GLA,abstract,,,pmc.json,Europe PMC 摘要,摘要说明 CDK2m7 可与 Cyclin A2 形成复合物。本条是模拟 CDK7 的构建体，未核到同编号结晶方法。
+40899577,9GP3,structure,,,40899577.pdf,SI S31 Table S4,同表有单独 CDK2 和复合物。9GP3 一列为与 Cyclin E1 的复合物，未核到测前描述。
+41954971,9OB3,methods,E1,reported,41954971.xml 41954971.pdf,Protein Expression and Purification 和 SI S81–S82 Table S18,CDK2 与 Cyclin E1，作者报告磷酸化。未将预期接近完全磷酸化视为实测比例。

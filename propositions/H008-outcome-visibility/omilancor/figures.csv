@@ -1,0 +1,10 @@
+nct,source,location,endpoint,population,arm,n,percent,printed_count,printed_p
+NCT03861143,uc-poster.pdf,Fig1,clinical,activity_screen,unspecified,23,30.4,,0.01
+NCT03861143,uc-poster.pdf,Fig1,clinical,activity_screen,placebo,27,3.7,,
+NCT03861143,slides.pdf,printed22,clinical,activity_screen,low,23,30.4,,0.010
+NCT03861143,slides.pdf,printed22,clinical,activity_screen,high,19,21.1,,0.063
+NCT03861143,slides.pdf,printed22,clinical,activity_screen,placebo,27,3.7,,
+NCT03870334,cd-poster.pdf,Fig1,CDAI,overall,active,12,25.0,3,
+NCT03870334,cd-poster.pdf,Fig1,CDAI,overall,placebo,11,9.1,1,
+NCT03870334,cd-poster.pdf,Fig1,PRO-2,overall,active,12,41.7,5,
+NCT03870334,cd-poster.pdf,Fig1,PRO-2,overall,placebo,11,9.1,1,

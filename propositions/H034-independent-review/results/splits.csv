@@ -1,0 +1,4 @@
+fold,images,patients,scored
+train,78468,21528,0
+val,11219,3090,0
+test,22433,6187,22433
